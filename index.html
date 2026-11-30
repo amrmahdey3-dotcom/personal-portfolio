@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمرو أسامة مهدي — Amr Osama Mahdey | IT Support Specialist</title>
+<meta name="description" content="الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات. خبرة في الدعم الفني وشؤون الموظفين، ومشاريع مجانية بالعربي: NetTools وتطبيق HR و Job Hunt Hub وباني السيرة الذاتية وموقع تعلّم CCNA.">
+<style>
+:root{
+  --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --brand:#1F4E8C; --brand-2:#2E6DB4;
+  --gold:#FFD666; --gold-500:#E9B949; --gold-text:#92600A; --gold-soft:#FEF3C7;
+  --bg:#EEF2F7; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#17222E; --muted:#5B6B7C;
+  --line:#DBE2EA; --line-strong:#C3CEDB; --good:#067647; --good-bg:#DCFAE6;
+  --bad:#B42318; --bad-bg:#FEF3F2; --accent:#0EA5E9; --radius:14px;
+}
+html[data-theme="dark"]{
+  --bg:#0B1424; --surface:#152238; --surface-2:#1B2C47; --ink:#E6EDF5; --muted:#93A3B8;
+  --line:#27394F; --line-strong:#3A4F6A; --brand:#3B82F6; --brand-2:#60A5FA;
+  --gold-text:#FFD666; --gold-soft:#2A2410; --good-bg:#0E3B2C; --bad-bg:#3B1414;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,var(--navy-900),var(--navy-950));color:#fff;position:sticky;top:0;z-index:10}
+.topbar{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.25rem;color:#fff}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto}
+nav a{color:#CFE0F2;padding:6px 10px;border-radius:8px;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:.9rem;font-family:inherit}
+.btn.primary{background:var(--gold-500);border-color:var(--gold-500);color:#1A1405;font-weight:700}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1A1405;font-weight:700}
+.hero{background:linear-gradient(135deg,var(--navy-900),var(--navy-800));color:#fff;padding:48px 0 56px;text-align:center}
+.hero h1{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.4}
+.hero h1 span{color:var(--gold)}
+.hero .title-en{font-size:1.1rem;color:var(--gold);font-weight:700;margin-top:8px;letter-spacing:.3px}
+.hero p{color:#CFE0F2;max-width:720px;margin:14px auto 0}
+.hero .cta{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero .cta a{color:#fff;background:transparent;border:1px solid #fff;border-radius:10px;padding:10px 18px;font-weight:700}
+.hero .cta a.gold{background:var(--gold);border-color:var(--gold);color:#1A1405}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:14px}
+.stat b{display:block;font-size:1.25rem;color:var(--gold)}
+.stat span{font-size:.9rem;color:#CFE0F2}
+section{padding:36px 0}
+h2{font-size:1.5rem;margin-bottom:6px}
+.lead{color:var(--muted);margin-bottom:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.grid{display:grid;gap:14px}
+.grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
+ul{padding-inline-start:20px}
+.checklist{list-style:none;padding:0}
+.checklist li{padding:7px 0;border-bottom:1px solid var(--line)}
+.checklist li:last-child{border-bottom:0}
+.checklist li::before{content:"✓ ";color:var(--good);font-weight:800}
+/* timeline */
+.timeline{position:relative;padding-inline-start:24px}
+.timeline::before{content:"";position:absolute;inset-inline-start:7px;top:6px;bottom:6px;width:2px;background:var(--gold-500)}
+.tl-item{position:relative;padding-bottom:22px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;inset-inline-start:-24px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--gold);border:2px solid var(--navy-800)}
+.tl-item .date{font-weight:800;color:var(--brand-2);font-size:.92rem}
+.tl-item h3{margin:2px 0 4px}
+.tl-item p{color:var(--muted)}
+/* skills */
+.skill-bar{height:10px;background:var(--surface-2);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.skill-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--gold-500))}
+/* projects */
+.project h3{margin-bottom:4px}
+.project p{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.project a{font-weight:700}
+/* contact */
+.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.contact-links a{display:inline-block;background:var(--navy-800);color:#fff;border-radius:10px;padding:12px 20px;font-weight:700}
+.contact-links a:hover{background:var(--brand);text-decoration:none}
+footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
+footer a{color:var(--gold)}
+footer .credit{color:#fff;font-weight:700}
+@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}.topbar{gap:8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#top">عمرو مهدي <span>Amr Mahdey</span></a>
+    <nav>
+      <a href="#about">نبذة عني</a>
+      <a href="#experience">خبرتي</a>
+      <a href="#skills">مهاراتي</a>
+      <a href="#projects">مشاريعي</a>
+      <a href="#youtube">قناة يوتيوب</a>
+      <a href="#contact">تواصل معي</a>
+    </nav>
+    <button class="btn" id="themeBtn" type="button">🌙 ليلي</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1>عمرو أسامة مهدي<br><span>Amr Osama Mahdey</span></h1>
+    <p class="title-en">IT Support Specialist</p>
+    <p>أخصائي دعم تقنية المعلومات — أساعد الناس على حل مشاكل أجهزتهم وشبكاتهم، وأبني أدوات مجانية بالعربي تشرح الشبكات والدعم الفني وتبسّط شغل الموارد البشرية.</p>
+    <div class="cta">
+      <a class="gold" href="#projects">شوف مشاريعي ←</a>
+      <a href="#contact">تواصل معي</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>الشهداء، المنوفية</b><span>محل الإقامة — مصر</span></div>
+      <div class="stat"><b>BIS 2021–2025</b><span>بكالوريوس نظم معلومات الأعمال — تقدير جيد</span></div>
+      <div class="stat"><b>منذ 2017</b><span>خبرة عملية في الدعم الفني وإدارة الأماكن</span></div>
+      <div class="stat"><b>24/7</b><span>أقبل الورديات الدوّارة: ليالي وعطلات نهاية الأسبوع والأعياد</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>👋 نبذة عني</h2>
+    <p class="lead">من أنا، باختصار وبدون مبالغة.</p>
+    <div class="card">
+      <p>أنا <b>عمرو أسامة مهدي</b>، أخصائي دعم تقنية المعلومات، من <b>الشهداء، المنوفية، مصر</b>. تخرجت في <b>بكالوريوس نظم معلومات الأعمال (BIS) 2021–2025</b> من المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة، بتقدير <b>جيد</b>.</p>
+      <p style="margin-top:10px">بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b>أخصائي موارد بشرية وشؤون عاملين</b> في شركة الأهرام للتنمية الصناعية بمدينة السادات — وهي مدينة عملي فقط، وليست محل إقامتي.</p>
+      <p style="margin-top:10px">أبحث عن وظيفة <b>IT Support Specialist</b>: الخليج أولاً — <b>السعودية، الكويت، البحرين، قطر</b> — ثم المنوفية، ثم القاهرة والجيزة. وأقبل <b>الورديات الدوّارة 24/7</b>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
+      <div class="note">💡 أبني أدوات مجانية بالعربي — حاسبات شبكات، وبنك أسئلة CCNA، وتطبيق شؤون عاملين، وباني سيرة ذاتية — لأن التعلم العملي هو الطريق الأسرع للشغل الحقيقي.</div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>💼 خبرتي — بالترتيب</h2>
+    <p class="lead">مساري المهني من البداية حتى اليوم.</p>
+    <div class="card">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="date">2017 – 2021</div>
+          <h3>فني كمبيوتر مستقل — Freelance Computer Technician</h3>
+          <p>صيانة أجهزة الكمبيوتر وحل مشاكلها، وتقديم الدعم الفني للمستخدمين.</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">2021 – 2022</div>
+          <h3>مدير مكان ألعاب بلايستيشن — شبين الكوم، المنوفية</h3>
+          <p>إدارة المكان والتشغيل اليومي وخدمة العملاء.</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">2022 – يونيو 2023</div>
+          <h3>مالك مكان الألعاب (بلايستيشن) — شبين الكوم، المنوفية</h3>
+          <p>إدارة كاملة للمكان: التشغيل، والعملاء، والمسؤولية اليومية.</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">سبتمبر 2025 – حتى الآن</div>
+          <h3>أخصائي موارد بشرية وشؤون عاملين — HR &amp; Personnel Specialist</h3>
+          <p>شركة الأهرام للتنمية الصناعية، مدينة السادات. شؤون العاملين والحضور والإجازات والأوراق اليومية.</p>
+          <span class="tag">الوظيفة الحالية</span>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>🎓 التعليم</h3>
+      <p><b>بكالوريوس نظم معلومات الأعمال (BIS)</b> — 2021–2025<br>المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة<br>التقدير: <b>جيد</b></p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>🛠️ مهاراتي — بصراحة</h2>
+    <p class="lead">أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء.</p>
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>الدعم الفني</h3>
+        <ul class="checklist">
+          <li>صيانة أجهزة الكمبيوتر وحل أعطالها</li>
+          <li>تثبيت أنظمة التشغيل والبرامج وإعدادها</li>
+          <li>الدعم الفني للمستخدمين وخدمة العملاء</li>
+          <li>أساسيات الشبكات: IP و Subnetting و DNS / DHCP</li>
+          <li>الطابعات والأجهزة الطرفية</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الموارد البشرية وشؤون العاملين</h3>
+        <ul class="checklist">
+          <li>الحضور والانصراف والإجازات</li>
+          <li>الأوراق اليومية وشؤون العاملين</li>
+          <li>التعامل مع الموظفين وخدمتهم</li>
+          <li>تنظيم العمل الإداري والملفات</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>اللغة الإنجليزية — English</h3>
+        <p>مستوى <b>أساسي إلى متوسط</b>، والقراءة والكتابة أقوى من التحدث والاستماع، وأعمل على تحسينها يومياً.</p>
+        <p style="margin-top:8px">القراءة والكتابة</p>
+        <div class="skill-bar"><i style="width:60%"></i></div>
+        <p>التحدث والاستماع</p>
+        <div class="skill-bar"><i style="width:40%"></i></div>
+      </div>
+      <div class="card">
+        <h3>بصراحة كاملة</h3>
+        <ul class="checklist">
+          <li>لا شهادات بعد — <b>no certificates yet, studying daily</b></li>
+          <li>تعاملي مع سطر أوامر لينكس محدود جداً — لا أدّعي خبرة في Linux CLI</li>
+          <li>أتعلم كل يوم، وأبني مشاريع عملية أطبّق فيها ما أتعلمه</li>
+        </ul>
+        <div class="note">أفضل أن أقول ما أعرفه بوضوح، على أن أبالغ في مهارة لا أملكها.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>🚀 مشاريعي</h2>
+    <p class="lead">أدوات ومواقع مجانية بنيتها بالعربي — تعمل من المتصفح، من غير تسجيل ومن غير فلوس.</p>
+    <div class="grid cols-3">
+      <div class="card project">
+        <h3>بوابة التطبيقات</h3>
+        <p>كل تطبيقاتي في مكان واحد: NetTools و Job Hunt Hub وتطبيق HR وباني السيرة الذاتية.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">افتح البوابة ←</a>
+      </div>
+      <div class="card project">
+        <h3>NetTools — أدوات الشبكات</h3>
+        <p>حاسبات شبكات وبنك أسئلة CCNA ومحاكي امتحان ومعامل تدريب — كلها بالعربي.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener">افتح NetTools ←</a>
+      </div>
+      <div class="card project">
+        <h3>Job Hunt Hub — البحث عن شغل</h3>
+        <p>أدوات البحث عن وظائف، والتحضير للمقابلات، وسلّم المرتبات.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener">افتح Job Hunt Hub ←</a>
+      </div>
+      <div class="card project">
+        <h3>تطبيق HR — شؤون العاملين</h3>
+        <p>تطبيق شؤون عاملين: الحضور والإجازات والرواتب، مبني من شغل يومي حقيقي.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener">افتح تطبيق HR ←</a>
+      </div>
+      <div class="card project">
+        <h3>موقع تعلّم CCNA بالعربي</h3>
+        <p>مسار تعلم CCNA 200-301 بالعربي: حاسبة Subnetting وأسئلة تدريب وخطة دراسة 8 أسابيع.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/" target="_blank" rel="noopener">افتح موقع CCNA ←</a>
+      </div>
+      <div class="card project">
+        <h3>باني السيرة الذاتية — CV Builder</h3>
+        <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
+        <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" target="_blank" rel="noopener">افتح باني السيرة الذاتية ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="youtube">
+  <div class="wrap">
+    <h2>🎥 قناة يوتيوب — «شبكات مع عمرو»</h2>
+    <p class="lead">قناة عربية لشرح الشبكات و CCNA — قيد التحضير.</p>
+    <div class="card">
+      <p>قناة <b>«شبكات مع عمرو»</b> — شرح الشبكات و CCNA بالعربي، فيديو 8–10 دقائق كل أسبوع. أول فيديو: <b>«إيه هو الـ Subnetting؟ شرح من الصفر»</b> — قريباً.</p>
+      <p style="margin-top:10px">أول خمسة فيديوهات عن: الـ Subnetting، وقناع الشبكة (Subnet Mask)، و VLSM، و IPv6.</p>
+      <div class="note">القناة قيد التحضير — تابع هذه الصفحة لمعرفة موعد أول فيديو.</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>📬 تواصل معي</h2>
+    <p class="lead">أبحث عن وظيفة IT Support Specialist — الخليج أولاً، ثم المنوفية، ثم القاهرة والجيزة.</p>
+    <div class="card">
+      <p>يسعدني تواصلك بخصوص فرص العمل أو التعاون أو أي سؤال عن مشاريعي. أفضل قنوات التواصل:</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/amrmahdey3-dotcom" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p style="margin-top:14px;color:var(--muted);font-size:.95rem">الإقامة: الشهداء، المنوفية، مصر — متاح للعمل في مصر والخليج، وأقبل الورديات الدوّارة 24/7.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="credit">Developed by Amr Mahdey</p>
+    <p>الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات.</p>
+    <p><a href="https://amrmahdey3-dotcom.github.io/apps/">amrmahdey3-dotcom.github.io/apps</a> · <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a> · <a href="https://github.com/amrmahdey3-dotcom">GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+/* ---------- theme ---------- */
+var root=document.documentElement;
+var themeBtn=document.getElementById('themeBtn');
+function setTheme(mode){
+  root.setAttribute('data-theme',mode);
+  themeBtn.textContent=mode==='dark'?'☀️ نهاري':'🌙 ليلي';
+  try{localStorage.setItem('portfolio-theme',mode);}catch(e){}
+}
+themeBtn.addEventListener('click',function(){
+  setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');
+});
+try{
+  if(localStorage.getItem('portfolio-theme')==='dark'){setTheme('dark');}
+}catch(e){}
+
+/* ---------- smooth scroll for nav links ---------- */
+document.querySelectorAll('nav a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(ev){
+    var target=document.querySelector(a.getAttribute('href'));
+    if(target){ev.preventDefault();target.scrollIntoView({behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
