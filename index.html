@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>عمرو أسامة مهدي — Amr Osama Mahdey | IT Support Specialist</title>
-<meta name="description" content="الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات. خبرة في الدعم الفني وشؤون الموظفين، ومشاريع مجانية بالعربي: NetTools وتطبيق HR و Job Hunt Hub وباني السيرة الذاتية وموقع تعلّم CCNA.">
+<script>try{var __l=localStorage.getItem("amr-lang-v1")||"en";if(["ar","en","fr","it","es","de","tr"].indexOf(__l)<0)__l="en";document.documentElement.lang=__l;document.documentElement.dir=__l==="ar"?"rtl":"ltr";}catch(e){}</script>
+<title>Amr Osama Mahdey | IT Support Specialist — Personal Portfolio</title>
+<meta name="description" content="Personal portfolio of Amr Osama Mahdey — IT Support Specialist. Experience in technical support and personnel affairs, and free tools in Arabic: NetTools, the HR app, Job Hunt Hub, the CV Builder, and the CCNA learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -256,6 +257,16 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 .amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
 .amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
 .amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
+
+/* ROUND22-LANG-MENU v1: language dropdown (portal pattern).
+   Uses this file's own theme variables, so it follows light/dark mode. */
+.lang-wrap{position:relative;flex:none}
+#langBtn::after{content:"\25be";font-size:11px;line-height:1}
+.lang-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:190px;max-width:calc(100vw - 24px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(10,27,51,.18);padding:6px;z-index:50}
+.lang-menu [role="menuitemradio"]{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:0 12px;background:none;border:0;border-radius:8px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;text-align:start;font-family:inherit}
+.lang-menu [role="menuitemradio"]:hover,.lang-menu [role="menuitemradio"]:focus-visible{background:var(--surface-2)}
+.lang-menu [role="menuitemradio"] .lang-check{visibility:hidden;color:var(--brand);font-weight:800}
+.lang-menu [role="menuitemradio"].on .lang-check{visibility:visible}
 </style>
 </head>
 <body>
@@ -263,33 +274,35 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
   <div class="wrap topbar">
     <a class="brand" href="#top">عمرو مهدي <span>Amr Mahdey</span></a>
     <nav>
-      <a href="#about">نبذة عني</a>
-      <a href="#experience">خبرتي</a>
-      <a href="#skills">مهاراتي</a>
-      <a href="#help">كيف أساعدك؟</a>
-      <a href="#projects">مشاريعي</a>
-      <a href="#youtube">قناة يوتيوب</a>
-      <a href="#contact">تواصل معي</a>
+      <a href="#about" data-i18n="navAbout">About me</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#help" data-i18n="navHelp">How can I help?</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#youtube" data-i18n="navYoutube">YouTube channel</a>
+      <a href="#contact" data-i18n="navContact">Contact me</a>
     </nav>
-    <button class="btn" id="themeBtn" type="button">🌙 ليلي</button>
+    <div class="lang-wrap"><button class="btn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
+    <button class="btn" id="themeBtn" type="button">🌙 Dark</button>
   </div>
 </header>
 
 <!-- Shared cross-links bar — copied from shared/nav-v1.html v1.
      All 8 sites + apps portal. This site's own in-page anchor nav
-     stays in the header above. -->
-<nav class="amui-xnav" aria-label="مواقع عمرو مهدي">
+     stays in the header above. Labels are data-i18n (language flip
+     2026-11-30); hrefs still come from data/profile-v1.json. -->
+<nav class="amui-xnav" aria-label="Amr Mahdey's sites" data-i18n-aria="xnavLabel">
   <div class="amui-xnav-row">
-    <a class="amui-xnav-brand" data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/">عمرو مهدي <span>• تطبيقات</span></a>
+    <a class="amui-xnav-brand" data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/"><span data-i18n="xnavBrand">Amr Mahdey • Apps</span></a>
     <span class="amui-xnav-sep" aria-hidden="true">|</span>
-    <a class="amui-xlink" data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
-    <a class="amui-xlink" data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
-    <a class="amui-xlink" data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
-    <a class="amui-xlink" data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
-    <a class="amui-xlink" data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
-    <a class="amui-xlink" data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page">الملف الشخصي</a>
-    <a class="amui-xlink" data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
-    <a class="amui-xlink" data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+    <a class="amui-xlink" data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/"><span data-i18n="xnavCcna">Learn CCNA</span></a>
+    <a class="amui-xlink" data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/"><span data-i18n="xnavCvsite">CV Builder</span></a>
+    <a class="amui-xlink" data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/"><span data-i18n="xnavJobsearch">Job Search</span></a>
+    <a class="amui-xlink" data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/"><span data-i18n="xnavHr">HR &amp; Personnel</span></a>
+    <a class="amui-xlink" data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/"><span data-i18n="xnavFreetools">Free Tools</span></a>
+    <a class="amui-xlink" data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page"><span data-i18n="xnavPortfolio">Personal Portfolio</span></a>
+    <a class="amui-xlink" data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/"><span data-i18n="xnavAppsstore">Apps Store</span></a>
+    <a class="amui-xlink" data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/"><span data-i18n="xnavEnglish">Learn English</span></a>
   </div>
 </nav>
 
@@ -298,204 +311,204 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
   <div class="wrap">
     <h1><span data-p="name.ar">عمرو أسامة مهدي</span><br><span data-p="name.en">Amr Osama Mahdey</span></h1>
     <p class="title-en" data-p="title.en">IT Support Specialist</p>
-    <p>أخصائي دعم تقنية المعلومات — أساعد الناس على حل مشاكل أجهزتهم وشبكاتهم، وأبني أدوات مجانية بالعربي تشرح الشبكات والدعم الفني وتبسّط شغل الموارد البشرية.</p>
+    <p data-i18n="heroLead">IT Support Specialist — I help people fix their devices and networks, and I build free tools in Arabic that explain networking and technical support and simplify HR work.</p>
     <div class="cta">
-      <a class="gold" href="#projects">شوف مشاريعي ←</a>
-      <a href="#contact">تواصل معي</a>
+      <a class="gold" href="#projects" data-i18n="heroCtaProjects">See my projects →</a>
+      <a href="#contact" data-i18n="heroCtaContact">Contact me</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>الشهداء، المنوفية</b><span>محل الإقامة — مصر</span></div>
-      <div class="stat"><b>BIS <span data-p="education.years">2021–2025</span></b><span><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال</span> — تقدير <span data-p="education.grade.ar">جيد</span></span></div>
-      <div class="stat"><b>منذ 2017</b><span>خبرة عملية في الدعم الفني وإدارة الأماكن</span></div>
-      <div class="stat"><b>24/7</b><span>أقبل الورديات الدوّارة: ليالي وعطلات نهاية الأسبوع والأعياد</span></div>
+      <div class="stat"><b data-p="residence">Al-Shohada, Menoufia, Egypt</b><span data-i18n="statResidence">Residence — Egypt</span></div>
+      <div class="stat"><b>BIS <span data-p="education.years">2021–2025</span></b><span><span data-p="education.degree">Bachelor of Business Information Systems (BIS)</span> — <span data-i18n="gradeLabel">Grade</span> <b data-p="education.grade">Good</b></span></div>
+      <div class="stat"><b data-i18n="statSinceBold">Since 2017</b><span data-i18n="statSince">Practical experience in technical support and venue management</span></div>
+      <div class="stat"><b>24/7</b><span data-i18n="statShifts">I accept rotating shifts: nights, weekends and holidays</span></div>
     </div>
   </div>
 </section>
 
 <section id="about">
   <div class="wrap">
-    <h2>👋 نبذة عني</h2>
-    <p class="lead">من أنا، باختصار وبدون مبالغة.</p>
+    <h2 data-i18n="secAbout">👋 About me</h2>
+    <p class="lead" data-i18n="aboutLead">Who I am, briefly and without exaggeration.</p>
     <div class="card">
-      <p>أنا <b><span data-p="name.ar">عمرو أسامة مهدي</span></b>، <span data-p="title.ar">أخصائي دعم تقنية المعلومات</span>، من <b><span data-p="residence.ar">الشهداء، المنوفية، مصر</span></b>. تخرجت في <b><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال (BIS)</span> <span data-p="education.years">2021–2025</span></b> من <span data-p="education.school.ar">المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة</span>، بتقدير <b><span data-p="education.grade.ar">جيد</span></b>.</p>
-      <p style="margin-top:10px">بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b><span data-p="currentRole.title.ar">أخصائي موارد بشرية وشؤون عاملين</span></b> في <span data-p="currentRole.employer.ar">شركة الأهرام للتنمية الصناعية</span> ب<span data-p="currentRole.city.ar">مدينة السادات</span> — وهي مدينة عملي فقط، وليست محل إقامتي.</p>
-      <p style="margin-top:10px">أبحث عن وظيفة <b><span data-p="jobSearch.target.ar">IT Support Specialist</span></b>: <b><span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span></b> — <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>. وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
-      <div class="note">💡 أبني أدوات مجانية بالعربي — حاسبات شبكات، وبنك أسئلة CCNA، وتطبيق شؤون عاملين، وباني سيرة ذاتية — لأن التعلم العملي هو الطريق الأسرع للشغل الحقيقي.</div>
+      <p data-i18n="aboutP1">I am <b>Amr Osama Mahdey</b>, <b>IT Support Specialist</b>, from <b>Al-Shohada, Menoufia, Egypt</b>. I graduated with a <b>Bachelor of Business Information Systems (BIS) 2021–2025</b> from the <b>Egyptian Institute, Alexandria Academy for Management and Accounting</b>, with grade <b>Good</b>.</p>
+      <p style="margin-top:10px" data-i18n="aboutP2">I started as a freelance computer technician, then managed a PlayStation venue and later owned it. Today I work as an <b>HR &amp; Personnel Specialist</b> at <b>Al-Ahram for Industrial Development</b> in <b>Sadat City</b> — my work city only, not my residence.</p>
+      <p style="margin-top:10px" data-i18n="aboutP3">I am looking for a job as <b>IT Support Specialist</b>: <b>Gulf first — Saudi Arabia, Kuwait, Bahrain, Qatar</b> — <b>then Menoufia</b>, <b>then Cairo and Giza</b>. And I accept <b>rotating 24/7 shifts</b>, including nights, weekends and holidays.</p>
+      <div class="note" data-i18n="aboutNote">💡 I build free tools in Arabic — networking calculators, a CCNA question bank, a personnel-affairs app, and a CV builder — because hands-on learning is the fastest way to real work.</div>
     </div>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
-    <h2>💼 خبرتي — بالترتيب</h2>
-    <p class="lead">مساري المهني من البداية حتى اليوم.</p>
+    <h2 data-i18n="secExperience">💼 My experience — in order</h2>
+    <p class="lead" data-i18n="expLead">My career path from the beginning until today.</p>
     <div class="card">
       <div class="timeline">
         <div class="tl-item">
           <div class="date">2017 – 2021</div>
-          <h3><span data-p="experience.0.role.ar">فني كمبيوتر مستقل</span> — <span data-p="experience.0.role.en">Freelance Computer Technician</span></h3>
-          <p data-p="experience.0.detail.ar">صيانة أجهزة الكمبيوتر وحل مشاكلها، وتقديم الدعم الفني للمستخدمين.</p>
+          <h3><span data-p="experience.0.role">Freelance Computer Technician</span></h3>
+          <p data-p="experience.0.detail">Computer maintenance and troubleshooting, technical support for users.</p>
         </div>
         <div class="tl-item">
           <div class="date">2021 – 2022</div>
-          <h3><span data-p="experience.1.role.ar">مدير مكان ألعاب بلايستيشن</span> — <span data-p="experience.1.place.ar">شبين الكوم، المنوفية</span></h3>
-          <p data-p="experience.1.detail.ar">إدارة المكان والتشغيل اليومي وخدمة العملاء.</p>
+          <h3><span data-p="experience.1.role">PlayStation Venue Manager</span> — <span data-p="experience.1.place">Shebin El Kom, Menoufia</span></h3>
+          <p data-p="experience.1.detail">Running the venue, daily operations and customer service.</p>
         </div>
         <div class="tl-item">
-          <div class="date">2022 – يونيو 2023</div>
-          <h3><span data-p="experience.2.role.ar">مالك مكان الألعاب (بلايستيشن)</span> — <span data-p="experience.2.place.ar">شبين الكوم، المنوفية</span></h3>
-          <p data-p="experience.2.detail.ar">إدارة كاملة للمكان: التشغيل، والعملاء، والمسؤولية اليومية.</p>
+          <div class="date" data-i18n="expDate2">2022 – June 2023</div>
+          <h3><span data-p="experience.2.role">PlayStation Venue Owner</span> — <span data-p="experience.2.place">Shebin El Kom, Menoufia</span></h3>
+          <p data-p="experience.2.detail">Full management of the venue: operations, customers, daily responsibility.</p>
         </div>
         <div class="tl-item">
-          <div class="date">سبتمبر 2025 – حتى الآن</div>
-          <h3><span data-p="experience.3.role.ar">أخصائي موارد بشرية وشؤون عاملين</span> — <span data-p="experience.3.role.en">HR &amp; Personnel Specialist</span></h3>
-          <p><span data-p="experience.3.place.ar">شركة الأهرام للتنمية الصناعية، مدينة السادات</span>. <span data-p="currentRole.work.ar">شؤون العاملين والحضور والإجازات والأوراق اليومية.</span></p>
-          <span class="tag">الوظيفة الحالية</span>
+          <div class="date" data-i18n="expDate3">September 2025 – present</div>
+          <h3><span data-p="experience.3.role">HR &amp; Personnel Specialist</span></h3>
+          <p><span data-p="experience.3.place">Al-Ahram for Industrial Development, Sadat City</span>. <span data-p="currentRole.work">Personnel affairs, attendance, leave, and daily paperwork.</span></p>
+          <span class="tag" data-i18n="expCurrentTag">Current job</span>
         </div>
       </div>
     </div>
     <div class="card" style="margin-top:14px">
-      <h3>🎓 التعليم</h3>
-      <p><b><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال (BIS)</span></b> — <span data-p="education.years">2021–2025</span><br><span data-p="education.school.ar">المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة</span><br>التقدير: <b><span data-p="education.grade.ar">جيد</span></b></p>
+      <h3 data-i18n="eduTitle">🎓 Education</h3>
+      <p><b><span data-p="education.degree">Bachelor of Business Information Systems (BIS)</span></b> — <span data-p="education.years">2021–2025</span><br><span data-p="education.school">Egyptian Institute, Alexandria Academy for Management and Accounting</span><br><span data-i18n="gradeLabel">Grade</span>: <b><span data-p="education.grade">Good</span></b></p>
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <h2>🛠️ مهاراتي — بصراحة</h2>
-    <p class="lead">أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء. خلاصة مهاراتي في ثلاثة أسطر: دعم فني (صيانة أجهزة، وأنظمة تشغيل، وشبكات أساسية)، وشؤون عاملين (حضور وإجازات وأوراق يومية)، وإنجليزية أساسية إلى متوسطة أعمل على تحسينها يومياً.</p>
+    <h2 data-i18n="secSkills">🛠️ My skills — honestly</h2>
+    <p class="lead" data-i18n="skillsLead">Here I list only what I can actually do — I don't exaggerate anything. My skills in three lines: technical support (device maintenance, operating systems, basic networking), personnel affairs (attendance, leave, daily paperwork), and basic-to-intermediate English that I improve every day.</p>
     <div class="grid cols-3">
       <div class="card">
-        <h3>الدعم الفني</h3>
+        <h3 data-i18n="skillTech">Technical Support</h3>
         <ul class="checklist">
-          <li>صيانة أجهزة الكمبيوتر وحل أعطالها</li>
-          <li>تثبيت أنظمة التشغيل والبرامج وإعدادها</li>
-          <li>الدعم الفني للمستخدمين وخدمة العملاء</li>
-          <li>أساسيات الشبكات: IP و Subnetting و DNS / DHCP</li>
-          <li>الطابعات والأجهزة الطرفية</li>
+          <li data-i18n="tech1">Computer maintenance and troubleshooting</li>
+          <li data-i18n="tech2">Installing and setting up operating systems and software</li>
+          <li data-i18n="tech3">Technical support for users and customer service</li>
+          <li data-i18n="tech4">Networking basics: IP, Subnetting, DNS / DHCP</li>
+          <li data-i18n="tech5">Printers and peripherals</li>
         </ul>
       </div>
       <div class="card">
-        <h3>الموارد البشرية وشؤون العاملين</h3>
+        <h3 data-i18n="skillHr">HR &amp; Personnel Affairs</h3>
         <ul class="checklist">
-          <li>الحضور والانصراف والإجازات</li>
-          <li>الأوراق اليومية وشؤون العاملين</li>
-          <li>التعامل مع الموظفين وخدمتهم</li>
-          <li>تنظيم العمل الإداري والملفات</li>
+          <li data-i18n="hr1">Attendance, check-out and leave</li>
+          <li data-i18n="hr2">Daily paperwork and personnel affairs</li>
+          <li data-i18n="hr3">Dealing with employees and serving them</li>
+          <li data-i18n="hr4">Organising administrative work and files</li>
         </ul>
       </div>
       <div class="card">
-        <h3>اللغة الإنجليزية — English</h3>
-        <p>مستوى <b><span data-p="english.level.ar">أساسي إلى متوسط</span></b>، <span data-p="english.note.ar">القراءة والكتابة أقوى من التحدث والاستماع، وأعمل على تحسينها يومياً.</span></p>
-        <p style="margin-top:8px">القراءة والكتابة</p>
+        <h3 data-i18n="skillEng">English Language</h3>
+        <p><span data-i18n="engLevelPrefix">Level</span> <b><span data-p="english.level">Basic to intermediate</span></b>, <span data-p="english.note">Reading and writing are stronger than speaking and listening; improving daily.</span></p>
+        <p style="margin-top:8px" data-i18n="engRead">Reading and writing</p>
         <div class="skill-bar"><i style="width:60%"></i></div>
-        <p>التحدث والاستماع</p>
+        <p data-i18n="engSpeak">Speaking and listening</p>
         <div class="skill-bar"><i style="width:40%"></i></div>
       </div>
     </div>
     <div class="card" style="margin-top:14px">
-      <h3>بصراحة كاملة</h3>
+      <h3 data-i18n="honestTitle">In all honesty</h3>
       <ul class="checklist">
-        <li>لا شهادات بعد — <b data-p="honestNotes.0.en">no certificates yet, studying daily</b></li>
-        <li data-p="honestNotes.1.ar">تعاملي مع سطر أوامر لينكس محدود جداً — لا أدّعي خبرة في Linux CLI</li>
-        <li data-p="honestNotes.2.ar">أتعلم كل يوم، وأبني مشاريع عملية أطبّق فيها ما أتعلمه</li>
+        <li><span data-p="honestNotes.0">No certificates yet, studying daily.</span></li>
+        <li data-p="honestNotes.1">Minimal Linux CLI exposure — not claimed as experience.</li>
+        <li data-p="honestNotes.2">I learn every day and build practical projects to apply what I learn.</li>
       </ul>
-      <div class="note">أفضل أن أقول ما أعرفه بوضوح، على أن أبالغ في مهارة لا أملكها.</div>
+      <div class="note" data-i18n="honestNote">I prefer to say clearly what I know, rather than exaggerate a skill I don't have.</div>
     </div>
   </div>
 </section>
 
 <section id="help">
   <div class="wrap">
-    <h2>🤝 بماذا أستطيع مساعدتك؟</h2>
-    <p class="lead">هذه الأشياء أستطيع فعلها فعلاً — كل سطر منها من مهاراتي وخبرتي المذكورة في هذه الصفحة، بلا مبالغة:</p>
+    <h2 data-i18n="secHelp">🤝 How can I help you?</h2>
+    <p class="lead" data-i18n="helpLead">These are things I can actually do — every line comes from the skills and experience on this page, with no exaggeration:</p>
     <div class="card">
       <ul class="checklist">
-        <li><b>حل مشاكل الكمبيوتر:</b> صيانة الأجهزة وحل أعطالها، وتثبيت أنظمة التشغيل والبرامج وإعدادها.</li>
-        <li><b>أساسيات الشبكات:</b> IP و Subnetting و DNS / DHCP — والتدريب عليها من موقع تعلّم CCNA وأدوات NetTools.</li>
-        <li><b>الطابعات والأجهزة الطرفية:</b> تركيبها وحل مشاكلها.</li>
-        <li><b>شؤون العاملين:</b> الحضور والانصراف والإجازات والأوراق اليومية وتنظيم الملفات — من شغلي اليومي في شركة الأهرام للتنمية الصناعية.</li>
-        <li><b>بناء سيرة ذاتية:</b> جرّب باني السيرة الذاتية — سيرة جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</li>
-        <li><b>التحضير للمقابلات والبحث عن شغل:</b> أدوات Job Hunt Hub وموقع البحث عن شغل — تتبّع التقديمات وأسئلة المقابلات وسلّم المرتبات.</li>
+        <li data-i18n="help1"><b>Fixing computer problems:</b> device maintenance and troubleshooting, installing and setting up operating systems and software.</li>
+        <li data-i18n="help2"><b>Networking basics:</b> IP, Subnetting, DNS / DHCP — and practice with the CCNA learning site and NetTools.</li>
+        <li data-i18n="help3"><b>Printers and peripherals:</b> installing them and fixing their problems.</li>
+        <li data-i18n="help4"><b>Personnel affairs:</b> attendance, check-out, leave, daily paperwork and file organisation — from my daily work at Al-Ahram for Industrial Development.</li>
+        <li data-i18n="help5"><b>Building a CV:</b> try the CV Builder — an ATS-ready CV in 5 steps, in Arabic, and free.</li>
+        <li data-i18n="help6"><b>Interview preparation and job searching:</b> the Job Hunt Hub and the job-search site — tracking applications, interview questions and the salary ladder.</li>
       </ul>
-      <div class="note">وما لا أستطيع فعله أقوله بصراحة أيضاً: لا شهادات بعد — أدرس يومياً — وتعاملي مع سطر أوامر لينكس محدود جداً، فلا أدّعي خبرة فيه.</div>
+      <div class="note" data-i18n="helpNote">And what I can't do, I say honestly too: no certificates yet — I study daily — and my Linux command-line experience is very limited, so I don't claim expertise in it.</div>
     </div>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
-    <h2>🚀 مشاريعي</h2>
-    <p class="lead">أدوات ومواقع مجانية بنيتها بالعربي — تعمل من المتصفح، من غير تسجيل ومن غير فلوس.</p>
+    <h2 data-i18n="secProjects">🚀 My projects</h2>
+    <p class="lead" data-i18n="projLead">Free tools and sites I built in Arabic — they run in the browser, no sign-up and no money.</p>
     <div class="projects-group">
-      <h3 class="subhead">التطبيقات (4) — من بوابة التطبيقات</h3>
+      <h3 class="subhead" data-i18n="subApps">Applications (4) — from the Apps Portal</h3>
       <div class="grid cols-3">
         <div class="card project">
-          <h3>NetTools — أدوات الشبكات</h3>
-          <p>حاسبات شبكات وبنك أسئلة CCNA ومحاكي امتحان ومعامل تدريب — كلها بالعربي.</p>
-          <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener">افتح NetTools ←</a>
+          <h3 data-i18n="projNetTitle">NetTools — Networking Tools</h3>
+          <p data-i18n="projNetDesc">Networking calculators, a CCNA question bank, an exam simulator and training labs — all in Arabic.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener" data-i18n="openNettools">Open NetTools →</a>
         </div>
         <div class="card project">
-          <h3>Job Hunt Hub — البحث عن شغل</h3>
-          <p>أدوات البحث عن وظائف، والتحضير للمقابلات، وسلّم المرتبات.</p>
-          <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener">افتح Job Hunt Hub ←</a>
+          <h3 data-i18n="projHubTitle">Job Hunt Hub — Job Search</h3>
+          <p data-i18n="projHubDesc">Job-search tools, interview preparation and the salary ladder.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener" data-i18n="openHub">Open Job Hunt Hub →</a>
         </div>
         <div class="card project">
-          <h3>تطبيق HR — شؤون العاملين</h3>
-          <p>تطبيق شؤون عاملين: الحضور والإجازات والرواتب، مبني من شغل يومي حقيقي.</p>
-          <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener">افتح تطبيق HR ←</a>
+          <h3 data-i18n="projHrTitle">HR App — Personnel Affairs</h3>
+          <p data-i18n="projHrDesc">A personnel-affairs app: attendance, leave and salaries, built from real daily work.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener" data-i18n="openHr">Open the HR app →</a>
         </div>
         <div class="card project">
-          <h3>باني السيرة الذاتية — CV Builder (التطبيق)</h3>
-          <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
-          <a href="https://amrmahdey3-dotcom.github.io/apps/cv-builder.html" target="_blank" rel="noopener">افتح باني السيرة الذاتية ←</a>
+          <h3 data-i18n="projCvTitle">CV Builder — CV Builder (App)</h3>
+          <p data-i18n="projCvDesc">Build an ATS-ready CV in 5 steps, in Arabic, and free.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/cv-builder.html" target="_blank" rel="noopener" data-i18n="openCv">Open the CV Builder →</a>
         </div>
       </div>
     </div>
     <div class="projects-group">
-      <h3 class="subhead">المواقع المستقلة (8) — كل موقع له رابط خاص</h3>
+      <h3 class="subhead" data-i18n="subSites">Standalone sites (8) — each with its own link</h3>
       <div class="grid cols-3">
         <div class="card project">
-          <h3>موقع تعلّم CCNA بالعربي</h3>
-          <p>مسار تعلم CCNA 200-301 بالعربي: حاسبة Subnetting وأسئلة تدريب وخطة دراسة 8 أسابيع.</p>
-          <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/" target="_blank" rel="noopener">افتح موقع CCNA ←</a>
+          <h3 data-i18n="siteCcnaTitle">CCNA Learning Site (in Arabic)</h3>
+          <p data-i18n="siteCcnaDesc">A CCNA 200-301 learning path in Arabic: a Subnetting calculator, practice questions and an 8-week study plan.</p>
+          <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>باني السيرة الذاتية — الموقع المستقل</h3>
-          <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
-          <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" target="_blank" rel="noopener">افتح الموقع ←</a>
+          <h3 data-i18n="siteCvTitle">CV Builder — Standalone Site</h3>
+          <p data-i18n="siteCvDesc">Build an ATS-ready CV in 5 steps, in Arabic, and free.</p>
+          <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>موقع البحث عن شغل</h3>
-          <p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p>
-          <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/" target="_blank" rel="noopener">افتح الموقع ←</a>
+          <h3 data-i18n="siteJobTitle">Job Search Site</h3>
+          <p data-i18n="siteJobDesc">A standalone site for job searching — application and interview tools in one place.</p>
+          <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>موقع شؤون الموظفين — HR &amp; Personnel</h3>
-          <p>دليل عملي لشؤون الموظفين: قانون العمل، دليل الإجازات، حاسبة مكافأة نهاية الخدمة، وجبات رمضان، وملف الموظف.</p>
-          <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/" target="_blank" rel="noopener">افتح الموقع ←</a>
+          <h3 data-i18n="siteHrTitle">HR &amp; Personnel Site</h3>
+          <p data-i18n="siteHrDesc">A practical guide to personnel affairs: labour law, the leave guide, an end-of-service calculator, Ramadan meals, and the employee file.</p>
+          <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>موقع الأدوات المجانية</h3>
-          <p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p>
-          <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/" target="_blank" rel="noopener">افتح الموقع ←</a>
+          <h3 data-i18n="siteFreeTitle">Free Tools Site</h3>
+          <p data-i18n="siteFreeDesc">A set of free everyday tools that run in the browser — for work, study and daily life.</p>
+          <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>موقع تعلّم الإنجليزية — English Learn</h3>
-          <p>تعلّم الإنجليزية من الصفر: كلمات وجمل وقواعد وتدريب يومي واختبارات — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية.</p>
-          <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/" target="_blank" rel="noopener">افتح الموقع ←</a>
+          <h3 data-i18n="siteEngTitle">English Learning Site — English Learn</h3>
+          <p data-i18n="siteEngDesc">Learn English from zero: words, sentences, grammar, daily training and tests — all in English, with an «عربي» button that flips the whole page to Arabic.</p>
+          <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
-          <h3>متجر التطبيقات</h3>
-          <p>كل التطبيقات والمواقع في مكان واحد — تصفّح وجرّب مجاناً من المتصفح.</p>
-          <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/" target="_blank" rel="noopener">افتح المتجر ←</a>
+          <h3 data-i18n="siteStoreTitle">Apps Store</h3>
+          <p data-i18n="siteStoreDesc">All the apps and sites in one place — browse and try them free in the browser.</p>
+          <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/" target="_blank" rel="noopener" data-i18n="openStore">Open the store →</a>
         </div>
         <div class="card project">
-          <h3>هذا الملف الشخصي</h3>
-          <p>الملف الشخصي الكامل: الخبرة والمشاريع والمهارات.</p>
-          <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">أنت هنا الآن — هذه الصفحة</a>
-          <span class="tag">أنت هنا الآن</span>
+          <h3 data-i18n="sitePortfolioTitle">This Personal Portfolio</h3>
+          <p data-i18n="sitePortfolioDesc">The full portfolio: experience, projects and skills.</p>
+          <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" data-i18n="youAreHere">You are here — this page</a>
+          <span class="tag" data-i18n="youAreHereTag">You are here now</span>
         </div>
       </div>
     </div>
@@ -504,33 +517,33 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 
 <section id="youtube">
   <div class="wrap">
-    <h2><span class="yt-badge" aria-hidden="true"><svg width="13" height="9" viewBox="0 0 13 9"><path d="M1 0.5 L12 4.5 L1 8.5 Z" fill="#fff"/></svg></span> قناة يوتيوب — «شبكات مع عمرو»</h2>
-    <p class="lead">قناة عربية لشرح الشبكات و CCNA — قيد التحضير.</p>
+    <h2><span class="yt-badge" aria-hidden="true"><svg width="13" height="9" viewBox="0 0 13 9"><path d="M1 0.5 L12 4.5 L1 8.5 Z" fill="#fff"/></svg></span> <span data-i18n="secYoutube">YouTube Channel — “Networks with Amr” (شبكات مع عمرو)</span></h2>
+    <p class="lead" data-i18n="ytLead">An Arabic channel explaining networking and CCNA — in preparation.</p>
     <div class="card">
-      <p>قناة <b>«شبكات مع عمرو»</b> — شرح الشبكات و CCNA بالعربي، فيديو 8–10 دقائق كل أسبوع. أول فيديو: <b>«إيه هو الـ Subnetting؟ شرح من الصفر»</b> — قريباً.</p>
-      <p style="margin-top:10px">أول خمسة فيديوهات عن: الـ Subnetting، وقناع الشبكة (Subnet Mask)، و VLSM، و IPv6.</p>
-      <div class="note">القناة قيد التحضير — تابع هذه الصفحة لمعرفة موعد أول فيديو.</div>
+      <p data-i18n="ytP1">The <b>«Networks with Amr» (شبكات مع عمرو)</b> channel — networking and CCNA explained in Arabic, one 8–10 minute video every week. First video: <b>«What Is Subnetting? Explained from Scratch» (إيه هو الـ Subnetting؟ شرح من الصفر)</b> — coming soon.</p>
+      <p style="margin-top:10px" data-i18n="ytP2">The first five videos cover: Subnetting, the Subnet Mask, VLSM, and IPv6.</p>
+      <div class="note" data-i18n="ytNote">The channel is in preparation — follow this page to know when the first video comes out.</div>
     </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
-    <h2>📬 تواصل معي</h2>
-    <p class="lead">أبحث عن وظيفة <b><span data-p="jobSearch.target.ar">IT Support Specialist</span></b> — <span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span>، <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>.</p>
+    <h2 data-i18n="secContact">📬 Contact me</h2>
+    <p class="lead"><span data-i18n="contactLeadPrefix">I'm looking for a job as</span> <b><span data-p="jobSearch.target">IT Support Specialist</span></b> — <span data-p="jobSearch.order.0">Gulf first — Saudi Arabia, Kuwait, Bahrain, Qatar</span>, <span data-p="jobSearch.order.1">Then Menoufia</span>, <span data-p="jobSearch.order.2">Then Cairo and Giza</span>.</p>
     <div class="card" style="margin-bottom:14px">
-      <h3>أبحث عن وظيفة <span data-p="jobSearch.target.ar">IT Support Specialist</span></h3>
-      <p><span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span> — <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>.</p>
-      <p><span data-p="jobSearch.shifts.ar">يقبل الورديات الدوّارة 24/7، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</span></p>
-      <p>الإقامة: <span data-p="residence.ar">الشهداء، المنوفية، مصر</span> — ومدينة السادات مدينة عملي فقط، وليست محل إقامتي.</p>
+      <h3><span data-i18n="contactCardTitle">I'm looking for a job as</span> <span data-p="jobSearch.target">IT Support Specialist</span></h3>
+      <p><span data-p="jobSearch.order.0">Gulf first — Saudi Arabia, Kuwait, Bahrain, Qatar</span>, <span data-p="jobSearch.order.1">Then Menoufia</span>, <span data-p="jobSearch.order.2">Then Cairo and Giza</span>.</p>
+      <p><span data-p="jobSearch.shifts">Accepts rotating 24/7 shifts, including nights, weekends and holidays.</span></p>
+      <p><span data-i18n="residenceLabel">Residence:</span> <span data-p="residence">Al-Shohada, Menoufia, Egypt</span> — <span data-i18n="workCityNote">Sadat City is my work city only, not my residence.</span></p>
     </div>
     <div class="card">
-      <p>يسعدني تواصلك بخصوص فرص العمل أو التعاون أو أي سؤال عن مشاريعي. أفضل قنوات التواصل:</p>
+      <p data-i18n="contactP1">I'd be happy to hear from you about job opportunities, collaboration, or any question about my projects. Best ways to reach me:</p>
       <div class="contact-links">
         <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" target="_blank" rel="noopener">LinkedIn</a>
         <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom" target="_blank" rel="noopener">GitHub</a>
       </div>
-      <p style="margin-top:14px;color:var(--muted);font-size:.95rem">الإقامة: <span data-p="residence.ar">الشهداء، المنوفية، مصر</span> — متاح للعمل في مصر والخليج، وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>.</p>
+      <p style="margin-top:14px;color:var(--muted);font-size:.95rem"><span data-i18n="residenceLabel">Residence:</span> <span data-p="residence">Al-Shohada, Menoufia, Egypt</span> <span data-i18n="contactAvail">— available for work in Egypt and the Gulf, and I accept <b>rotating 24/7 shifts</b>.</span></p>
     </div>
   </div>
 </section>
@@ -539,7 +552,7 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 <!-- Shared footer — copied from shared/nav-v1.html v1. -->
 
 <!-- Statistics (Amr Stats — anonymous visit counter). -->
-<section class="amr-stats-section" aria-label="الإحصائيات">
+<section class="amr-stats-section" aria-label="Statistics" data-i18n-aria="statsAria">
   <div class="wrap">
     <div data-amr-stats="portfolio"></div>
   </div>
@@ -547,18 +560,18 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 
 <footer class="amui-xfoot">
   <div class="amui-xfoot-inner">
-    <p class="amui-xfoot-note">الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات.</p>
+    <p class="amui-xfoot-note" data-i18n="footerNote">Personal portfolio of Amr Osama Mahdey — IT Support Specialist.</p>
     <div class="amui-xfoot-links">
-      <span class="amui-xfoot-label">كل مواقعي:</span>
-      <a data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/">بوابة التطبيقات</a>
-      <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
-      <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
-      <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
-      <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
-      <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
-      <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page">الملف الشخصي</a>
-      <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
-      <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+      <span class="amui-xfoot-label" data-i18n="footerLabel">All my sites:</span>
+      <a data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/"><span data-i18n="xnavPortal">Apps</span></a>
+      <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/"><span data-i18n="xnavCcna">Learn CCNA</span></a>
+      <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/"><span data-i18n="xnavCvsite">CV Builder</span></a>
+      <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/"><span data-i18n="xnavJobsearch">Job Search</span></a>
+      <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/"><span data-i18n="xnavHr">HR &amp; Personnel</span></a>
+      <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/"><span data-i18n="xnavFreetools">Free Tools</span></a>
+      <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/"><span data-i18n="xnavPortfolio">Personal Portfolio</span></a>
+      <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/"><span data-i18n="xnavAppsstore">Apps Store</span></a>
+      <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/"><span data-i18n="xnavEnglish">Learn English</span></a>
       <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
       <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom">GitHub</a>
     </div>
@@ -567,17 +580,790 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 </footer>
 
 <script>
+/* ============ Language (7 languages, portal pattern, 2026-11-30) ============
+   English is the default; Arabic is complete; FR/IT/ES/DE/TR translate the
+   UI chrome (nav, buttons, headings, footer, stats labels) and fall back
+   to English for long-form bodies via t() (EN -> AR fallback, portal rule).
+   Shared key "amr-lang-v1"; dir="rtl" only when Arabic is active.
+   data-p facts (profile-v1.json) are re-applied per language by
+   window.__applyProfile (defined in the script below). */
+var DICT = {
+ "en": {
+  "pageTitle": "Amr Osama Mahdey | IT Support Specialist — Personal Portfolio",
+  "metaDesc": "Personal portfolio of Amr Osama Mahdey — IT Support Specialist. Experience in technical support and personnel affairs, and free tools in Arabic: NetTools, the HR app, Job Hunt Hub, the CV Builder, and the CCNA learning site.",
+  "navAbout": "About me",
+  "navExperience": "Experience",
+  "navSkills": "Skills",
+  "navHelp": "How can I help?",
+  "navProjects": "Projects",
+  "navYoutube": "YouTube channel",
+  "navContact": "Contact me",
+  "themeToDark": "🌙 Dark",
+  "themeToLight": "☀️ Light",
+  "xnavLabel": "Amr Mahdey's sites",
+  "xnavBrand": "Amr Mahdey • Apps",
+  "xnavPortal": "Apps",
+  "xnavCcna": "Learn CCNA",
+  "xnavCvsite": "CV Builder",
+  "xnavJobsearch": "Job Search",
+  "xnavHr": "HR &amp; Personnel",
+  "xnavFreetools": "Free Tools",
+  "xnavPortfolio": "Personal Portfolio",
+  "xnavAppsstore": "Apps Store",
+  "xnavEnglish": "Learn English",
+  "heroLead": "IT Support Specialist — I help people fix their devices and networks, and I build free tools in Arabic that explain networking and technical support and simplify HR work.",
+  "heroCtaProjects": "See my projects →",
+  "heroCtaContact": "Contact me",
+  "statResidence": "Residence — Egypt",
+  "statSinceBold": "Since 2017",
+  "statSince": "Practical experience in technical support and venue management",
+  "statShifts": "I accept rotating shifts: nights, weekends and holidays",
+  "gradeLabel": "Grade",
+  "secAbout": "👋 About me",
+  "aboutLead": "Who I am, briefly and without exaggeration.",
+  "aboutP1": "I am <b>Amr Osama Mahdey</b>, <b>IT Support Specialist</b>, from <b>Al-Shohada, Menoufia, Egypt</b>. I graduated with a <b>Bachelor of Business Information Systems (BIS) 2021–2025</b> from the <b>Egyptian Institute, Alexandria Academy for Management and Accounting</b>, with grade <b>Good</b>.",
+  "aboutP2": "I started as a freelance computer technician, then managed a PlayStation venue and later owned it. Today I work as an <b>HR &amp; Personnel Specialist</b> at <b>Al-Ahram for Industrial Development</b> in <b>Sadat City</b> — my work city only, not my residence.",
+  "aboutP3": "I am looking for a job as <b>IT Support Specialist</b>: <b>Gulf first — Saudi Arabia, Kuwait, Bahrain, Qatar</b> — <b>then Menoufia</b>, <b>then Cairo and Giza</b>. And I accept <b>rotating 24/7 shifts</b>, including nights, weekends and holidays.",
+  "aboutNote": "💡 I build free tools in Arabic — networking calculators, a CCNA question bank, a personnel-affairs app, and a CV builder — because hands-on learning is the fastest way to real work.",
+  "secExperience": "💼 My experience — in order",
+  "expLead": "My career path from the beginning until today.",
+  "expDate2": "2022 – June 2023",
+  "expDate3": "September 2025 – present",
+  "expCurrentTag": "Current job",
+  "eduTitle": "🎓 Education",
+  "secSkills": "🛠️ My skills — honestly",
+  "skillsLead": "Here I list only what I can actually do — I don't exaggerate anything. My skills in three lines: technical support (device maintenance, operating systems, basic networking), personnel affairs (attendance, leave, daily paperwork), and basic-to-intermediate English that I improve every day.",
+  "skillTech": "Technical Support",
+  "tech1": "Computer maintenance and troubleshooting",
+  "tech2": "Installing and setting up operating systems and software",
+  "tech3": "Technical support for users and customer service",
+  "tech4": "Networking basics: IP, Subnetting, DNS / DHCP",
+  "tech5": "Printers and peripherals",
+  "skillHr": "HR &amp; Personnel Affairs",
+  "hr1": "Attendance, check-out and leave",
+  "hr2": "Daily paperwork and personnel affairs",
+  "hr3": "Dealing with employees and serving them",
+  "hr4": "Organising administrative work and files",
+  "skillEng": "English Language",
+  "engRead": "Reading and writing",
+  "engSpeak": "Speaking and listening",
+  "honestTitle": "In all honesty",
+  "honestNote": "I prefer to say clearly what I know, rather than exaggerate a skill I don't have.",
+  "secHelp": "🤝 How can I help you?",
+  "helpLead": "These are things I can actually do — every line comes from the skills and experience on this page, with no exaggeration:",
+  "help1": "<b>Fixing computer problems:</b> device maintenance and troubleshooting, installing and setting up operating systems and software.",
+  "help2": "<b>Networking basics:</b> IP, Subnetting, DNS / DHCP — and practice with the CCNA learning site and NetTools.",
+  "help3": "<b>Printers and peripherals:</b> installing them and fixing their problems.",
+  "help4": "<b>Personnel affairs:</b> attendance, check-out, leave, daily paperwork and file organisation — from my daily work at Al-Ahram for Industrial Development.",
+  "help5": "<b>Building a CV:</b> try the CV Builder — an ATS-ready CV in 5 steps, in Arabic, and free.",
+  "help6": "<b>Interview preparation and job searching:</b> the Job Hunt Hub and the job-search site — tracking applications, interview questions and the salary ladder.",
+  "helpNote": "And what I can't do, I say honestly too: no certificates yet — I study daily — and my Linux command-line experience is very limited, so I don't claim expertise in it.",
+  "secProjects": "🚀 My projects",
+  "projLead": "Free tools and sites I built in Arabic — they run in the browser, no sign-up and no money.",
+  "subApps": "Applications (4) — from the Apps Portal",
+  "projNetTitle": "NetTools — Networking Tools",
+  "projNetDesc": "Networking calculators, a CCNA question bank, an exam simulator and training labs — all in Arabic.",
+  "projHubTitle": "Job Hunt Hub — Job Search",
+  "projHubDesc": "Job-search tools, interview preparation and the salary ladder.",
+  "projHrTitle": "HR App — Personnel Affairs",
+  "projHrDesc": "A personnel-affairs app: attendance, leave and salaries, built from real daily work.",
+  "projCvTitle": "CV Builder — CV Builder (App)",
+  "projCvDesc": "Build an ATS-ready CV in 5 steps, in Arabic, and free.",
+  "openNettools": "Open NetTools →",
+  "openHub": "Open Job Hunt Hub →",
+  "openHr": "Open the HR app →",
+  "openCv": "Open the CV Builder →",
+  "subSites": "Standalone sites (8) — each with its own link",
+  "siteCcnaTitle": "CCNA Learning Site (in Arabic)",
+  "siteCcnaDesc": "A CCNA 200-301 learning path in Arabic: a Subnetting calculator, practice questions and an 8-week study plan.",
+  "siteCvTitle": "CV Builder — Standalone Site",
+  "siteCvDesc": "Build an ATS-ready CV in 5 steps, in Arabic, and free.",
+  "siteJobTitle": "Job Search Site",
+  "siteJobDesc": "A standalone site for job searching — application and interview tools in one place.",
+  "siteHrTitle": "HR &amp; Personnel Site",
+  "siteHrDesc": "A practical guide to personnel affairs: labour law, the leave guide, an end-of-service calculator, Ramadan meals, and the employee file.",
+  "siteFreeTitle": "Free Tools Site",
+  "siteFreeDesc": "A set of free everyday tools that run in the browser — for work, study and daily life.",
+  "siteEngTitle": "English Learning Site — English Learn",
+  "siteEngDesc": "Learn English from zero: words, sentences, grammar, daily training and tests — all in English, with an «عربي» button that flips the whole page to Arabic.",
+  "siteStoreTitle": "Apps Store",
+  "siteStoreDesc": "All the apps and sites in one place — browse and try them free in the browser.",
+  "sitePortfolioTitle": "This Personal Portfolio",
+  "sitePortfolioDesc": "The full portfolio: experience, projects and skills.",
+  "openSite": "Open the site →",
+  "openStore": "Open the store →",
+  "youAreHere": "You are here — this page",
+  "youAreHereTag": "You are here now",
+  "secYoutube": "YouTube Channel — “Networks with Amr” (شبكات مع عمرو)",
+  "ytLead": "An Arabic channel explaining networking and CCNA — in preparation.",
+  "ytP1": "The <b>«Networks with Amr» (شبكات مع عمرو)</b> channel — networking and CCNA explained in Arabic, one 8–10 minute video every week. First video: <b>«What Is Subnetting? Explained from Scratch» (إيه هو الـ Subnetting؟ شرح من الصفر)</b> — coming soon.",
+  "ytP2": "The first five videos cover: Subnetting, the Subnet Mask, VLSM, and IPv6.",
+  "ytNote": "The channel is in preparation — follow this page to know when the first video comes out.",
+  "secContact": "📬 Contact me",
+  "contactLeadPrefix": "I'm looking for a job as",
+  "contactCardTitle": "I'm looking for a job as",
+  "residenceLabel": "Residence:",
+  "workCityNote": "Sadat City is my work city only, not my residence.",
+  "contactP1": "I'd be happy to hear from you about job opportunities, collaboration, or any question about my projects. Best ways to reach me:",
+  "contactAvail": "— available for work in Egypt and the Gulf, and I accept <b>rotating 24/7 shifts</b>.",
+  "footerNote": "Personal portfolio of Amr Osama Mahdey — IT Support Specialist.",
+  "footerLabel": "All my sites:",
+  "statsAria": "Statistics",
+  "engLevelPrefix": "Level"
+ },
+ "ar": {
+  "pageTitle": "عمرو أسامة مهدي — Amr Osama Mahdey | أخصائي دعم تقنية المعلومات",
+  "metaDesc": "الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات. خبرة في الدعم الفني وشؤون الموظفين، ومشاريع مجانية بالعربي: NetTools وتطبيق HR و Job Hunt Hub وباني السيرة الذاتية وموقع تعلّم CCNA.",
+  "navAbout": "نبذة عني",
+  "navExperience": "خبرتي",
+  "navSkills": "مهاراتي",
+  "navHelp": "كيف أساعدك؟",
+  "navProjects": "مشاريعي",
+  "navYoutube": "قناة يوتيوب",
+  "navContact": "تواصل معي",
+  "themeToDark": "🌙 ليلي",
+  "themeToLight": "☀️ نهاري",
+  "xnavLabel": "مواقع عمرو مهدي",
+  "xnavBrand": "عمرو مهدي • تطبيقات",
+  "xnavPortal": "تطبيقات",
+  "xnavCcna": "تعلم CCNA",
+  "xnavCvsite": "باني السيرة الذاتية",
+  "xnavJobsearch": "البحث عن شغل",
+  "xnavHr": "شؤون الموظفين",
+  "xnavFreetools": "أدوات مجانية",
+  "xnavPortfolio": "الملف الشخصي",
+  "xnavAppsstore": "متجر التطبيقات",
+  "xnavEnglish": "تعلم الإنجليزية",
+  "heroLead": "أخصائي دعم تقنية المعلومات — أساعد الناس على حل مشاكل أجهزتهم وشبكاتهم، وأبني أدوات مجانية بالعربي تشرح الشبكات والدعم الفني وتبسّط شغل الموارد البشرية.",
+  "heroCtaProjects": "شوف مشاريعي ←",
+  "heroCtaContact": "تواصل معي",
+  "statResidence": "محل الإقامة — مصر",
+  "statSinceBold": "منذ 2017",
+  "statSince": "خبرة عملية في الدعم الفني وإدارة الأماكن",
+  "statShifts": "أقبل الورديات الدوّارة: ليالي وعطلات نهاية الأسبوع والأعياد",
+  "gradeLabel": "تقدير",
+  "secAbout": "👋 نبذة عني",
+  "aboutLead": "من أنا، باختصار وبدون مبالغة.",
+  "aboutP1": "أنا <b>عمرو أسامة مهدي</b>، <b>أخصائي دعم تقنية المعلومات</b>، من <b>الشهداء، المنوفية، مصر</b>. تخرجت في <b>بكالوريوس نظم معلومات الأعمال (BIS) 2021–2025</b> من <b>المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة</b>، بتقدير <b>جيد</b>.",
+  "aboutP2": "بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b>أخصائي موارد بشرية وشؤون عاملين</b> في <b>شركة الأهرام للتنمية الصناعية</b> بمدينة السادات</b> — وهي مدينة عملي فقط، وليست محل إقامتي.",
+  "aboutP3": "أبحث عن وظيفة <b>IT Support Specialist</b>: <b>الخليج أولاً — السعودية، الكويت، البحرين، قطر</b> — <b>ثم المنوفية</b>، <b>ثم القاهرة والجيزة</b>. وأقبل <b>الورديات الدوّارة 24/7</b>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.",
+  "aboutNote": "💡 أبني أدوات مجانية بالعربي — حاسبات شبكات، وبنك أسئلة CCNA، وتطبيق شؤون عاملين، وباني سيرة ذاتية — لأن التعلم العملي هو الطريق الأسرع للشغل الحقيقي.",
+  "secExperience": "💼 خبرتي — بالترتيب",
+  "expLead": "مساري المهني من البداية حتى اليوم.",
+  "expDate2": "2022 – يونيو 2023",
+  "expDate3": "سبتمبر 2025 – حتى الآن",
+  "expCurrentTag": "الوظيفة الحالية",
+  "eduTitle": "🎓 التعليم",
+  "secSkills": "🛠️ مهاراتي — بصراحة",
+  "skillsLead": "أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء. خلاصة مهاراتي في ثلاثة أسطر: دعم فني (صيانة أجهزة، وأنظمة تشغيل، وشبكات أساسية)، وشؤون عاملين (حضور وإجازات وأوراق يومية)، وإنجليزية أساسية إلى متوسطة أعمل على تحسينها يومياً.",
+  "skillTech": "الدعم الفني",
+  "tech1": "صيانة أجهزة الكمبيوتر وحل أعطالها",
+  "tech2": "تثبيت أنظمة التشغيل والبرامج وإعدادها",
+  "tech3": "الدعم الفني للمستخدمين وخدمة العملاء",
+  "tech4": "أساسيات الشبكات: IP و Subnetting و DNS / DHCP",
+  "tech5": "الطابعات والأجهزة الطرفية",
+  "skillHr": "الموارد البشرية وشؤون العاملين",
+  "hr1": "الحضور والانصراف والإجازات",
+  "hr2": "الأوراق اليومية وشؤون العاملين",
+  "hr3": "التعامل مع الموظفين وخدمتهم",
+  "hr4": "تنظيم العمل الإداري والملفات",
+  "skillEng": "اللغة الإنجليزية — English",
+  "engRead": "القراءة والكتابة",
+  "engSpeak": "التحدث والاستماع",
+  "honestTitle": "بصراحة كاملة",
+  "honestNote": "أفضل أن أقول ما أعرفه بوضوح، على أن أبالغ في مهارة لا أملكها.",
+  "secHelp": "🤝 بماذا أستطيع مساعدتك؟",
+  "helpLead": "هذه الأشياء أستطيع فعلها فعلاً — كل سطر منها من مهاراتي وخبرتي المذكورة في هذه الصفحة، بلا مبالغة:",
+  "help1": "<b>حل مشاكل الكمبيوتر:</b> صيانة الأجهزة وحل أعطالها، وتثبيت أنظمة التشغيل والبرامج وإعدادها.",
+  "help2": "<b>أساسيات الشبكات:</b> IP و Subnetting و DNS / DHCP — والتدريب عليها من موقع تعلّم CCNA وأدوات NetTools.",
+  "help3": "<b>الطابعات والأجهزة الطرفية:</b> تركيبها وحل مشاكلها.",
+  "help4": "<b>شؤون العاملين:</b> الحضور والانصراف والإجازات والأوراق اليومية وتنظيم الملفات — من شغلي اليومي في شركة الأهرام للتنمية الصناعية.",
+  "help5": "<b>بناء سيرة ذاتية:</b> جرّب باني السيرة الذاتية — سيرة جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.",
+  "help6": "<b>التحضير للمقابلات والبحث عن شغل:</b> أدوات Job Hunt Hub وموقع البحث عن شغل — تتبّع التقديمات وأسئلة المقابلات وسلّم المرتبات.",
+  "helpNote": "وما لا أستطيع فعله أقوله بصراحة أيضاً: لا شهادات بعد — أدرس يومياً — وتعاملي مع سطر أوامر لينكس محدود جداً، فلا أدّعي خبرة فيه.",
+  "secProjects": "🚀 مشاريعي",
+  "projLead": "أدوات ومواقع مجانية بنيتها بالعربي — تعمل من المتصفح، من غير تسجيل ومن غير فلوس.",
+  "subApps": "التطبيقات (4) — من بوابة التطبيقات",
+  "projNetTitle": "NetTools — أدوات الشبكات",
+  "projNetDesc": "حاسبات شبكات وبنك أسئلة CCNA ومحاكي امتحان ومعامل تدريب — كلها بالعربي.",
+  "projHubTitle": "Job Hunt Hub — البحث عن شغل",
+  "projHubDesc": "أدوات البحث عن وظائف، والتحضير للمقابلات، وسلّم المرتبات.",
+  "projHrTitle": "تطبيق HR — شؤون العاملين",
+  "projHrDesc": "تطبيق شؤون عاملين: الحضور والإجازات والرواتب، مبني من شغل يومي حقيقي.",
+  "projCvTitle": "باني السيرة الذاتية — CV Builder (التطبيق)",
+  "projCvDesc": "ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.",
+  "openNettools": "افتح NetTools ←",
+  "openHub": "افتح Job Hunt Hub ←",
+  "openHr": "افتح تطبيق HR ←",
+  "openCv": "افتح باني السيرة الذاتية ←",
+  "subSites": "المواقع المستقلة (8) — كل موقع له رابط خاص",
+  "siteCcnaTitle": "موقع تعلّم CCNA بالعربي",
+  "siteCcnaDesc": "مسار تعلم CCNA 200-301 بالعربي: حاسبة Subnetting وأسئلة تدريب وخطة دراسة 8 أسابيع.",
+  "siteCvTitle": "باني السيرة الذاتية — الموقع المستقل",
+  "siteCvDesc": "ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.",
+  "siteJobTitle": "موقع البحث عن شغل",
+  "siteJobDesc": "موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.",
+  "siteHrTitle": "موقع شؤون الموظفين — HR &amp; Personnel",
+  "siteHrDesc": "دليل عملي لشؤون الموظفين: قانون العمل، دليل الإجازات، حاسبة مكافأة نهاية الخدمة، وجبات رمضان، وملف الموظف.",
+  "siteFreeTitle": "موقع الأدوات المجانية",
+  "siteFreeDesc": "مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.",
+  "siteEngTitle": "موقع تعلّم الإنجليزية — English Learn",
+  "siteEngDesc": "تعلّم الإنجليزية من الصفر: كلمات وجمل وقواعد وتدريب يومي واختبارات — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية.",
+  "siteStoreTitle": "متجر التطبيقات",
+  "siteStoreDesc": "كل التطبيقات والمواقع في مكان واحد — تصفّح وجرّب مجاناً من المتصفح.",
+  "sitePortfolioTitle": "هذا الملف الشخصي",
+  "sitePortfolioDesc": "الملف الشخصي الكامل: الخبرة والمشاريع والمهارات.",
+  "openSite": "افتح الموقع ←",
+  "openStore": "افتح المتجر ←",
+  "youAreHere": "أنت هنا الآن — هذه الصفحة",
+  "youAreHereTag": "أنت هنا الآن",
+  "secYoutube": "قناة يوتيوب — «شبكات مع عمرو»",
+  "ytLead": "قناة عربية لشرح الشبكات و CCNA — قيد التحضير.",
+  "ytP1": "قناة <b>«شبكات مع عمرو»</b> — شرح الشبكات و CCNA بالعربي، فيديو 8–10 دقائق كل أسبوع. أول فيديو: <b>«إيه هو الـ Subnetting؟ شرح من الصفر»</b> — قريباً.",
+  "ytP2": "أول خمسة فيديوهات عن: الـ Subnetting، وقناع الشبكة (Subnet Mask)، و VLSM، و IPv6.",
+  "ytNote": "القناة قيد التحضير — تابع هذه الصفحة لمعرفة موعد أول فيديو.",
+  "secContact": "📬 تواصل معي",
+  "contactLeadPrefix": "أبحث عن وظيفة",
+  "contactCardTitle": "أبحث عن وظيفة",
+  "residenceLabel": "الإقامة:",
+  "workCityNote": "مدينة السادات مدينة عملي فقط، وليست محل إقامتي.",
+  "contactP1": "يسعدني تواصلك بخصوص فرص العمل أو التعاون أو أي سؤال عن مشاريعي. أفضل قنوات التواصل:",
+  "contactAvail": "— متاح للعمل في مصر والخليج، وأقبل <b>الورديات الدوّارة 24/7</b>.",
+  "footerNote": "الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات.",
+  "footerLabel": "كل مواقعي:",
+  "statsAria": "الإحصائيات",
+  "engLevelPrefix": "مستوى"
+ },
+ "fr": {
+  "pageTitle": "Amr Osama Mahdey | Spécialiste du support informatique — Portfolio personnel",
+  "navAbout": "À propos",
+  "navExperience": "Expérience",
+  "navSkills": "Compétences",
+  "navHelp": "Comment puis-je aider ?",
+  "navProjects": "Projets",
+  "navYoutube": "Chaîne YouTube",
+  "navContact": "Me contacter",
+  "themeToDark": "🌙 Sombre",
+  "themeToLight": "☀️ Clair",
+  "xnavLabel": "Sites d'Amr Mahdey",
+  "xnavBrand": "Amr Mahdey • Applications",
+  "xnavPortal": "Applications",
+  "xnavCcna": "Apprendre CCNA",
+  "xnavCvsite": "Créateur de CV",
+  "xnavJobsearch": "Recherche d'emploi",
+  "xnavHr": "RH et personnel",
+  "xnavFreetools": "Outils gratuits",
+  "xnavPortfolio": "Portfolio personnel",
+  "xnavAppsstore": "Boutique d'applications",
+  "xnavEnglish": "Apprendre l'anglais",
+  "heroLead": "Spécialiste du support informatique — j'aide les gens à réparer leurs appareils et leurs réseaux, et je crée des outils gratuits en arabe qui expliquent les réseaux et le support technique et simplifient le travail RH.",
+  "heroCtaProjects": "Voir mes projets →",
+  "heroCtaContact": "Me contacter",
+  "statResidence": "Résidence — Égypte",
+  "statSinceBold": "Depuis 2017",
+  "statSince": "Expérience pratique du support technique et de la gestion de salles",
+  "statShifts": "J'accepte les horaires tournants : nuits, week-ends et jours fériés",
+  "gradeLabel": "Note",
+  "secAbout": "👋 À propos de moi",
+  "aboutLead": "Qui je suis, brièvement et sans exagération.",
+  "secExperience": "💼 Mon expérience — dans l'ordre",
+  "expLead": "Mon parcours professionnel, du début à aujourd'hui.",
+  "expDate2": "2022 – juin 2023",
+  "expDate3": "Septembre 2025 – présent",
+  "expCurrentTag": "Poste actuel",
+  "eduTitle": "🎓 Formation",
+  "secSkills": "🛠️ Mes compétences — honnêtement",
+  "skillTech": "Support technique",
+  "skillHr": "RH et affaires du personnel",
+  "skillEng": "Langue anglaise",
+  "engRead": "Lecture et écriture",
+  "engSpeak": "Parler et écouter",
+  "honestTitle": "En toute honnêteté",
+  "secHelp": "🤝 Comment puis-je vous aider ?",
+  "helpLead": "Voici ce que je peux vraiment faire — chaque ligne vient des compétences et de l'expérience de cette page, sans exagération :",
+  "secProjects": "🚀 Mes projets",
+  "projLead": "Des outils et des sites gratuits que j'ai créés en arabe — ils fonctionnent dans le navigateur, sans inscription et sans frais.",
+  "subApps": "Applications (4) — depuis le portail des applications",
+  "projNetTitle": "NetTools — Outils réseau",
+  "projHubTitle": "Job Hunt Hub — Recherche d'emploi",
+  "projHrTitle": "Application RH — Affaires du personnel",
+  "projCvTitle": "Créateur de CV — Créateur de CV (application)",
+  "openNettools": "Ouvrir NetTools →",
+  "openHub": "Ouvrir Job Hunt Hub →",
+  "openHr": "Ouvrir l'application RH →",
+  "openCv": "Ouvrir le créateur de CV →",
+  "subSites": "Sites indépendants (8) — chacun avec son propre lien",
+  "siteCcnaTitle": "Site d'apprentissage CCNA (en arabe)",
+  "siteCvTitle": "Créateur de CV — Site indépendant",
+  "siteJobTitle": "Site de recherche d'emploi",
+  "siteHrTitle": "Site RH et personnel",
+  "siteFreeTitle": "Site d'outils gratuits",
+  "siteEngTitle": "Site d'apprentissage de l'anglais — English Learn",
+  "siteStoreTitle": "Boutique d'applications",
+  "sitePortfolioTitle": "Ce portfolio personnel",
+  "openSite": "Ouvrir le site →",
+  "openStore": "Ouvrir la boutique →",
+  "youAreHere": "Vous êtes ici — cette page",
+  "youAreHereTag": "Vous êtes ici",
+  "secYoutube": "Chaîne YouTube — « Networks with Amr » (شبكات مع عمرو)",
+  "ytLead": "Une chaîne en arabe qui explique les réseaux et CCNA — en préparation.",
+  "secContact": "📬 Me contacter",
+  "contactLeadPrefix": "Je cherche un emploi de",
+  "contactCardTitle": "Je cherche un emploi de",
+  "residenceLabel": "Résidence :",
+  "workCityNote": "Sadate City est uniquement ma ville de travail, pas ma résidence.",
+  "contactAvail": "— disponible pour travailler en Égypte et dans le Golfe, et j'accepte les <b>horaires tournants 24/7</b>.",
+  "footerNote": "Portfolio personnel d'Amr Osama Mahdey — Spécialiste du support informatique.",
+  "footerLabel": "Tous mes sites :",
+  "statsAria": "Statistiques",
+  "engLevelPrefix": "Niveau"
+ },
+ "it": {
+  "pageTitle": "Amr Osama Mahdey | Specialista di supporto IT — Portfolio personale",
+  "navAbout": "Chi sono",
+  "navExperience": "Esperienza",
+  "navSkills": "Competenze",
+  "navHelp": "Come posso aiutarti?",
+  "navProjects": "Progetti",
+  "navYoutube": "Canale YouTube",
+  "navContact": "Contattami",
+  "themeToDark": "🌙 Scuro",
+  "themeToLight": "☀️ Chiaro",
+  "xnavLabel": "Siti di Amr Mahdey",
+  "xnavBrand": "Amr Mahdey • App",
+  "xnavPortal": "App",
+  "xnavCcna": "Impara CCNA",
+  "xnavCvsite": "Creatore di CV",
+  "xnavJobsearch": "Ricerca lavoro",
+  "xnavHr": "HR e personale",
+  "xnavFreetools": "Strumenti gratuiti",
+  "xnavPortfolio": "Portfolio personale",
+  "xnavAppsstore": "Negozio di app",
+  "xnavEnglish": "Impara l'inglese",
+  "heroLead": "Specialista di supporto IT — aiuto le persone a riparare i loro dispositivi e le loro reti, e creo strumenti gratuiti in arabo che spiegano le reti e il supporto tecnico e semplificano il lavoro HR.",
+  "heroCtaProjects": "Vedi i miei progetti →",
+  "heroCtaContact": "Contattami",
+  "statResidence": "Residenza — Egitto",
+  "statSinceBold": "Dal 2017",
+  "statSince": "Esperienza pratica nel supporto tecnico e nella gestione di locali",
+  "statShifts": "Accetto turni a rotazione: notti, fine settimana e festivi",
+  "gradeLabel": "Voto",
+  "secAbout": "👋 Chi sono",
+  "aboutLead": "Chi sono, in breve e senza esagerazioni.",
+  "secExperience": "💼 La mia esperienza — in ordine",
+  "expLead": "Il mio percorso professionale, dall'inizio a oggi.",
+  "expDate2": "2022 – giugno 2023",
+  "expDate3": "Settembre 2025 – oggi",
+  "expCurrentTag": "Lavoro attuale",
+  "eduTitle": "🎓 Istruzione",
+  "secSkills": "🛠️ Le mie competenze — onestamente",
+  "skillTech": "Supporto tecnico",
+  "skillHr": "HR e affari del personale",
+  "skillEng": "Lingua inglese",
+  "engRead": "Lettura e scrittura",
+  "engSpeak": "Parlato e ascolto",
+  "honestTitle": "In tutta onestà",
+  "secHelp": "🤝 Come posso aiutarti?",
+  "helpLead": "Queste sono cose che so fare davvero — ogni riga viene dalle competenze e dall'esperienza in questa pagina, senza esagerazioni:",
+  "secProjects": "🚀 I miei progetti",
+  "projLead": "Strumenti e siti gratuiti che ho creato in arabo — funzionano nel browser, senza registrazione e senza costi.",
+  "subApps": "Applicazioni (4) — dal Portale App",
+  "projNetTitle": "NetTools — Strumenti di rete",
+  "projHubTitle": "Job Hunt Hub — Ricerca lavoro",
+  "projHrTitle": "App HR — Affari del personale",
+  "projCvTitle": "Creatore di CV — Creatore di CV (App)",
+  "openNettools": "Apri NetTools →",
+  "openHub": "Apri Job Hunt Hub →",
+  "openHr": "Apri l'app HR →",
+  "openCv": "Apri il creatore di CV →",
+  "subSites": "Siti indipendenti (8) — ognuno con il proprio link",
+  "siteCcnaTitle": "Sito per imparare CCNA (in arabo)",
+  "siteCvTitle": "Creatore di CV — Sito indipendente",
+  "siteJobTitle": "Sito di ricerca lavoro",
+  "siteHrTitle": "Sito HR e personale",
+  "siteFreeTitle": "Sito di strumenti gratuiti",
+  "siteEngTitle": "Sito per imparare l'inglese — English Learn",
+  "siteStoreTitle": "Negozio di app",
+  "sitePortfolioTitle": "Questo portfolio personale",
+  "openSite": "Apri il sito →",
+  "openStore": "Apri il negozio →",
+  "youAreHere": "Sei qui — questa pagina",
+  "youAreHereTag": "Sei qui ora",
+  "secYoutube": "Canale YouTube — «Networks with Amr» (شبكات مع عمرو)",
+  "ytLead": "Un canale in arabo che spiega le reti e CCNA — in preparazione.",
+  "secContact": "📬 Contattami",
+  "contactLeadPrefix": "Cerco lavoro come",
+  "contactCardTitle": "Cerco lavoro come",
+  "residenceLabel": "Residenza:",
+  "workCityNote": "Sadate City è solo la mia città di lavoro, non la mia residenza.",
+  "contactAvail": "— disponibile a lavorare in Egitto e nel Golfo, e accetto <b>turni a rotazione 24/7</b>.",
+  "footerNote": "Portfolio personale di Amr Osama Mahdey — Specialista di supporto IT.",
+  "footerLabel": "Tutti i miei siti:",
+  "statsAria": "Statistiche",
+  "engLevelPrefix": "Livello"
+ },
+ "es": {
+  "pageTitle": "Amr Osama Mahdey | Especialista en soporte de TI — Portafolio personal",
+  "navAbout": "Sobre mí",
+  "navExperience": "Experiencia",
+  "navSkills": "Habilidades",
+  "navHelp": "¿Cómo puedo ayudarte?",
+  "navProjects": "Proyectos",
+  "navYoutube": "Canal de YouTube",
+  "navContact": "Contáctame",
+  "themeToDark": "🌙 Oscuro",
+  "themeToLight": "☀️ Claro",
+  "xnavLabel": "Sitios de Amr Mahdey",
+  "xnavBrand": "Amr Mahdey • Aplicaciones",
+  "xnavPortal": "Aplicaciones",
+  "xnavCcna": "Aprender CCNA",
+  "xnavCvsite": "Creador de CV",
+  "xnavJobsearch": "Buscar empleo",
+  "xnavHr": "RR. HH. y personal",
+  "xnavFreetools": "Herramientas gratuitas",
+  "xnavPortfolio": "Portafolio personal",
+  "xnavAppsstore": "Tienda de aplicaciones",
+  "xnavEnglish": "Aprender inglés",
+  "heroLead": "Especialista en soporte de TI — ayudo a la gente a reparar sus dispositivos y redes, y creo herramientas gratuitas en árabe que explican las redes y el soporte técnico y simplifican el trabajo de RR. HH.",
+  "heroCtaProjects": "Ver mis proyectos →",
+  "heroCtaContact": "Contáctame",
+  "statResidence": "Residencia — Egipto",
+  "statSinceBold": "Desde 2017",
+  "statSince": "Experiencia práctica en soporte técnico y gestión de locales",
+  "statShifts": "Acepto turnos rotativos: noches, fines de semana y festivos",
+  "gradeLabel": "Calificación",
+  "secAbout": "👋 Sobre mí",
+  "aboutLead": "Quién soy, brevemente y sin exagerar.",
+  "secExperience": "💼 Mi experiencia — en orden",
+  "expLead": "Mi trayectoria profesional, desde el principio hasta hoy.",
+  "expDate2": "2022 – junio de 2023",
+  "expDate3": "Septiembre de 2025 – actualidad",
+  "expCurrentTag": "Trabajo actual",
+  "eduTitle": "🎓 Educación",
+  "secSkills": "🛠️ Mis habilidades — con honestidad",
+  "skillTech": "Soporte técnico",
+  "skillHr": "RR. HH. y asuntos de personal",
+  "skillEng": "Idioma inglés",
+  "engRead": "Lectura y escritura",
+  "engSpeak": "Hablar y escuchar",
+  "honestTitle": "Con total honestidad",
+  "secHelp": "🤝 ¿Cómo puedo ayudarte?",
+  "helpLead": "Estas son cosas que realmente puedo hacer — cada línea proviene de las habilidades y la experiencia de esta página, sin exagerar:",
+  "secProjects": "🚀 Mis proyectos",
+  "projLead": "Herramientas y sitios gratuitos que creé en árabe — funcionan en el navegador, sin registro y sin costo.",
+  "subApps": "Aplicaciones (4) — desde el Portal de aplicaciones",
+  "projNetTitle": "NetTools — Herramientas de red",
+  "projHubTitle": "Job Hunt Hub — Búsqueda de empleo",
+  "projHrTitle": "App de RR. HH. — Asuntos de personal",
+  "projCvTitle": "Creador de CV — Creador de CV (app)",
+  "openNettools": "Abrir NetTools →",
+  "openHub": "Abrir Job Hunt Hub →",
+  "openHr": "Abrir la app de RR. HH. →",
+  "openCv": "Abrir el creador de CV →",
+  "subSites": "Sitios independientes (8) — cada uno con su propio enlace",
+  "siteCcnaTitle": "Sitio para aprender CCNA (en árabe)",
+  "siteCvTitle": "Creador de CV — Sitio independiente",
+  "siteJobTitle": "Sitio de búsqueda de empleo",
+  "siteHrTitle": "Sitio de RR. HH. y personal",
+  "siteFreeTitle": "Sitio de herramientas gratuitas",
+  "siteEngTitle": "Sitio para aprender inglés — English Learn",
+  "siteStoreTitle": "Tienda de aplicaciones",
+  "sitePortfolioTitle": "Este portafolio personal",
+  "openSite": "Abrir el sitio →",
+  "openStore": "Abrir la tienda →",
+  "youAreHere": "Estás aquí — esta página",
+  "youAreHereTag": "Estás aquí",
+  "secYoutube": "Canal de YouTube — «Networks with Amr» (شبكات مع عمرو)",
+  "ytLead": "Un canal en árabe que explica las redes y CCNA — en preparación.",
+  "secContact": "📬 Contáctame",
+  "contactLeadPrefix": "Busco trabajo como",
+  "contactCardTitle": "Busco trabajo como",
+  "residenceLabel": "Residencia:",
+  "workCityNote": "Sadate City es solo mi ciudad de trabajo, no mi residencia.",
+  "contactAvail": "— disponible para trabajar en Egipto y el Golfo, y acepto <b>turnos rotativos 24/7</b>.",
+  "footerNote": "Portafolio personal de Amr Osama Mahdey — Especialista en soporte de TI.",
+  "footerLabel": "Todos mis sitios:",
+  "statsAria": "Estadísticas",
+  "engLevelPrefix": "Nivel"
+ },
+ "de": {
+  "pageTitle": "Amr Osama Mahdey | IT-Support-Spezialist — Persönliches Portfolio",
+  "navAbout": "Über mich",
+  "navExperience": "Erfahrung",
+  "navSkills": "Fähigkeiten",
+  "navHelp": "Wie kann ich helfen?",
+  "navProjects": "Projekte",
+  "navYoutube": "YouTube-Kanal",
+  "navContact": "Kontakt",
+  "themeToDark": "🌙 Dunkel",
+  "themeToLight": "☀️ Hell",
+  "xnavLabel": "Amr Mahdeys Websites",
+  "xnavBrand": "Amr Mahdey • Apps",
+  "xnavPortal": "Apps",
+  "xnavCcna": "CCNA lernen",
+  "xnavCvsite": "Lebenslauf-Builder",
+  "xnavJobsearch": "Jobsuche",
+  "xnavHr": "Personalwesen",
+  "xnavFreetools": "Kostenlose Tools",
+  "xnavPortfolio": "Persönliches Portfolio",
+  "xnavAppsstore": "App-Store",
+  "xnavEnglish": "Englisch lernen",
+  "heroLead": "IT-Support-Spezialist — ich helfe Menschen, ihre Geräte und Netzwerke zu reparieren, und baue kostenlose Tools auf Arabisch, die Netzwerke und technischen Support erklären und die Personalarbeit vereinfachen.",
+  "heroCtaProjects": "Meine Projekte ansehen →",
+  "heroCtaContact": "Kontakt aufnehmen",
+  "statResidence": "Wohnort — Ägypten",
+  "statSinceBold": "Seit 2017",
+  "statSince": "Praktische Erfahrung im technischen Support und in der Leitung von Spielstätten",
+  "statShifts": "Ich akzeptiere rotierende Schichten: Nachts, Wochenenden und Feiertage",
+  "gradeLabel": "Note",
+  "secAbout": "👋 Über mich",
+  "aboutLead": "Wer ich bin, kurz und ohne Übertreibung.",
+  "secExperience": "💼 Meine Erfahrung — in Reihenfolge",
+  "expLead": "Mein beruflicher Weg von Anfang bis heute.",
+  "expDate2": "2022 – Juni 2023",
+  "expDate3": "September 2025 – heute",
+  "expCurrentTag": "Aktuelle Stelle",
+  "eduTitle": "🎓 Ausbildung",
+  "secSkills": "🛠️ Meine Fähigkeiten — ehrlich",
+  "skillTech": "Technischer Support",
+  "skillHr": "Personalwesen",
+  "skillEng": "Englische Sprache",
+  "engRead": "Lesen und Schreiben",
+  "engSpeak": "Sprechen und Hören",
+  "honestTitle": "In aller Ehrlichkeit",
+  "secHelp": "🤝 Wie kann ich Ihnen helfen?",
+  "helpLead": "Das sind Dinge, die ich wirklich kann — jede Zeile stammt aus den Fähigkeiten und der Erfahrung auf dieser Seite, ohne Übertreibung:",
+  "secProjects": "🚀 Meine Projekte",
+  "projLead": "Kostenlose Tools und Websites, die ich auf Arabisch gebaut habe — sie laufen im Browser, ohne Anmeldung und ohne Kosten.",
+  "subApps": "Anwendungen (4) — aus dem Apps-Portal",
+  "projNetTitle": "NetTools — Netzwerk-Tools",
+  "projHubTitle": "Job Hunt Hub — Jobsuche",
+  "projHrTitle": "HR-App — Personalwesen",
+  "projCvTitle": "Lebenslauf-Builder — Lebenslauf-Builder (App)",
+  "openNettools": "NetTools öffnen →",
+  "openHub": "Job Hunt Hub öffnen →",
+  "openHr": "HR-App öffnen →",
+  "openCv": "Lebenslauf-Builder öffnen →",
+  "subSites": "Eigenständige Websites (8) — jede mit eigenem Link",
+  "siteCcnaTitle": "CCNA-Lernseite (auf Arabisch)",
+  "siteCvTitle": "Lebenslauf-Builder — eigenständige Website",
+  "siteJobTitle": "Jobsuche-Website",
+  "siteHrTitle": "Personalwesen-Website",
+  "siteFreeTitle": "Website für kostenlose Tools",
+  "siteEngTitle": "Englisch-Lernseite — English Learn",
+  "siteStoreTitle": "App-Store",
+  "sitePortfolioTitle": "Dieses persönliche Portfolio",
+  "openSite": "Website öffnen →",
+  "openStore": "Store öffnen →",
+  "youAreHere": "Sie sind hier — diese Seite",
+  "youAreHereTag": "Sie sind hier",
+  "secYoutube": "YouTube-Kanal — „Networks with Amr“ (شبكات مع عمرو)",
+  "ytLead": "Ein arabischer Kanal, der Netzwerke und CCNA erklärt — in Vorbereitung.",
+  "secContact": "📬 Kontakt",
+  "contactLeadPrefix": "Ich suche eine Stelle als",
+  "contactCardTitle": "Ich suche eine Stelle als",
+  "residenceLabel": "Wohnort:",
+  "workCityNote": "Sadat City ist nur meine Arbeitsstadt, nicht mein Wohnort.",
+  "contactAvail": "— verfügbar für Arbeit in Ägypten und am Golf, und ich akzeptiere <b>rotierende 24/7-Schichten</b>.",
+  "footerNote": "Persönliches Portfolio von Amr Osama Mahdey — IT-Support-Spezialist.",
+  "footerLabel": "Alle meine Websites:",
+  "statsAria": "Statistiken",
+  "engLevelPrefix": "Niveau"
+ },
+ "tr": {
+  "pageTitle": "Amr Osama Mahdey | BT Destek Uzmanı — Kişisel Portföy",
+  "navAbout": "Hakkımda",
+  "navExperience": "Deneyim",
+  "navSkills": "Beceriler",
+  "navHelp": "Nasıl yardımcı olabilirim?",
+  "navProjects": "Projeler",
+  "navYoutube": "YouTube kanalı",
+  "navContact": "İletişim",
+  "themeToDark": "🌙 Koyu",
+  "themeToLight": "☀️ Açık",
+  "xnavLabel": "Amr Mahdey'in siteleri",
+  "xnavBrand": "Amr Mahdey • Uygulamalar",
+  "xnavPortal": "Uygulamalar",
+  "xnavCcna": "CCNA Öğren",
+  "xnavCvsite": "CV Oluşturucu",
+  "xnavJobsearch": "İş Arama",
+  "xnavHr": "İK ve Personel",
+  "xnavFreetools": "Ücretsiz Araçlar",
+  "xnavPortfolio": "Kişisel Portföy",
+  "xnavAppsstore": "Uygulama Mağazası",
+  "xnavEnglish": "İngilizce Öğren",
+  "heroLead": "BT Destek Uzmanı — insanların cihazlarını ve ağlarını düzeltmelerine yardımcı oluyorum ve ağları ve teknik desteği açıklayan, İK işlerini kolaylaştıran ücretsiz Arapça araçlar geliştiriyorum.",
+  "heroCtaProjects": "Projelerime bak →",
+  "heroCtaContact": "Bana ulaşın",
+  "statResidence": "İkamet — Mısır",
+  "statSinceBold": "2017'den beri",
+  "statSince": "Teknik destek ve mekân yönetiminde pratik deneyim",
+  "statShifts": "Dönüşümlü vardiyaları kabul ediyorum: gece, hafta sonu ve tatiller",
+  "gradeLabel": "Not",
+  "secAbout": "👋 Hakkımda",
+  "aboutLead": "Kim olduğum, kısaca ve abartmadan.",
+  "secExperience": "💼 Deneyimim — sırayla",
+  "expLead": "Başlangıçtan bugüne kariyer yolum.",
+  "expDate2": "2022 – Haziran 2023",
+  "expDate3": "Eylül 2025 – günümüz",
+  "expCurrentTag": "Mevcut iş",
+  "eduTitle": "🎓 Eğitim",
+  "secSkills": "🛠️ Becerilerim — dürüstçe",
+  "skillTech": "Teknik Destek",
+  "skillHr": "İK ve Personel İşleri",
+  "skillEng": "İngilizce",
+  "engRead": "Okuma ve yazma",
+  "engSpeak": "Konuşma ve dinleme",
+  "honestTitle": "Tam bir dürüstlükle",
+  "secHelp": "🤝 Size nasıl yardımcı olabilirim?",
+  "helpLead": "Bunlar gerçekten yapabildiğim şeyler — her satır bu sayfadaki becerilerimden ve deneyimimden geliyor, abartısız:",
+  "secProjects": "🚀 Projelerim",
+  "projLead": "Arapça oluşturduğum ücretsiz araçlar ve siteler — tarayıcıda çalışır, kayıt gerekmez ve ücretsizdir.",
+  "subApps": "Uygulamalar (4) — Uygulama Portalı'ndan",
+  "projNetTitle": "NetTools — Ağ Araçları",
+  "projHubTitle": "Job Hunt Hub — İş Arama",
+  "projHrTitle": "İK Uygulaması — Personel İşleri",
+  "projCvTitle": "CV Oluşturucu — CV Oluşturucu (Uygulama)",
+  "openNettools": "NetTools'u aç →",
+  "openHub": "Job Hunt Hub'ı aç →",
+  "openHr": "İK uygulamasını aç →",
+  "openCv": "CV Oluşturucu'yu aç →",
+  "subSites": "Bağımsız siteler (8) — her birinin kendi bağlantısı var",
+  "siteCcnaTitle": "CCNA Öğrenme Sitesi (Arapça)",
+  "siteCvTitle": "CV Oluşturucu — Bağımsız Site",
+  "siteJobTitle": "İş Arama Sitesi",
+  "siteHrTitle": "İK ve Personel Sitesi",
+  "siteFreeTitle": "Ücretsiz Araçlar Sitesi",
+  "siteEngTitle": "İngilizce Öğrenme Sitesi — English Learn",
+  "siteStoreTitle": "Uygulama Mağazası",
+  "sitePortfolioTitle": "Bu Kişisel Portföy",
+  "openSite": "Siteyi aç →",
+  "openStore": "Mağazayı aç →",
+  "youAreHere": "Buradasınız — bu sayfa",
+  "youAreHereTag": "Şu an buradasınız",
+  "secYoutube": "YouTube Kanalı — “Networks with Amr” (شبكات مع عمرو)",
+  "ytLead": "Ağları ve CCNA'yı açıklayan Arapça bir kanal — hazırlık aşamasında.",
+  "secContact": "📬 Bana ulaşın",
+  "contactLeadPrefix": "Şu işi arıyorum:",
+  "contactCardTitle": "Şu işi arıyorum:",
+  "residenceLabel": "İkamet:",
+  "workCityNote": "Sadat City yalnızca çalışma şehrimdir, ikamet yerim değildir.",
+  "contactAvail": "— Mısır'da ve Körfez'de çalışmaya açığım ve <b>dönüşümlü 24/7 vardiyaları</b> kabul ediyorum.",
+  "footerNote": "Amr Osama Mahdey'in kişisel portföyü — BT Destek Uzmanı.",
+  "footerLabel": "Tüm sitelerim:",
+  "statsAria": "İstatistikler",
+  "engLevelPrefix": "Seviye"
+ }
+};
+var LANGS = ["ar","en","fr","it","es","de","tr"];
+var LANG_NAMES = {ar:"\u0627\u0644\u0639\u0631\u0628\u064a\u0629",en:"English",fr:"Fran\u00e7ais",it:"Italiano",es:"Espa\u00f1ol",de:"Deutsch",tr:"T\u00fcrk\u00e7e"};
+var currentLang = "en";
+function t(lang,key){var d=DICT[lang]||{};if(d[key]!=null)return d[key];if(DICT.en[key]!=null)return DICT.en[key];return DICT.ar[key]||"";}
+function applyLang(lang){
+  if(LANGS.indexOf(lang)<0)lang="en";
+  currentLang=lang;
+  var root=document.documentElement;
+  root.lang=lang;
+  root.dir=(lang==="ar")?"rtl":"ltr";
+  var els=document.querySelectorAll("[data-i18n]");
+  for(var i=0;i<els.length;i++){var k=els[i].getAttribute("data-i18n");els[i].innerHTML=t(lang,k);}
+  var ae=document.querySelectorAll("[data-i18n-aria]");
+  for(var j=0;j<ae.length;j++){ae[j].setAttribute("aria-label",t(lang,ae[j].getAttribute("data-i18n-aria")));}
+  document.title=t(lang,"pageTitle");
+  var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",t(lang,"metaDesc"));
+  var ll=document.getElementById("langLabel");if(ll)ll.textContent=LANG_NAMES[lang]||lang;
+  var tb=document.getElementById("themeBtn");if(tb){tb.textContent=t(lang,root.getAttribute("data-theme")==="dark"?"themeToLight":"themeToDark");}
+  updateLangMenu();
+  try{localStorage.setItem("amr-lang-v1",lang);}catch(e){}
+  try{if(typeof window.__applyProfile==="function")window.__applyProfile(lang);}catch(e){}
+  try{if(typeof window.amrStatsRender==="function")window.amrStatsRender();}catch(e){}
+}
+/* ROUND22-LANG-MENU v1 (portal): dropdown menu, one tap to pick. */
+function langMenuItems(){return Array.prototype.slice.call(document.querySelectorAll('#langMenu [role="menuitemradio"]'));}
+function updateLangMenu(){
+  var m=document.getElementById("langMenu");if(!m)return;
+  var items=langMenuItems();
+  for(var i=0;i<items.length;i++){
+    var on=items[i].getAttribute("data-lang")===currentLang;
+    items[i].setAttribute("aria-checked",on?"true":"false");
+    if(on)items[i].classList.add("on");else items[i].classList.remove("on");
+  }
+}
+function openLangMenu(){
+  var m=document.getElementById("langMenu"),b=document.getElementById("langBtn");
+  if(!m||!b)return;
+  m.hidden=false;b.setAttribute("aria-expanded","true");updateLangMenu();
+  var r=m.getBoundingClientRect();
+  var vw=(window.visualViewport&&window.visualViewport.width)||window.innerWidth||document.documentElement.clientWidth;
+  var dx=0;
+  if(r.right>vw-8)dx=(vw-8)-r.right;
+  if(r.left+dx<8)dx=8-r.left;
+  m.style.transform=dx?("translateX("+dx+"px)"):"";
+  var cur=m.querySelector(".on")||langMenuItems()[0];
+  if(cur)cur.focus();
+}
+function closeLangMenu(refocus){
+  var m=document.getElementById("langMenu"),b=document.getElementById("langBtn");
+  if(!m||!b||m.hidden)return;
+  m.hidden=true;b.setAttribute("aria-expanded","false");m.style.transform="";
+  if(refocus)b.focus();
+}
+function toggleLangMenu(ev){if(ev)ev.stopPropagation();var m=document.getElementById("langMenu");if(!m)return;if(m.hidden)openLangMenu();else closeLangMenu(false);}
+function selectLangMenu(l){applyLang(l);closeLangMenu(false);}
+document.addEventListener("click",function(ev){var w=(ev.target&&ev.target.closest)?ev.target.closest(".lang-wrap"):null;if(!w)closeLangMenu(false);});
+document.addEventListener("keydown",function(ev){
+  var m=document.getElementById("langMenu");if(!m||m.hidden)return;
+  if(ev.key==="Escape"){ev.preventDefault();closeLangMenu(true);return;}
+  if(ev.key==="ArrowDown"||ev.key==="ArrowUp"){
+    ev.preventDefault();
+    var items=langMenuItems();if(!items.length)return;
+    var idx=items.indexOf(document.activeElement);
+    if(idx<0)idx=(ev.key==="ArrowDown")?-1:0;
+    var next=(ev.key==="ArrowDown")?(idx+1)%items.length:(idx-1+items.length)%items.length;
+    items[next].focus();
+  }
+});
+try{
+  var __lb=document.getElementById("langBtn");if(__lb)__lb.addEventListener("click",function(ev){toggleLangMenu(ev);});
+  var __mi=document.querySelectorAll("#langMenu [data-lang]");
+  for(var __q=0;__q<__mi.length;__q++){__mi[__q].addEventListener("click",function(){selectLangMenu(this.getAttribute("data-lang"));});}
+}catch(e){}
+try{
+  var savedLang=null;try{savedLang=localStorage.getItem("amr-lang-v1");}catch(e){}
+  applyLang(savedLang||"en");
+}catch(e){try{applyLang("en");}catch(e2){}}
+</script>
+
+<script>
 /* ---------- profile data: single source of truth ----------
-   data/profile-v1.json (copy of shared/data/profile-v1.json) feeds
-   every fact and link on this page. Elements marked [data-p] get
-   their text from the JSON, [data-plink] get their href. The static
-   HTML below is an identical fallback, so the page still reads
-   correctly if the JSON cannot be fetched (e.g. opened as a file). */
+   data/profile-v1.json feeds every fact and link on this page.
+   Elements marked [data-p] get their text from the JSON in the CURRENT
+   language (key + "." + lang, fallback EN then AR); keys already suffixed
+   .ar/.en (the bilingual hero name) are used as-is. [data-plink] get
+   their href. The static HTML is an identical English fallback, so the
+   page still reads correctly if the JSON cannot be fetched. */
+var __profile = null;
+function __resolve(obj,path){return path.split('.').reduce(function(o,k){return (o&&o[k]!==undefined)?o[k]:undefined;},obj);}
+function __applyProfile(lang){
+  if(!__profile)return;
+  document.querySelectorAll('[data-p]').forEach(function(el){
+    var key=el.getAttribute('data-p');var v;
+    if(/(\.ar|\.en)$/.test(key)){v=__resolve(__profile,key);}
+    else{
+      v=__resolve(__profile,key+'.'+lang);
+      if(typeof v!=='string')v=__resolve(__profile,key+'.en');
+      if(typeof v!=='string')v=__resolve(__profile,key+'.ar');
+      if(typeof v!=='string')v=__resolve(__profile,key);
+    }
+    if(typeof v==='string')el.textContent=v;
+  });
+}
+window.__applyProfile = __applyProfile;
 (function(){
-  function resolve(obj,path){return path.split('.').reduce(function(o,k){return (o&&o[k]!==undefined)?o[k]:undefined;},obj);}
   fetch('data/profile-v1.json').then(function(r){if(!r.ok)throw new Error('profile '+r.status);return r.json();}).then(function(p){
-    document.querySelectorAll('[data-p]').forEach(function(el){var v=resolve(p,el.getAttribute('data-p'));if(typeof v==='string')el.textContent=v;});
-    document.querySelectorAll('[data-plink]').forEach(function(a){var v=resolve(p,a.getAttribute('data-plink'));if(typeof v==='string')a.href=v;});
+    __profile=p;
+    __applyProfile(currentLang||'en');
+    document.querySelectorAll('[data-plink]').forEach(function(a){var v=__resolve(p,a.getAttribute('data-plink'));if(typeof v==='string')a.href=v;});
   }).catch(function(){/* static fallback content stays in place */});
 })();
 
@@ -586,7 +1372,7 @@ var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function setTheme(mode){
   root.setAttribute('data-theme',mode);
-  themeBtn.textContent=mode==='dark'?'☀️ نهاري':'🌙 ليلي';
+  themeBtn.textContent=t(currentLang,mode==='dark'?'themeToLight':'themeToDark');
   try{localStorage.setItem('portfolio-theme',mode);}catch(e){}
 }
 themeBtn.addEventListener('click',function(){
@@ -604,14 +1390,15 @@ document.querySelectorAll('nav a[href^="#"]').forEach(function(a){
   });
 });
 </script>
+
 <script>
 /* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
-var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
+var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
 </script>
 <script>
 /* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
    CANONICAL SNIPPET v2 — inline this whole block into every app and site file.
-   Worker replaces portfolio and ar only ('en' for apps, 'ar' for sites).
+   Portfolio: DEFAULT_LANG 'en' after the 2026-11-30 language flip (was 'ar').
    App IDs: nettools | hub | hr | cvbuilder | english | portal |
             ccna | cvsite | jobsearch | hrpersonnel | freetools | portfolio |
             appsstore | englishsite
@@ -659,7 +1446,7 @@ var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.
    ========================================================================== */
 (function () {
   var APP_ID = 'portfolio';
-  var DEFAULT_LANG = 'ar';
+  var DEFAULT_LANG = 'en';
   var LS_KEY = 'amr-stats-v1';
   var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
   var cloudAttempted = false, cloudReady = false, analyticsDone = false;
@@ -753,7 +1540,7 @@ var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.
     try {
       if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
     } catch (e) {}
-    return { apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
+    return { apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
   }
   function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
 
