@@ -45,14 +45,21 @@ nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:14px}
 .stat b{display:block;font-size:1.25rem;color:var(--gold)}
 .stat span{font-size:.9rem;color:#CFE0F2}
-section{padding:36px 0}
+section{padding:36px 0;scroll-margin-top:88px}
+.nowrap{white-space:nowrap}
 h2{font-size:1.5rem;margin-bottom:6px}
 .lead{color:var(--muted);margin-bottom:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .grid{display:grid;gap:14px}
 .grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid.cols-2x2{grid-template-columns:repeat(2,1fr)}
 .grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid.cols-3x3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.grid.cols-3x3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid.cols-2x2{grid-template-columns:1fr}.grid.cols-3x3{grid-template-columns:1fr}}
 .tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.yt-badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:22px;background:#FF0000;border-radius:6px;vertical-align:-4px;margin-inline-end:4px;flex:none}
+.yt-badge svg{display:block}
 .note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
 ul{padding-inline-start:20px}
 .checklist{list-style:none;padding:0}
@@ -82,7 +89,7 @@ ul{padding-inline-start:20px}
 footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
 footer a{color:var(--gold)}
 footer .credit{color:#fff;font-weight:700}
-@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}.topbar{gap:8px}}
+@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}.topbar{gap:8px}section[id]{scroll-margin-top:200px}}
 </style>
 </head>
 <body>
@@ -127,7 +134,7 @@ footer .credit{color:#fff;font-weight:700}
     <div class="card">
       <p>أنا <b>عمرو أسامة مهدي</b>، أخصائي دعم تقنية المعلومات، من <b>الشهداء، المنوفية، مصر</b>. تخرجت في <b>بكالوريوس نظم معلومات الأعمال (BIS) 2021–2025</b> من المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة، بتقدير <b>جيد</b>.</p>
       <p style="margin-top:10px">بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b>أخصائي موارد بشرية وشؤون عاملين</b> في شركة الأهرام للتنمية الصناعية بمدينة السادات — وهي مدينة عملي فقط، وليست محل إقامتي.</p>
-      <p style="margin-top:10px">أبحث عن وظيفة <b>IT Support Specialist</b>: الخليج أولاً — <b>السعودية، الكويت، البحرين، قطر</b> — ثم المنوفية، ثم القاهرة والجيزة. وأقبل <b>الورديات الدوّارة 24/7</b>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
+      <p style="margin-top:10px">أبحث عن وظيفة <b>IT Support Specialist</b>: الخليج أولاً — <b>السعودية، الكويت، البحرين، قطر</b> — ثم المنوفية، ثم القاهرة والجيزة. وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
       <div class="note">💡 أبني أدوات مجانية بالعربي — حاسبات شبكات، وبنك أسئلة CCNA، وتطبيق شؤون عاملين، وباني سيرة ذاتية — لأن التعلم العملي هو الطريق الأسرع للشغل الحقيقي.</div>
     </div>
   </div>
@@ -173,7 +180,7 @@ footer .credit{color:#fff;font-weight:700}
   <div class="wrap">
     <h2>🛠️ مهاراتي — بصراحة</h2>
     <p class="lead">أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء.</p>
-    <div class="grid cols-2">
+    <div class="grid cols-2x2">
       <div class="card">
         <h3>الدعم الفني</h3>
         <ul class="checklist">
@@ -218,7 +225,7 @@ footer .credit{color:#fff;font-weight:700}
   <div class="wrap">
     <h2>🚀 مشاريعي</h2>
     <p class="lead">أدوات ومواقع مجانية بنيتها بالعربي — تعمل من المتصفح، من غير تسجيل ومن غير فلوس.</p>
-    <div class="grid cols-3">
+    <div class="grid cols-3x3">
       <div class="card project">
         <h3>بوابة التطبيقات</h3>
         <p>كل تطبيقاتي في مكان واحد: NetTools و Job Hunt Hub وتطبيق HR وباني السيرة الذاتية.</p>
@@ -255,7 +262,7 @@ footer .credit{color:#fff;font-weight:700}
 
 <section id="youtube">
   <div class="wrap">
-    <h2>🎥 قناة يوتيوب — «شبكات مع عمرو»</h2>
+    <h2><span class="yt-badge" aria-hidden="true"><svg width="13" height="9" viewBox="0 0 13 9"><path d="M1 0.5 L12 4.5 L1 8.5 Z" fill="#fff"/></svg></span> قناة يوتيوب — «شبكات مع عمرو»</h2>
     <p class="lead">قناة عربية لشرح الشبكات و CCNA — قيد التحضير.</p>
     <div class="card">
       <p>قناة <b>«شبكات مع عمرو»</b> — شرح الشبكات و CCNA بالعربي، فيديو 8–10 دقائق كل أسبوع. أول فيديو: <b>«إيه هو الـ Subnetting؟ شرح من الصفر»</b> — قريباً.</p>
