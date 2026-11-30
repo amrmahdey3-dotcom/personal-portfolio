@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>عمرو أسامة مهدي — Amr Osama Mahdey | IT Support Specialist</title>
 <meta name="description" content="الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات. خبرة في الدعم الفني وشؤون الموظفين، ومشاريع مجانية بالعربي: NetTools وتطبيق HR و Job Hunt Hub وباني السيرة الذاتية وموقع تعلّم CCNA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <style>
 :root{
   --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --brand:#1F4E8C; --brand-2:#2E6DB4;
@@ -45,7 +46,7 @@ nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:14px}
 .stat b{display:block;font-size:1.25rem;color:var(--gold)}
 .stat span{font-size:.9rem;color:#CFE0F2}
-section{padding:36px 0;scroll-margin-top:88px}
+section{padding:36px 0;scroll-margin-top:150px}
 .nowrap{white-space:nowrap}
 h2{font-size:1.5rem;margin-bottom:6px}
 .lead{color:var(--muted);margin-bottom:18px}
@@ -57,6 +58,8 @@ h2{font-size:1.5rem;margin-bottom:6px}
 .grid.cols-3x3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:860px){.grid.cols-3x3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.grid.cols-2x2{grid-template-columns:1fr}.grid.cols-3x3{grid-template-columns:1fr}}
+.subhead{margin:24px 0 12px;font-size:1.15rem}
+.subhead:first-of-type{margin-top:0}
 .tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:700}
 .yt-badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:22px;background:#FF0000;border-radius:6px;vertical-align:-4px;margin-inline-end:4px;flex:none}
 .yt-badge svg{display:block}
@@ -89,7 +92,170 @@ ul{padding-inline-start:20px}
 footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
 footer a{color:var(--gold)}
 footer .credit{color:#fff;font-weight:700}
-@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}.topbar{gap:8px}section[id]{scroll-margin-top:200px}}
+@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}.topbar{gap:8px}section[id]{scroll-margin-top:220px}}
+/* ============================================================
+   Shared cross-links bar — copied from shared/nav-v1.html v1
+   (SHA-256 458c898d2380a36f0b65c0146cfb8ac4bb68acbba3d0563dc062f686133e9e33).
+   Links to all 8 sites + apps portal + LinkedIn + GitHub.
+   ============================================================ */
+.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
+.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.amui-xnav-row::-webkit-scrollbar{display:none}
+.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand span{color:var(--gold,#FFD666)}
+.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
+.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
+.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
+.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
+.amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
+.amui-xfoot a:hover{color:#fff;text-decoration:underline}
+.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
+.amui-xfoot-credit b{color:#fff}
+.amui-xfoot-note{flex:1 1 100%;margin:0;font-size:.92rem;color:#CFE0F2}
+.amui-xfoot-label{color:#fff;font-weight:700;font-size:.92rem}
+/* Site override: the shared bar is sticky in nav-v1.html, but this site
+   already has its own sticky header — two sticky bars at top:0 would
+   overlap and the shared bar would cover the site header when scrolled.
+   The bar stays at the top of the page and scrolls away; the site
+   header remains the sticky one. */
+.amui-xnav{position:static !important}
+/* AMUI:START — Amr Mahdey UI shared snippet v1 (extracted 2026-11-30)
+   Source: ~/workspace/apps/template/amr-mahdey-ui.css v7.0 (round 31 / publish 19).
+   Contains ONLY what is provably shared across the apps:
+   (1) the v5 extension tokens (section A) — byte-identical in all 5 app files;
+   (2) the RTL-hardening rules (section D, round 31) + the one [dir="rtl"] rule
+       from section C (switch knob direction).
+   DELIBERATELY EXCLUDED:
+   - Base palette / type / spacing tokens (:root light + body.dark) — drift-audit §B:
+     CV Builder's values differ; unifying them now would change its pixels.
+   - The icon registry (section B, 64 --ic-* data-URI vars) — provably shared in the
+     apps, but the sites use their own inline SVG icons; registry lives at
+     ~/workspace/apps/template/icons.json if a site agent needs it.
+   - Section C shared rules (buttons, cards, modals, toasts, grids) — they reference
+     per-app tokens (--brand, --surface, --line, ...) whose values differ per app.
+   - Self-hosted @font-face rules — the sites do not share the apps' fonts/ layout.
+   Usage: paste this whole block between the AMUI:START / AMUI:END markers in a
+   site's <style>. All RTL rules are scoped to [dir="rtl"], so LTR renders are
+   unaffected. */
+/* ---- A. Extended tokens (v5, byte-identical in all 5 app files) ---- */
+:root{--sp-7:28px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--fs-xs:11px;--fs-h3:15px;--fs-lead:17px;--z-nav:20;--z-modal:100;--z-toast:120;--focus-ring:0 0 0 3px rgba(14,165,233,.35);--ease:.15s ease;--container:1080px;--container-wide:1200px;--container-xl:1280px}
+/* ---- C. (one rule) RTL switch knob — from section C, line 150 ---- */
+[dir="rtl"] .r28-switch input:checked+.track::after{transform:translateX(-20px)}
+/* ---- D. RTL hardening (v7, round 31) ----
+   Every rule here is scoped to [dir="rtl"] (or to opt-in utility
+   classes no element uses yet), so LTR renders are pixel-identical
+   to v6. Verified on /tmp copies: LTR screenshots before/after are
+   identical (see template/rtl-audit.md §5). What the shared source
+   CANNOT fix — per-app selectors that outrank these rules, inline
+   styles, and JS-rendered markup — is listed per file in the audit
+   as exact fixes for the file agents. */
+
+/* D.0 Safe-area insets are PHYSICAL screen edges: in RTL the
+   inline-start edge is the physical right edge, so it must take
+   the right inset (and vice versa). LTR keeps the v6 values. */
+[dir="rtl"] main{padding-inline-start:max(16px,env(safe-area-inset-right,0px));padding-inline-end:max(16px,env(safe-area-inset-left,0px))}
+
+/* D.1 Directional icons flip; symmetric icons never do. Mark an
+   icon directional in markup: class="ic ic--dir", class="flip-rtl",
+   or svg[data-dir="flip"]. Applies to arrows, chevrons, send,
+   undo/redo, forward/back, external-link arrows. (The portal's
+   .open-link arrow already flips per-app; this is the shared rule
+   for the other four files.) */
+[dir="rtl"] .ic--dir,[dir="rtl"] .flip-rtl,[dir="rtl"] svg[data-dir="flip"]{transform:scaleX(-1)}
+
+/* D.2 Nav / tab fade edges mirror in RTL. (NetTools, Hub and HR
+   already carry this per-app; the shared rule covers the portal
+   and CV Builder navs too.) */
+[dir="rtl"] nav,[dir="rtl"] .tabs,[dir="rtl"] .tab-nav,[dir="rtl"] .nav-scroll{-webkit-mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+
+/* D.3 Tables: cell text follows the reading direction. This beats
+   per-app `th,td{text-align:left}` on specificity, and the injected
+   region sits after the per-app rules, so it wins ties too.
+   Cells that must stay put (mono results, numbers) keep their own
+   rule — see the per-file fixes in rtl-audit.md. */
+[dir="rtl"] th,[dir="rtl"] td{text-align:start}
+
+/* D.4 Forms: fields and labels read from the inline-start side.
+   Latin-only fields NEVER flip — the type-specific rules below
+   beat the generic rule on specificity. */
+[dir="rtl"] input,[dir="rtl"] select,[dir="rtl"] textarea{text-align:start}
+[dir="rtl"] input::placeholder,[dir="rtl"] textarea::placeholder{text-align:start}
+[dir="rtl"] input[type="email"],[dir="rtl"] input[type="tel"],[dir="rtl"] input[type="url"],[dir="rtl"] input[type="number"],[dir="rtl"] input[type="password"],[dir="rtl"] input.ltr,[dir="rtl"] select.ltr,[dir="rtl"] textarea.ltr{direction:ltr;text-align:left}
+
+/* D.5 Bidi isolation: numbers, Latin terms, code and keyboard hints
+   inside RTL sentences must not leak direction into neighbours.
+   Wrap them in <bdi>, a dir="ltr" span, .ltr, or .bidi-num.
+   .ltr is free to use in any file; nothing uses it yet, so LTR
+   renders cannot change. */
+.ltr{direction:ltr;unicode-bidi:isolate}
+.bidi-num{unicode-bidi:isolate}
+[dir="rtl"] code,[dir="rtl"] pre,[dir="rtl"] kbd,[dir="rtl"] .mono,[dir="rtl"] .r28-kbd{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .r28-chip,[dir="rtl"] .r28-alert{unicode-bidi:isolate}
+
+/* D.6 Progress fill grows from the inline-start edge in RTL (the
+   block already aligns there by the over-constrained-margin rule);
+   only the gradient direction needs mirroring so the brand colour
+   stays at the leading edge. */
+[dir="rtl"] .r28-progress>i{background:linear-gradient(270deg,var(--brand),var(--accent))}
+
+/* D.7 Language switch cleanliness: the switch sets
+   documentElement.dir (ar -> rtl, else ltr) AND .lang. A page that
+   flips its strings without flipping dir is broken by definition —
+   never add a rule that hides [dir] dependence. The language menu
+   itself is anchored with inset-inline-end:0 in four files; CV
+   Builder's right:0 menu is a per-file fix (see rtl-audit.md). */
+[dir="rtl"] .lang-menu [role="menuitemradio"]{text-align:start}
+/* AMUI:END */
+/* Site overrides for the shared snippet (per-file fixes):
+   - D.0 adds 16px inline padding to <main>, which would inset this
+     site's full-bleed hero. The .wrap containers already carry the
+     16px side padding, so main itself stays at 0 here.
+   - D.2 fades the outer 24px of every <nav>; the site's in-page
+     header nav does not scroll, so the fade would dim its first
+     link. The shared cross-links bar keeps the fade (it scrolls). */
+[dir="rtl"] main{padding-inline-start:0;padding-inline-end:0}
+header nav{-webkit-mask-image:none;mask-image:none}
+
+/* Amr Stats — anonymous visit counter dashboard */
+.amr-stats-section{padding:28px 0}
+.amr-stats{background:var(--surface,#FFFFFF);border:1px solid var(--line,#DBE2EA);border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(10,27,51,.06)}
+.amr-stats-title{font-size:1.25rem;margin-bottom:14px;color:var(--ink,#17222E)}
+.amr-stats-title::after{content:"";display:block;width:56px;height:3px;background:var(--gold,#FFD666);border-radius:2px;margin-top:6px}
+.amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
+.amr-stats-card{background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:12px;padding:14px;text-align:center}
+.amr-stats-num{font-size:1.6rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
+.amr-stats-lbl{font-size:.88rem;color:var(--muted,#5B6B7C);margin-top:2px}
+.amr-stats h4{font-size:1rem;margin:14px 0 6px;color:var(--ink,#17222E)}
+.amr-stats-regions{list-style:none}
+.amr-stats-regions li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-regions li:last-child{border-bottom:0}
+.amr-stats-regions b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-note{font-size:.88rem;color:var(--muted,#5B6B7C);margin:10px 0}
+.amr-stats-age{font-size:.88rem;color:var(--muted,#5B6B7C);background:var(--gold-soft,#FEF3C7);border:1px solid var(--line,#DBE2EA);border-radius:10px;padding:10px 12px;margin-top:12px}
+.amr-stats-refresh{border:1px solid var(--gold-500,#E9B949);background:var(--gold,#FFD666);color:#1A1405;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:.9rem;font-family:inherit;font-weight:700;margin-top:6px}
+.amr-stats-refresh:hover{filter:brightness(.97)}
+.amr-stats-empty{color:var(--muted,#5B6B7C);font-size:.92rem}
+.amr-stats-cloud{margin-top:6px}
+html[data-theme="dark"] .amr-stats{box-shadow:0 2px 12px rgba(0,0,0,.35)}
+html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
+/* Amr Stats v2 — mockup layout: chart, region bars, age bars */
+.amr-stats-chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0;border-bottom:1px solid var(--line,#DBE2EA)}
+.amr-stats-chart-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.amr-stats-chart-val{font-size:.8rem;font-weight:700;color:var(--brand,#1F4E8C)}
+.amr-stats-chart-bar{display:block;width:100%;max-width:34px;background:linear-gradient(180deg,var(--gold,#FFD666),var(--gold-500,#E9B949));border-radius:6px 6px 0 0}
+.amr-stats-chart-lbl{font-size:.72rem;color:var(--muted,#5B6B7C)}
+.amr-stats-bars,.amr-stats-agebars{list-style:none;margin:0;padding:0}
+.amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-bars li:last-child,.amr-stats-agebars li:last-child{border-bottom:0}
+.amr-stats-bars b,.amr-stats-agebars b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-bar-lbl{flex:0 0 110px;font-size:.9rem}
+.amr-stats-bar-track{flex:1;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
+.amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
+.amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
+.amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
 </style>
 </head>
 <body>
@@ -100,6 +266,7 @@ footer .credit{color:#fff;font-weight:700}
       <a href="#about">نبذة عني</a>
       <a href="#experience">خبرتي</a>
       <a href="#skills">مهاراتي</a>
+      <a href="#help">كيف أساعدك؟</a>
       <a href="#projects">مشاريعي</a>
       <a href="#youtube">قناة يوتيوب</a>
       <a href="#contact">تواصل معي</a>
@@ -108,11 +275,29 @@ footer .credit{color:#fff;font-weight:700}
   </div>
 </header>
 
+<!-- Shared cross-links bar — copied from shared/nav-v1.html v1.
+     All 8 sites + apps portal. This site's own in-page anchor nav
+     stays in the header above. -->
+<nav class="amui-xnav" aria-label="مواقع عمرو مهدي">
+  <div class="amui-xnav-row">
+    <a class="amui-xnav-brand" data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/">عمرو مهدي <span>• تطبيقات</span></a>
+    <span class="amui-xnav-sep" aria-hidden="true">|</span>
+    <a class="amui-xlink" data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+    <a class="amui-xlink" data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
+    <a class="amui-xlink" data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+    <a class="amui-xlink" data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+    <a class="amui-xlink" data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+    <a class="amui-xlink" data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page">الملف الشخصي</a>
+    <a class="amui-xlink" data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
+    <a class="amui-xlink" data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+  </div>
+</nav>
+
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <h1>عمرو أسامة مهدي<br><span>Amr Osama Mahdey</span></h1>
-    <p class="title-en">IT Support Specialist</p>
+    <h1><span data-p="name.ar">عمرو أسامة مهدي</span><br><span data-p="name.en">Amr Osama Mahdey</span></h1>
+    <p class="title-en" data-p="title.en">IT Support Specialist</p>
     <p>أخصائي دعم تقنية المعلومات — أساعد الناس على حل مشاكل أجهزتهم وشبكاتهم، وأبني أدوات مجانية بالعربي تشرح الشبكات والدعم الفني وتبسّط شغل الموارد البشرية.</p>
     <div class="cta">
       <a class="gold" href="#projects">شوف مشاريعي ←</a>
@@ -120,7 +305,7 @@ footer .credit{color:#fff;font-weight:700}
     </div>
     <div class="stats">
       <div class="stat"><b>الشهداء، المنوفية</b><span>محل الإقامة — مصر</span></div>
-      <div class="stat"><b>BIS 2021–2025</b><span>بكالوريوس نظم معلومات الأعمال — تقدير جيد</span></div>
+      <div class="stat"><b>BIS <span data-p="education.years">2021–2025</span></b><span><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال</span> — تقدير <span data-p="education.grade.ar">جيد</span></span></div>
       <div class="stat"><b>منذ 2017</b><span>خبرة عملية في الدعم الفني وإدارة الأماكن</span></div>
       <div class="stat"><b>24/7</b><span>أقبل الورديات الدوّارة: ليالي وعطلات نهاية الأسبوع والأعياد</span></div>
     </div>
@@ -132,9 +317,9 @@ footer .credit{color:#fff;font-weight:700}
     <h2>👋 نبذة عني</h2>
     <p class="lead">من أنا، باختصار وبدون مبالغة.</p>
     <div class="card">
-      <p>أنا <b>عمرو أسامة مهدي</b>، أخصائي دعم تقنية المعلومات، من <b>الشهداء، المنوفية، مصر</b>. تخرجت في <b>بكالوريوس نظم معلومات الأعمال (BIS) 2021–2025</b> من المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة، بتقدير <b>جيد</b>.</p>
-      <p style="margin-top:10px">بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b>أخصائي موارد بشرية وشؤون عاملين</b> في شركة الأهرام للتنمية الصناعية بمدينة السادات — وهي مدينة عملي فقط، وليست محل إقامتي.</p>
-      <p style="margin-top:10px">أبحث عن وظيفة <b>IT Support Specialist</b>: الخليج أولاً — <b>السعودية، الكويت، البحرين، قطر</b> — ثم المنوفية، ثم القاهرة والجيزة. وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
+      <p>أنا <b><span data-p="name.ar">عمرو أسامة مهدي</span></b>، <span data-p="title.ar">أخصائي دعم تقنية المعلومات</span>، من <b><span data-p="residence.ar">الشهداء، المنوفية، مصر</span></b>. تخرجت في <b><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال (BIS)</span> <span data-p="education.years">2021–2025</span></b> من <span data-p="education.school.ar">المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة</span>، بتقدير <b><span data-p="education.grade.ar">جيد</span></b>.</p>
+      <p style="margin-top:10px">بدأت شغلي فني كمبيوتر مستقل، وبعدها أدرت مكان ألعاب بلايستيشن ثم امتلكته، واليوم أعمل <b><span data-p="currentRole.title.ar">أخصائي موارد بشرية وشؤون عاملين</span></b> في <span data-p="currentRole.employer.ar">شركة الأهرام للتنمية الصناعية</span> ب<span data-p="currentRole.city.ar">مدينة السادات</span> — وهي مدينة عملي فقط، وليست محل إقامتي.</p>
+      <p style="margin-top:10px">أبحث عن وظيفة <b><span data-p="jobSearch.target.ar">IT Support Specialist</span></b>: <b><span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span></b> — <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>. وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</p>
       <div class="note">💡 أبني أدوات مجانية بالعربي — حاسبات شبكات، وبنك أسئلة CCNA، وتطبيق شؤون عاملين، وباني سيرة ذاتية — لأن التعلم العملي هو الطريق الأسرع للشغل الحقيقي.</div>
     </div>
   </div>
@@ -148,30 +333,30 @@ footer .credit{color:#fff;font-weight:700}
       <div class="timeline">
         <div class="tl-item">
           <div class="date">2017 – 2021</div>
-          <h3>فني كمبيوتر مستقل — Freelance Computer Technician</h3>
-          <p>صيانة أجهزة الكمبيوتر وحل مشاكلها، وتقديم الدعم الفني للمستخدمين.</p>
+          <h3><span data-p="experience.0.role.ar">فني كمبيوتر مستقل</span> — <span data-p="experience.0.role.en">Freelance Computer Technician</span></h3>
+          <p data-p="experience.0.detail.ar">صيانة أجهزة الكمبيوتر وحل مشاكلها، وتقديم الدعم الفني للمستخدمين.</p>
         </div>
         <div class="tl-item">
           <div class="date">2021 – 2022</div>
-          <h3>مدير مكان ألعاب بلايستيشن — شبين الكوم، المنوفية</h3>
-          <p>إدارة المكان والتشغيل اليومي وخدمة العملاء.</p>
+          <h3><span data-p="experience.1.role.ar">مدير مكان ألعاب بلايستيشن</span> — <span data-p="experience.1.place.ar">شبين الكوم، المنوفية</span></h3>
+          <p data-p="experience.1.detail.ar">إدارة المكان والتشغيل اليومي وخدمة العملاء.</p>
         </div>
         <div class="tl-item">
           <div class="date">2022 – يونيو 2023</div>
-          <h3>مالك مكان الألعاب (بلايستيشن) — شبين الكوم، المنوفية</h3>
-          <p>إدارة كاملة للمكان: التشغيل، والعملاء، والمسؤولية اليومية.</p>
+          <h3><span data-p="experience.2.role.ar">مالك مكان الألعاب (بلايستيشن)</span> — <span data-p="experience.2.place.ar">شبين الكوم، المنوفية</span></h3>
+          <p data-p="experience.2.detail.ar">إدارة كاملة للمكان: التشغيل، والعملاء، والمسؤولية اليومية.</p>
         </div>
         <div class="tl-item">
           <div class="date">سبتمبر 2025 – حتى الآن</div>
-          <h3>أخصائي موارد بشرية وشؤون عاملين — HR &amp; Personnel Specialist</h3>
-          <p>شركة الأهرام للتنمية الصناعية، مدينة السادات. شؤون العاملين والحضور والإجازات والأوراق اليومية.</p>
+          <h3><span data-p="experience.3.role.ar">أخصائي موارد بشرية وشؤون عاملين</span> — <span data-p="experience.3.role.en">HR &amp; Personnel Specialist</span></h3>
+          <p><span data-p="experience.3.place.ar">شركة الأهرام للتنمية الصناعية، مدينة السادات</span>. <span data-p="currentRole.work.ar">شؤون العاملين والحضور والإجازات والأوراق اليومية.</span></p>
           <span class="tag">الوظيفة الحالية</span>
         </div>
       </div>
     </div>
     <div class="card" style="margin-top:14px">
       <h3>🎓 التعليم</h3>
-      <p><b>بكالوريوس نظم معلومات الأعمال (BIS)</b> — 2021–2025<br>المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة<br>التقدير: <b>جيد</b></p>
+      <p><b><span data-p="education.degree.ar">بكالوريوس نظم معلومات الأعمال (BIS)</span></b> — <span data-p="education.years">2021–2025</span><br><span data-p="education.school.ar">المعهد المصري، أكاديمية الإسكندرية للإدارة والمحاسبة</span><br>التقدير: <b><span data-p="education.grade.ar">جيد</span></b></p>
     </div>
   </div>
 </section>
@@ -179,8 +364,8 @@ footer .credit{color:#fff;font-weight:700}
 <section id="skills">
   <div class="wrap">
     <h2>🛠️ مهاراتي — بصراحة</h2>
-    <p class="lead">أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء.</p>
-    <div class="grid cols-2x2">
+    <p class="lead">أذكر هنا ما أستطيع فعله فعلاً — ولا أبالغ في شيء. خلاصة مهاراتي في ثلاثة أسطر: دعم فني (صيانة أجهزة، وأنظمة تشغيل، وشبكات أساسية)، وشؤون عاملين (حضور وإجازات وأوراق يومية)، وإنجليزية أساسية إلى متوسطة أعمل على تحسينها يومياً.</p>
+    <div class="grid cols-3">
       <div class="card">
         <h3>الدعم الفني</h3>
         <ul class="checklist">
@@ -202,21 +387,39 @@ footer .credit{color:#fff;font-weight:700}
       </div>
       <div class="card">
         <h3>اللغة الإنجليزية — English</h3>
-        <p>مستوى <b>أساسي إلى متوسط</b>، والقراءة والكتابة أقوى من التحدث والاستماع، وأعمل على تحسينها يومياً.</p>
+        <p>مستوى <b><span data-p="english.level.ar">أساسي إلى متوسط</span></b>، <span data-p="english.note.ar">القراءة والكتابة أقوى من التحدث والاستماع، وأعمل على تحسينها يومياً.</span></p>
         <p style="margin-top:8px">القراءة والكتابة</p>
         <div class="skill-bar"><i style="width:60%"></i></div>
         <p>التحدث والاستماع</p>
         <div class="skill-bar"><i style="width:40%"></i></div>
       </div>
-      <div class="card">
-        <h3>بصراحة كاملة</h3>
-        <ul class="checklist">
-          <li>لا شهادات بعد — <b>no certificates yet, studying daily</b></li>
-          <li>تعاملي مع سطر أوامر لينكس محدود جداً — لا أدّعي خبرة في Linux CLI</li>
-          <li>أتعلم كل يوم، وأبني مشاريع عملية أطبّق فيها ما أتعلمه</li>
-        </ul>
-        <div class="note">أفضل أن أقول ما أعرفه بوضوح، على أن أبالغ في مهارة لا أملكها.</div>
-      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>بصراحة كاملة</h3>
+      <ul class="checklist">
+        <li>لا شهادات بعد — <b data-p="honestNotes.0.en">no certificates yet, studying daily</b></li>
+        <li data-p="honestNotes.1.ar">تعاملي مع سطر أوامر لينكس محدود جداً — لا أدّعي خبرة في Linux CLI</li>
+        <li data-p="honestNotes.2.ar">أتعلم كل يوم، وأبني مشاريع عملية أطبّق فيها ما أتعلمه</li>
+      </ul>
+      <div class="note">أفضل أن أقول ما أعرفه بوضوح، على أن أبالغ في مهارة لا أملكها.</div>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <h2>🤝 بماذا أستطيع مساعدتك؟</h2>
+    <p class="lead">هذه الأشياء أستطيع فعلها فعلاً — كل سطر منها من مهاراتي وخبرتي المذكورة في هذه الصفحة، بلا مبالغة:</p>
+    <div class="card">
+      <ul class="checklist">
+        <li><b>حل مشاكل الكمبيوتر:</b> صيانة الأجهزة وحل أعطالها، وتثبيت أنظمة التشغيل والبرامج وإعدادها.</li>
+        <li><b>أساسيات الشبكات:</b> IP و Subnetting و DNS / DHCP — والتدريب عليها من موقع تعلّم CCNA وأدوات NetTools.</li>
+        <li><b>الطابعات والأجهزة الطرفية:</b> تركيبها وحل مشاكلها.</li>
+        <li><b>شؤون العاملين:</b> الحضور والانصراف والإجازات والأوراق اليومية وتنظيم الملفات — من شغلي اليومي في شركة الأهرام للتنمية الصناعية.</li>
+        <li><b>بناء سيرة ذاتية:</b> جرّب باني السيرة الذاتية — سيرة جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</li>
+        <li><b>التحضير للمقابلات والبحث عن شغل:</b> أدوات Job Hunt Hub وموقع البحث عن شغل — تتبّع التقديمات وأسئلة المقابلات وسلّم المرتبات.</li>
+      </ul>
+      <div class="note">وما لا أستطيع فعله أقوله بصراحة أيضاً: لا شهادات بعد — أدرس يومياً — وتعاملي مع سطر أوامر لينكس محدود جداً، فلا أدّعي خبرة فيه.</div>
     </div>
   </div>
 </section>
@@ -225,36 +428,75 @@ footer .credit{color:#fff;font-weight:700}
   <div class="wrap">
     <h2>🚀 مشاريعي</h2>
     <p class="lead">أدوات ومواقع مجانية بنيتها بالعربي — تعمل من المتصفح، من غير تسجيل ومن غير فلوس.</p>
-    <div class="grid cols-3x3">
-      <div class="card project">
-        <h3>بوابة التطبيقات</h3>
-        <p>كل تطبيقاتي في مكان واحد: NetTools و Job Hunt Hub وتطبيق HR وباني السيرة الذاتية.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">افتح البوابة ←</a>
+    <div class="projects-group">
+      <h3 class="subhead">التطبيقات (4) — من بوابة التطبيقات</h3>
+      <div class="grid cols-3">
+        <div class="card project">
+          <h3>NetTools — أدوات الشبكات</h3>
+          <p>حاسبات شبكات وبنك أسئلة CCNA ومحاكي امتحان ومعامل تدريب — كلها بالعربي.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener">افتح NetTools ←</a>
+        </div>
+        <div class="card project">
+          <h3>Job Hunt Hub — البحث عن شغل</h3>
+          <p>أدوات البحث عن وظائف، والتحضير للمقابلات، وسلّم المرتبات.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener">افتح Job Hunt Hub ←</a>
+        </div>
+        <div class="card project">
+          <h3>تطبيق HR — شؤون العاملين</h3>
+          <p>تطبيق شؤون عاملين: الحضور والإجازات والرواتب، مبني من شغل يومي حقيقي.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener">افتح تطبيق HR ←</a>
+        </div>
+        <div class="card project">
+          <h3>باني السيرة الذاتية — CV Builder (التطبيق)</h3>
+          <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
+          <a href="https://amrmahdey3-dotcom.github.io/apps/cv-builder.html" target="_blank" rel="noopener">افتح باني السيرة الذاتية ←</a>
+        </div>
       </div>
-      <div class="card project">
-        <h3>NetTools — أدوات الشبكات</h3>
-        <p>حاسبات شبكات وبنك أسئلة CCNA ومحاكي امتحان ومعامل تدريب — كلها بالعربي.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener">افتح NetTools ←</a>
-      </div>
-      <div class="card project">
-        <h3>Job Hunt Hub — البحث عن شغل</h3>
-        <p>أدوات البحث عن وظائف، والتحضير للمقابلات، وسلّم المرتبات.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener">افتح Job Hunt Hub ←</a>
-      </div>
-      <div class="card project">
-        <h3>تطبيق HR — شؤون العاملين</h3>
-        <p>تطبيق شؤون عاملين: الحضور والإجازات والرواتب، مبني من شغل يومي حقيقي.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener">افتح تطبيق HR ←</a>
-      </div>
-      <div class="card project">
-        <h3>موقع تعلّم CCNA بالعربي</h3>
-        <p>مسار تعلم CCNA 200-301 بالعربي: حاسبة Subnetting وأسئلة تدريب وخطة دراسة 8 أسابيع.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/" target="_blank" rel="noopener">افتح موقع CCNA ←</a>
-      </div>
-      <div class="card project">
-        <h3>باني السيرة الذاتية — CV Builder</h3>
-        <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
-        <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" target="_blank" rel="noopener">افتح باني السيرة الذاتية ←</a>
+    </div>
+    <div class="projects-group">
+      <h3 class="subhead">المواقع المستقلة (8) — كل موقع له رابط خاص</h3>
+      <div class="grid cols-3">
+        <div class="card project">
+          <h3>موقع تعلّم CCNA بالعربي</h3>
+          <p>مسار تعلم CCNA 200-301 بالعربي: حاسبة Subnetting وأسئلة تدريب وخطة دراسة 8 أسابيع.</p>
+          <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/" target="_blank" rel="noopener">افتح موقع CCNA ←</a>
+        </div>
+        <div class="card project">
+          <h3>باني السيرة الذاتية — الموقع المستقل</h3>
+          <p>ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً.</p>
+          <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" target="_blank" rel="noopener">افتح الموقع ←</a>
+        </div>
+        <div class="card project">
+          <h3>موقع البحث عن شغل</h3>
+          <p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p>
+          <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/" target="_blank" rel="noopener">افتح الموقع ←</a>
+        </div>
+        <div class="card project">
+          <h3>موقع شؤون الموظفين — HR &amp; Personnel</h3>
+          <p>دليل عملي لشؤون الموظفين: قانون العمل، دليل الإجازات، حاسبة مكافأة نهاية الخدمة، وجبات رمضان، وملف الموظف.</p>
+          <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/" target="_blank" rel="noopener">افتح الموقع ←</a>
+        </div>
+        <div class="card project">
+          <h3>موقع الأدوات المجانية</h3>
+          <p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p>
+          <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/" target="_blank" rel="noopener">افتح الموقع ←</a>
+        </div>
+        <div class="card project">
+          <h3>موقع تعلّم الإنجليزية — English Learn</h3>
+          <p>تعلّم الإنجليزية من الصفر: كلمات وجمل وقواعد وتدريب يومي واختبارات — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية.</p>
+          <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/" target="_blank" rel="noopener">افتح الموقع ←</a>
+        </div>
+        <div class="card project">
+          <h3>متجر التطبيقات</h3>
+          <p>كل التطبيقات والمواقع في مكان واحد — تصفّح وجرّب مجاناً من المتصفح.</p>
+          <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/" target="_blank" rel="noopener">افتح المتجر ←</a>
+        </div>
+        <div class="card project">
+          <h3>هذا الملف الشخصي</h3>
+          <p>الملف الشخصي الكامل: الخبرة والمشاريع والمهارات.</p>
+          <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">أنت هنا الآن — هذه الصفحة</a>
+          <span class="tag">أنت هنا الآن</span>
+        </div>
       </div>
     </div>
   </div>
@@ -275,28 +517,70 @@ footer .credit{color:#fff;font-weight:700}
 <section id="contact">
   <div class="wrap">
     <h2>📬 تواصل معي</h2>
-    <p class="lead">أبحث عن وظيفة IT Support Specialist — الخليج أولاً، ثم المنوفية، ثم القاهرة والجيزة.</p>
+    <p class="lead">أبحث عن وظيفة <b><span data-p="jobSearch.target.ar">IT Support Specialist</span></b> — <span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span>، <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>.</p>
+    <div class="card" style="margin-bottom:14px">
+      <h3>أبحث عن وظيفة <span data-p="jobSearch.target.ar">IT Support Specialist</span></h3>
+      <p><span data-p="jobSearch.order.0.ar">الخليج أولاً — السعودية، الكويت، البحرين، قطر</span> — <span data-p="jobSearch.order.1.ar">ثم المنوفية</span>، <span data-p="jobSearch.order.2.ar">ثم القاهرة والجيزة</span>.</p>
+      <p><span data-p="jobSearch.shifts.ar">يقبل الورديات الدوّارة 24/7، بما فيها الليالي وعطلات نهاية الأسبوع والأعياد.</span></p>
+      <p>الإقامة: <span data-p="residence.ar">الشهداء، المنوفية، مصر</span> — ومدينة السادات مدينة عملي فقط، وليست محل إقامتي.</p>
+    </div>
     <div class="card">
       <p>يسعدني تواصلك بخصوص فرص العمل أو التعاون أو أي سؤال عن مشاريعي. أفضل قنوات التواصل:</p>
       <div class="contact-links">
-        <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/amrmahdey3-dotcom" target="_blank" rel="noopener">GitHub</a>
+        <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" target="_blank" rel="noopener">LinkedIn</a>
+        <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom" target="_blank" rel="noopener">GitHub</a>
       </div>
-      <p style="margin-top:14px;color:var(--muted);font-size:.95rem">الإقامة: الشهداء، المنوفية، مصر — متاح للعمل في مصر والخليج، وأقبل الورديات الدوّارة 24/7.</p>
+      <p style="margin-top:14px;color:var(--muted);font-size:.95rem">الإقامة: <span data-p="residence.ar">الشهداء، المنوفية، مصر</span> — متاح للعمل في مصر والخليج، وأقبل <span class="nowrap"><b>الورديات الدوّارة 24/7</b></span>.</p>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
+<!-- Shared footer — copied from shared/nav-v1.html v1. -->
+
+<!-- Statistics (Amr Stats — anonymous visit counter). -->
+<section class="amr-stats-section" aria-label="الإحصائيات">
   <div class="wrap">
-    <p class="credit">Developed by Amr Mahdey</p>
-    <p>الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات.</p>
-    <p><a href="https://amrmahdey3-dotcom.github.io/apps/">amrmahdey3-dotcom.github.io/apps</a> · <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a> · <a href="https://github.com/amrmahdey3-dotcom">GitHub</a></p>
+    <div data-amr-stats="portfolio"></div>
+  </div>
+</section>
+
+<footer class="amui-xfoot">
+  <div class="amui-xfoot-inner">
+    <p class="amui-xfoot-note">الملف الشخصي لعمرو أسامة مهدي — أخصائي دعم تقنية المعلومات.</p>
+    <div class="amui-xfoot-links">
+      <span class="amui-xfoot-label">كل مواقعي:</span>
+      <a data-plink="links.appsPortal" href="https://amrmahdey3-dotcom.github.io/apps/">بوابة التطبيقات</a>
+      <a data-plink="links.sites.ccna-learn" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+      <a data-plink="links.sites.cv-builder-site" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
+      <a data-plink="links.sites.job-search" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+      <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+      <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+      <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page">الملف الشخصي</a>
+      <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
+      <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+      <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
+      <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom">GitHub</a>
+    </div>
+    <p class="amui-xfoot-credit"><b data-p="credit">Developed by Amr Mahdey</b></p>
   </div>
 </footer>
 
 <script>
+/* ---------- profile data: single source of truth ----------
+   data/profile-v1.json (copy of shared/data/profile-v1.json) feeds
+   every fact and link on this page. Elements marked [data-p] get
+   their text from the JSON, [data-plink] get their href. The static
+   HTML below is an identical fallback, so the page still reads
+   correctly if the JSON cannot be fetched (e.g. opened as a file). */
+(function(){
+  function resolve(obj,path){return path.split('.').reduce(function(o,k){return (o&&o[k]!==undefined)?o[k]:undefined;},obj);}
+  fetch('data/profile-v1.json').then(function(r){if(!r.ok)throw new Error('profile '+r.status);return r.json();}).then(function(p){
+    document.querySelectorAll('[data-p]').forEach(function(el){var v=resolve(p,el.getAttribute('data-p'));if(typeof v==='string')el.textContent=v;});
+    document.querySelectorAll('[data-plink]').forEach(function(a){var v=resolve(p,a.getAttribute('data-plink'));if(typeof v==='string')a.href=v;});
+  }).catch(function(){/* static fallback content stays in place */});
+})();
+
 /* ---------- theme ---------- */
 var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
@@ -319,6 +603,441 @@ document.querySelectorAll('nav a[href^="#"]').forEach(function(a){
     if(target){ev.preventDefault();target.scrollIntoView({behavior:'smooth'});}
   });
 });
+</script>
+<script>
+/* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
+var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
+</script>
+<script>
+/* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
+   CANONICAL SNIPPET v2 — inline this whole block into every app and site file.
+   Worker replaces portfolio and ar only ('en' for apps, 'ar' for sites).
+   App IDs: nettools | hub | hr | cvbuilder | english | portal |
+            ccna | cvsite | jobsearch | hrpersonnel | freetools | portfolio |
+            appsstore | englishsite
+   LAYOUT (v2): matches the preview mockup "معاينة لوحة الإحصائيات"
+   (artifact m-yn-lwh-l-hsy-yt) — navy/gold, Arabic RTL: 4 cards
+   (total visits / today's visits / unique visitors / regions count),
+   bar chart (last 7 days), regions list with relative bars, regions-in-Egypt
+   block, per-app breakdown, age-brackets section in its natural empty state
+   with explanation. Mockup numbers were illustrative only; this dashboard
+   shows REAL data from the counter below — never invented numbers.
+   HONEST DEFINITIONS (do not change):
+   - Total / today's visits: cloud totals when readable, else local loads.
+   - Unique visitors: UNIQUE DEVICES TODAY from the cloud day document
+     (the counter dedupes one device once per day per app). Local-only the
+     card shows "–" + the uniqueNeedCloud note — a local count cannot know
+     other devices. Never show local loads as "unique visitors".
+   - Regions count: number of distinct timezones seen (approximate regions).
+     Region is an APPROXIMATION from device timezone + language — labelled
+     as such, never an exact country.
+   - Regions-in-Egypt: only the Cairo-timezone count can be shown; a
+     governorate breakdown is NOT available from timezone data (note says so).
+   - Age: NEVER collected, NEVER invented. The age section shows the 5
+     brackets with empty bars + the explanation note until Firebase Analytics
+     reports brackets (only once traffic is high enough).
+   RULES (do not break):
+   - ZERO network at page load. No fetch, no script injection, no console
+     output of any kind at load. Counting is local-only at load.
+   - Cloud (Firestore) + Firebase Analytics load ONLY on first user
+     interaction (pointerdown / keydown / scroll, once per load) or when the
+     Stats panel / Account panel opens. On a blocked network that attempt
+     costs 1 console error (Chromium logs any failed fetch — round-32
+     precedent, same as the Account panel); in production (online visitors)
+     it costs nothing. Never attempt twice in one load.
+   - Anonymous only: no IP, no identifiers, no personal data.
+   - All failures silent (try/catch everywhere, no console.* calls).
+   - localStorage key: amr-stats-v1 (shared per origin across all apps/sites).
+   - Firestore (only when reachable AND the stats rules are applied in the
+     console): stats-v1/{appId} {totalVisits, regions, updatedAt} and
+     stats-v1/{appId}/days/{YYYY-MM-DD} {visits, regions}. Cloud counts one
+     device once per day per app (local dedupe flag). If the rules are not
+     applied yet, writes are denied silently and the dashboard stays local.
+   - Firebase Analytics: only if FB_CONFIG.measurementId is set (Amr enables
+     Analytics in the console and gives the ID). Otherwise the dashboard
+     shows the analyticsOff note. No measurementId => no analytics fetch.
+   ========================================================================== */
+(function () {
+  var APP_ID = 'portfolio';
+  var DEFAULT_LANG = 'ar';
+  var LS_KEY = 'amr-stats-v1';
+  var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  var cloudAttempted = false, cloudReady = false, analyticsDone = false;
+  var memFallback = null;
+  var cloudCache = null, cloudWeekCache = null;
+
+  var STRINGS = {
+    ar: { statsTitle: 'الإحصائيات', totalVisits: 'إجمالي الزيارات', todayVisits: 'زيارات اليوم', uniqueVisitors: 'زوار مميزون', regionsCount: 'عدد المناطق', daysVisited: 'أيام الزيارة', region: 'المنطقة (تقريبية)', thisDevice: 'هذا الجهاز', allDevices: 'كل الأجهزة', last7Days: 'زيارات آخر 7 أيام', ageTitle: 'الفئات العمرية', egyptRegions: 'مناطق في مصر', cairoLabel: 'القاهرة (توقيت)', egyptNote: 'التفصيل حسب المحافظة غير متاح — توقيت الجهاز وحده لا يحدد المحافظة.', uniqueNeedCloud: 'تظهر مع بيانات السحابة.', cloudUnavailable: 'بيانات السحابة غير متاحة حالياً — تُعرض بيانات هذا الجهاز فقط.', analyticsOff: 'تحليلات Firebase غير مفعّلة بعد — فعّل Analytics من الكونسول وأضف measurementId.', ageNote: 'الفئات العمرية (18-24، 25-34...) تأتي من Firebase Analytics فقط عندما يكون عدد الزوار كبيراً بما يكفي، وستكون فارغة في البداية. لا نعرف سن أي زائر.', refresh: 'تحديث من السحابة', noVisitsYet: 'لا توجد زيارات مسجلة بعد على هذا الجهاز.', visits: 'زيارة', cloudNote: 'العدّاد السحابي يعدّ جهازاً واحداً مرة واحدة في اليوم لكل تطبيق.' },
+    en: { statsTitle: 'Statistics', totalVisits: 'Total visits', todayVisits: "Today's visits", uniqueVisitors: 'Unique visitors', regionsCount: 'Regions', daysVisited: 'Days visited', region: 'Region (approximate)', thisDevice: 'This device', allDevices: 'All devices', last7Days: 'Visits — last 7 days', ageTitle: 'Age brackets', egyptRegions: 'Regions in Egypt', cairoLabel: 'Cairo (timezone)', egyptNote: 'Breakdown by governorate is not available — device timezone alone does not identify the governorate.', uniqueNeedCloud: 'Shown with cloud data.', cloudUnavailable: 'Cloud data unavailable right now — showing this device only.', analyticsOff: 'Firebase Analytics is not enabled yet — enable Analytics in the console and add the measurementId.', ageNote: 'Age brackets (18-24, 25-34...) come from Firebase Analytics only once traffic is high enough, and will be empty at first. We never know any visitor\'s age.', refresh: 'Refresh from cloud', noVisitsYet: 'No visits recorded on this device yet.', visits: 'visits', cloudNote: 'The cloud counter counts one device once per day per app.' },
+    fr: { statsTitle: 'Statistiques', totalVisits: 'Visites totales', todayVisits: 'Visites du jour', uniqueVisitors: 'Visiteurs uniques', regionsCount: 'Régions', daysVisited: 'Jours visités', region: 'Région (approximative)', thisDevice: 'Cet appareil', allDevices: 'Tous les appareils', last7Days: 'Visites — 7 derniers jours', ageTitle: 'Tranches d\'âge', egyptRegions: 'Régions en Égypte', cairoLabel: 'Le Caire (fuseau horaire)', egyptNote: 'Le détail par gouvernorat n\'est pas disponible — le fuseau horaire seul ne l\'identifie pas.', uniqueNeedCloud: 'Affiché avec les données cloud.', cloudUnavailable: 'Données cloud indisponibles — cet appareil uniquement.', analyticsOff: 'Firebase Analytics n\'est pas encore activé — activez Analytics dans la console et ajoutez le measurementId.', ageNote: 'Les tranches d\'âge (18-24, 25-34...) proviennent de Firebase Analytics uniquement lorsque le trafic est suffisant, et seront vides au début. Nous ne connaissons l\'âge d\'aucun visiteur.', refresh: 'Actualiser depuis le cloud', noVisitsYet: 'Aucune visite enregistrée sur cet appareil.', visits: 'visites', cloudNote: 'Le compteur cloud compte un appareil une fois par jour par application.' },
+    it: { statsTitle: 'Statistiche', totalVisits: 'Visite totali', todayVisits: 'Visite di oggi', uniqueVisitors: 'Visitatori unici', regionsCount: 'Regioni', daysVisited: 'Giorni visitati', region: 'Regione (approssimativa)', thisDevice: 'Questo dispositivo', allDevices: 'Tutti i dispositivi', last7Days: 'Visite — ultimi 7 giorni', ageTitle: 'Fasce d\'età', egyptRegions: 'Regioni in Egitto', cairoLabel: 'Il Cairo (fuso orario)', egyptNote: 'Il dettaglio per governatorato non è disponibile — il fuso orario da solo non lo identifica.', uniqueNeedCloud: 'Mostrato con i dati cloud.', cloudUnavailable: 'Dati cloud non disponibili — solo questo dispositivo.', analyticsOff: 'Firebase Analytics non è ancora attivo — attivalo dalla console e aggiungi il measurementId.', ageNote: 'Le fasce d\'età (18-24, 25-34...) provengono da Firebase Analytics solo quando il traffico è sufficiente, e all\'inizio saranno vuote. Non conosciamo l\'età di nessun visitatore.', refresh: 'Aggiorna dal cloud', noVisitsYet: 'Nessuna visita registrata su questo dispositivo.', visits: 'visite', cloudNote: 'Il contatore cloud conta un dispositivo una volta al giorno per app.' },
+    es: { statsTitle: 'Estadísticas', totalVisits: 'Visitas totales', todayVisits: 'Visitas de hoy', uniqueVisitors: 'Visitantes únicos', regionsCount: 'Regiones', daysVisited: 'Días visitados', region: 'Región (aproximada)', thisDevice: 'Este dispositivo', allDevices: 'Todos los dispositivos', last7Days: 'Visitas — últimos 7 días', ageTitle: 'Grupos de edad', egyptRegions: 'Regiones en Egipto', cairoLabel: 'El Cairo (zona horaria)', egyptNote: 'El desglose por gobernación no está disponible — la zona horaria por sí sola no la identifica.', uniqueNeedCloud: 'Se muestra con los datos en la nube.', cloudUnavailable: 'Datos en la nube no disponibles — solo este dispositivo.', analyticsOff: 'Firebase Analytics aún no está activado — actívalo en la consola y añade el measurementId.', ageNote: 'Los grupos de edad (18-24, 25-34...) provienen de Firebase Analytics solo cuando el tráfico es suficiente, y estarán vacíos al principio. Nunca conocemos la edad de ningún visitante.', refresh: 'Actualizar desde la nube', noVisitsYet: 'Aún no hay visitas registradas en este dispositivo.', visits: 'visitas', cloudNote: 'El contador en la nube cuenta un dispositivo una vez al día por aplicación.' },
+    de: { statsTitle: 'Statistiken', totalVisits: 'Besuche gesamt', todayVisits: 'Besuche heute', uniqueVisitors: 'Einzelbesucher', regionsCount: 'Regionen', daysVisited: 'Besuchte Tage', region: 'Region (ungefähr)', thisDevice: 'Dieses Gerät', allDevices: 'Alle Geräte', last7Days: 'Besuche — letzte 7 Tage', ageTitle: 'Altersgruppen', egyptRegions: 'Regionen in Ägypten', cairoLabel: 'Kairo (Zeitzone)', egyptNote: 'Aufschlüsselung nach Gouvernorat nicht verfügbar — die Zeitzone allein identifiziert es nicht.', uniqueNeedCloud: 'Wird mit Cloud-Daten angezeigt.', cloudUnavailable: 'Cloud-Daten derzeit nicht verfügbar — nur dieses Gerät.', analyticsOff: 'Firebase Analytics ist noch nicht aktiviert — aktiviere Analytics in der Konsole und füge die measurementId hinzu.', ageNote: 'Altersgruppen (18-24, 25-34...) stammen nur aus Firebase Analytics, sobald der Traffic hoch genug ist, und sind anfangs leer. Wir kennen das Alter keines Besuchers.', refresh: 'Aus der Cloud aktualisieren', noVisitsYet: 'Noch keine Besuche auf diesem Gerät.', visits: 'Besuche', cloudNote: 'Der Cloud-Zähler zählt ein Gerät einmal pro Tag pro App.' },
+    tr: { statsTitle: 'İstatistikler', totalVisits: 'Toplam ziyaret', todayVisits: 'Bugünkü ziyaretler', uniqueVisitors: 'Benzersiz ziyaretçi', regionsCount: 'Bölgeler', daysVisited: 'Ziyaret edilen günler', region: 'Bölge (yaklaşık)', thisDevice: 'Bu cihaz', allDevices: 'Tüm cihazlar', last7Days: 'Ziyaretler — son 7 gün', ageTitle: 'Yaş aralıkları', egyptRegions: 'Mısır\'daki bölgeler', cairoLabel: 'Kahire (saat dilimi)', egyptNote: 'İllere göre ayrım mevcut değil — cihaz saat dilimi tek başına ili belirlemez.', uniqueNeedCloud: 'Bulut verileriyle gösterilir.', cloudUnavailable: 'Bulut verileri şu anda yok — yalnızca bu cihaz.', analyticsOff: 'Firebase Analytics henüz etkin değil — konsoldan Analytics\'i etkinleştirip measurementId ekleyin.', ageNote: 'Yaş aralıkları (18-24, 25-34...) yalnızca trafik yeterli olduğunda Firebase Analytics\'ten gelir ve başlangıçta boş olur. Hiçbir ziyaretçinin yaşını bilmiyoruz.', refresh: 'Buluttan yenile', noVisitsYet: 'Bu cihazda henüz ziyaret kaydedilmedi.', visits: 'ziyaret', cloudNote: 'Bulut sayacı, uygulama başına günde bir kez bir cihaz sayar.' }
+  };
+  var AGE_BRACKETS = ['18-24', '25-34', '35-44', '45-54', '55+'];
+  var APP_NAMES = { nettools: 'NetTools', hub: 'Job Hunt Hub', hr: 'HR', cvbuilder: 'CV Builder', english: 'English', portal: 'Portal', ccna: 'CCNA', cvsite: 'CV Builder site', jobsearch: 'Job Search', hrpersonnel: 'HR Personnel', freetools: 'Free Tools', portfolio: 'Portfolio', appsstore: 'Apps Store', englishsite: 'English Learn' };
+  var APP_IDS = ['nettools', 'hub', 'hr', 'cvbuilder', 'english', 'portal', 'ccna', 'cvsite', 'jobsearch', 'hrpersonnel', 'freetools', 'portfolio', 'appsstore', 'englishsite'];
+
+  function lang() {
+    try {
+      var l = localStorage.getItem('amr-lang-v1') || document.documentElement.lang || DEFAULT_LANG || 'ar';
+      l = String(l).toLowerCase().slice(0, 2);
+      return STRINGS[l] ? l : (DEFAULT_LANG === 'ar' ? 'ar' : 'en');
+    } catch (e) { return DEFAULT_LANG === 'ar' ? 'ar' : 'en'; }
+  }
+  function t(k) { var l = lang(); return (STRINGS[l] && STRINGS[l][k]) || STRINGS.en[k] || STRINGS.ar[k] || k; }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function todayStr() { try { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); } catch (e) { return 'unknown'; } }
+  function lastNDays(n) {
+    var out = [];
+    try {
+      var d = new Date();
+      for (var i = n - 1; i >= 0; i--) {
+        var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() - i);
+        out.push(x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2));
+      }
+    } catch (e) {}
+    return out;
+  }
+  function regionInfo() {
+    var tz = 'unknown', lg = 'unknown';
+    try { tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'unknown'; } catch (e) {}
+    try { lg = navigator.language || 'unknown'; } catch (e) {}
+    return { tz: tz, lang: lg, key: String(tz).replace(/[^A-Za-z0-9]/g, '_') };
+  }
+
+  function loadStore() {
+    try { var raw = localStorage.getItem(LS_KEY); if (raw) { var o = JSON.parse(raw); if (o && typeof o === 'object') return o; } } catch (e) {}
+    if (memFallback) return memFallback;
+    memFallback = { apps: {}, cloud: {} };
+    return memFallback;
+  }
+  function saveStore(o) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(o)); } catch (e) { memFallback = o; }
+  }
+  function appStore(o) {
+    if (!o.apps) o.apps = {};
+    if (!o.apps[APP_ID]) o.apps[APP_ID] = { total: 0, days: {}, regions: {} };
+    var a = o.apps[APP_ID];
+    if (typeof a.total !== 'number') a.total = 0;
+    if (!a.days) a.days = {};
+    if (!a.regions) a.regions = {};
+    return a;
+  }
+
+  /* Local counting — runs at load, no network. */
+  function recordLoad() {
+    try {
+      var o = loadStore(), a = appStore(o), r = regionInfo(), d = todayStr();
+      a.total += 1;
+      a.days[d] = (a.days[d] || 0) + 1;
+      a.regions[r.tz] = (a.regions[r.tz] || 0) + 1;
+      saveStore(o);
+    } catch (e) {}
+  }
+
+  function localStats() {
+    try {
+      var o = loadStore(), a = appStore(o), d = todayStr();
+      var days = Object.keys(a.days || {}).length;
+      var regions = [];
+      for (var k in a.regions) regions.push([k, a.regions[k]]);
+      regions.sort(function (x, y) { return y[1] - x[1]; });
+      return { total: a.total || 0, today: (a.days[d] || 0), days: days, regions: regions, daysMap: a.days || {} };
+    } catch (e) { return { total: 0, today: 0, days: 0, regions: [], daysMap: {} }; }
+  }
+
+  /* ---------- Cloud (on demand only) ---------- */
+  function fbConfig() {
+    try {
+      if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
+    } catch (e) {}
+    return { apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
+  }
+  function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
+
+  function loadScript(src, next) {
+    try {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function () { next(true); };
+      s.onerror = function () { next(false); };
+      document.head.appendChild(s);
+    } catch (e) { next(false); }
+  }
+  function ensureFirebase(done) {
+    try {
+      if (typeof firebase !== 'undefined' && firebase && firebase.apps && firebase.apps.length) { done(true); return; }
+      if (typeof fbLoadCloud === 'function') { try { fbLoadCloud(function (ok) { done(!!ok); }); return; } catch (e) {} }
+      /* Own minimal loader (files without fbLoadCloud): probe first so a
+         blocked network fails silently without creating <script> tags. */
+      var sig = (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(5000) : undefined;
+      var cfg = fbConfig();
+      fetch(SDK + 'firebase-app-compat.js', { method: 'GET', mode: 'no-cors', signal: sig }).then(function () {
+        loadScript(SDK + 'firebase-app-compat.js', function (ok1) {
+          if (!ok1) { done(false); return; }
+          loadScript(SDK + 'firebase-auth-compat.js', function (ok2) {
+            if (!ok2) { done(false); return; }
+            loadScript(SDK + 'firebase-firestore-compat.js', function (ok3) {
+              if (!ok3) { done(false); return; }
+              try {
+                if (!firebase.apps.length) firebase.initializeApp(cfg);
+                if (typeof fbInit === 'function') { try { fbInit(); } catch (e) {} }
+                done(true);
+              } catch (e) { done(false); }
+            });
+          });
+        });
+      }).catch(function () { done(false); });
+    } catch (e) { done(false); }
+  }
+  function ensureAnalytics() {
+    if (analyticsDone) return;
+    analyticsDone = true;
+    try {
+      if (!measurementId()) return;
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      if (typeof firebase.analytics === 'function') {
+        try { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } catch (e) {}
+        return;
+      }
+      loadScript(SDK + 'firebase-analytics-compat.js', function (ok) {
+        try { if (ok && typeof firebase.analytics === 'function') { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  function syncCloudVisit() {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      var o = loadStore();
+      if (!o.cloud) o.cloud = {};
+      var d = todayStr();
+      if (o.cloud[APP_ID] === d) return; /* already counted this device today */
+      var db = firebase.firestore();
+      var inc = firebase.firestore.FieldValue.increment(1);
+      var ts = firebase.firestore.FieldValue.serverTimestamp();
+      var r = regionInfo();
+      var rollup = { totalVisits: inc, updatedAt: ts };
+      rollup['regions.' + r.key] = inc;
+      var day = { visits: inc };
+      day['regions.' + r.key] = inc;
+      var b = db.batch();
+      b.set(db.collection('stats-v1').doc(APP_ID), rollup, { merge: true });
+      b.set(db.collection('stats-v1').doc(APP_ID).collection('days').doc(d), day, { merge: true });
+      b.commit().then(function () {
+        try { o.cloud[APP_ID] = d; saveStore(o); } catch (e) {}
+        try { renderAll(); } catch (e) {}
+      }).catch(function () { /* rules not applied / offline: stay local-only, silent */ });
+    } catch (e) {}
+  }
+
+  function readCloud(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var d = todayStr();
+      db.collection('stats-v1').doc(APP_ID).get().then(function (snap) {
+        var roll = snap && snap.exists ? snap.data() : null;
+        db.collection('stats-v1').doc(APP_ID).collection('days').doc(d).get().then(function (dsnap) {
+          var day = dsnap && dsnap.exists ? dsnap.data() : null;
+          cb({ total: roll && typeof roll.totalVisits === 'number' ? roll.totalVisits : 0, today: day && typeof day.visits === 'number' ? day.visits : 0, regions: roll && roll.regions ? roll.regions : {}, hasData: !!(roll || day) });
+        }).catch(function () { cb(roll ? { total: roll.totalVisits || 0, today: 0, regions: roll.regions || {}, hasData: true } : null); });
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+  function readCloudWeek(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var days = lastNDays(7);
+      var col = db.collection('stats-v1').doc(APP_ID).collection('days');
+      var jobs = days.map(function (dd) { return col.doc(dd).get(); });
+      Promise.all(jobs).then(function (snaps) {
+        var vals = [], any = false;
+        for (var i = 0; i < snaps.length; i++) {
+          var v = 0;
+          try { if (snaps[i] && snaps[i].exists && typeof snaps[i].data().visits === 'number') { v = snaps[i].data().visits; any = true; } } catch (e) {}
+          vals.push(v);
+        }
+        cb(any ? { days: days, values: vals } : null);
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+
+  function cloudNow() {
+    if (cloudAttempted) { try { renderAll(); } catch (e) {} return; }
+    cloudAttempted = true;
+    try {
+      ensureFirebase(function (ok) {
+        try {
+          if (ok) {
+            cloudReady = true; ensureAnalytics(); syncCloudVisit();
+            readCloud(function (c) { try { cloudCache = c; renderAll(); } catch (e) {} });
+            readCloudWeek(function (w) { try { cloudWeekCache = w; renderAll(); } catch (e) {} });
+          } else { try { renderAll(); } catch (e) {} }
+        } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  /* ---------- Dashboard rendering (mockup layout) ---------- */
+  function statCard(label, val, sub) {
+    return '<div class="amr-stats-card"><div class="amr-stats-num">' + esc(val) + '</div><div class="amr-stats-lbl">' + esc(label) + '</div>' + (sub ? '<div class="amr-stats-sub">' + esc(sub) + '</div>' : '') + '</div>';
+  }
+  function barRows(items, maxVal) {
+    /* items: [[label, value]] — relative bars, value labels. */
+    if (!items || !items.length) return '<p class="amr-stats-empty">' + esc(t('noVisitsYet')) + '</p>';
+    var max = maxVal || 0;
+    for (var i = 0; i < items.length; i++) if (items[i][1] > max) max = items[i][1];
+    if (max <= 0) max = 1;
+    var h = '<ul class="amr-stats-bars">';
+    for (var j = 0; j < items.length; j++) {
+      var w = Math.round((items[j][1] / max) * 100);
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(items[j][0]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:' + w + '%"></span></span><b>' + items[j][1] + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function chartHtml(L) {
+    var days = lastNDays(7);
+    var vals = [], srcLocal = true;
+    if (cloudWeekCache && cloudWeekCache.values) { vals = cloudWeekCache.values; srcLocal = false; }
+    else { for (var i = 0; i < days.length; i++) vals.push((L.daysMap[days[i]] || 0)); }
+    var max = 0;
+    for (var j = 0; j < vals.length; j++) if (vals[j] > max) max = vals[j];
+    if (max <= 0) max = 1;
+    var h = '<h4>' + esc(t('last7Days')) + ' <span class="amr-stats-sub">(' + esc(srcLocal ? t('thisDevice') : t('allDevices')) + ')</span></h4><div class="amr-stats-chart">';
+    for (var k = 0; k < days.length; k++) {
+      var pct = Math.round((vals[k] / max) * 100);
+      h += '<div class="amr-stats-chart-col"><span class="amr-stats-chart-val">' + vals[k] + '</span><span class="amr-stats-chart-bar" style="height:' + Math.max(pct, 2) + '%"></span><span class="amr-stats-chart-lbl">' + esc(days[k].slice(5)) + '</span></div>';
+    }
+    return h + '</div>';
+  }
+  function ageHtml() {
+    var h = '<h4>' + esc(t('ageTitle')) + '</h4><ul class="amr-stats-agebars">';
+    for (var i = 0; i < AGE_BRACKETS.length; i++) {
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(AGE_BRACKETS[i]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:0%"></span></span><b>–</b></li>';
+    }
+    return h + '</ul><p class="amr-stats-age">' + esc(t('ageNote')) + '</p>';
+  }
+  function egyptHtml(regions) {
+    var cairo = 0;
+    for (var i = 0; i < regions.length; i++) if (regions[i][0] === 'Africa/Cairo') cairo = regions[i][1];
+    if (!cairo) return '';
+    return '<h4>' + esc(t('egyptRegions')) + '</h4><ul class="amr-stats-bars"><li><span class="amr-stats-bar-lbl">' + esc(t('cairoLabel')) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:100%"></span></span><b>' + cairo + '</b></li></ul><p class="amr-stats-note">' + esc(t('egyptNote')) + '</p>';
+  }
+  function perAppHtml(store) {
+    var h = '<ul class="amr-stats-bars">';
+    for (var i = 0; i < APP_IDS.length; i++) {
+      var a = store.apps && store.apps[APP_IDS[i]];
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(APP_NAMES[APP_IDS[i]] || APP_IDS[i]) + '</span><b>' + (a ? (a.total || 0) : 0) + ' ' + esc(t('visits')) + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function cloudRegionsObj(obj) {
+    var out = [];
+    try { for (var k in obj) out.push([k.replace(/_/g, '/'), obj[k]]); } catch (e) {}
+    out.sort(function (x, y) { return y[1] - x[1]; });
+    return out.slice(0, 5);
+  }
+  function renderInto(el) {
+    try {
+      if (!el) return;
+      var L = localStats();
+      var store = loadStore();
+      var mid = measurementId();
+      var c = cloudCache;
+      var total = (c && c.hasData) ? c.total : L.total;
+      var today = (c && c.hasData) ? c.today : L.today;
+      var unique = (c && c.hasData) ? c.today : '–';
+      var regions = (c && c.hasData && c.regions) ? cloudRegionsObj(c.regions) : L.regions.slice(0, 5);
+      var regionCount = (c && c.hasData && c.regions) ? Object.keys(c.regions).length : L.regions.length;
+      var src = (c && c.hasData) ? t('allDevices') : t('thisDevice');
+
+      var h = '<div class="amr-stats" dir="auto">';
+      h += '<h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<p class="amr-stats-daysline">' + esc(t('daysVisited')) + ': <b>' + L.days + '</b> · ' + esc(src) + '</p>';
+      h += '<div class="amr-stats-cards">';
+      h += statCard(t('totalVisits'), total, src);
+      h += statCard(t('todayVisits'), today, src);
+      h += statCard(t('uniqueVisitors'), unique, (c && c.hasData) ? '' : t('uniqueNeedCloud'));
+      h += statCard(t('regionsCount'), regionCount, '');
+      h += '</div>';
+      h += chartHtml(L);
+      h += '<h4>' + esc(t('region')) + '</h4>' + barRows(regions);
+      h += egyptHtml(regions);
+      h += '<h4>' + esc(APP_NAMES[APP_ID] || APP_ID) + ' — ' + esc(t('statsTitle')) + '</h4>' + perAppHtml(store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud>';
+      if (!cloudReady) h += '<p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>';
+      else h += '<p class="amr-stats-note">' + esc(t('cloudNote')) + '</p>';
+      h += '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+  }
+  function renderAggregate(el) {
+    try {
+      var store = loadStore();
+      var mid = measurementId();
+      var tot = 0, tod = 0, d = todayStr();
+      for (var k in (store.apps || {})) { tot += (store.apps[k].total || 0); tod += ((store.apps[k].days && store.apps[k].days[d]) || 0); }
+      var h = '<div class="amr-stats" dir="auto"><h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<div class="amr-stats-cards">'
+        + statCard(t('totalVisits'), tot, t('thisDevice'))
+        + statCard(t('todayVisits'), tod, t('thisDevice'))
+        + statCard(t('uniqueVisitors'), '–', t('uniqueNeedCloud'))
+        + statCard(t('regionsCount'), countRegions(store), '')
+        + '</div>';
+      h += '<h4>' + esc(t('statsTitle')) + '</h4>' + perAppHtml(store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud><p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>'
+        + '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+    function countRegions(s) { var seen = {}; try { for (var k in (s.apps || {})) { var r = s.apps[k].regions || {}; for (var z in r) seen[z] = 1; } } catch (e) {} var n = 0; for (var q in seen) n++; return n; }
+  }
+  function renderAll() {
+    try {
+      var els = document.querySelectorAll('[data-amr-stats]');
+      for (var i = 0; i < els.length; i++) renderInto(els[i]);
+      var aggs = document.querySelectorAll('[data-amr-stats-all]');
+      for (var j = 0; j < aggs.length; j++) renderAggregate(aggs[j]);
+    } catch (e) {}
+  }
+
+  /* Init: record the visit locally, render any stats containers, arm the
+     one-time first-interaction cloud trigger. No network here. */
+  try { recordLoad(); } catch (e) {}
+  try {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () { try { renderAll(); } catch (e) {} });
+    } else { renderAll(); }
+  } catch (e) {}
+  try {
+    var armed = false;
+    var arm = function () {
+      if (armed) return; armed = true;
+      try { cloudNow(); } catch (e) {}
+    };
+    if (typeof window.addEventListener === 'function') {
+      window.addEventListener('pointerdown', arm, { once: true, passive: true });
+      window.addEventListener('keydown', arm, { once: true });
+      window.addEventListener('scroll', arm, { once: true, passive: true });
+    }
+    window.amrStatsCloudNow = function () { try { cloudNow(); } catch (e) {} };
+    window.amrStatsRender = function () { try { renderAll(); } catch (e) {} };
+    window.amrStatsAppId = APP_ID;
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>
