@@ -6,6 +6,14 @@
 <script>try{var __l=localStorage.getItem("amr-lang-v1")||"en";if(["ar","en","fr","it","es","de","tr"].indexOf(__l)<0)__l="en";document.documentElement.lang=__l;document.documentElement.dir=__l==="ar"?"rtl":"ltr";}catch(e){}</script>
 <title>Amr Osama Mahdey | IT Support Specialist — Personal Portfolio</title>
 <meta name="description" content="Personal portfolio of Amr Osama Mahdey — IT Support Specialist. Experience in technical support and personnel affairs, and free tools in Arabic: NetTools, the HR app, Job Hunt Hub, the CV Builder, and the CCNA learning site.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amr Osama Mahdey | IT Support Specialist — Personal Portfolio">
+<meta property="og:description" content="Personal portfolio of Amr Osama Mahdey — IT Support Specialist. Experience in technical support and personnel affairs, and free tools in Arabic: NetTools, the HR app, Job Hunt Hub, the CV Builder, and the CCNA learning site.">
+<meta property="og:image" content="https://amrmahdey3-dotcom.github.io/apps/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://amrmahdey3-dotcom.github.io/apps/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -267,7 +275,16 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 .lang-menu [role="menuitemradio"]:hover,.lang-menu [role="menuitemradio"]:focus-visible{background:var(--surface-2)}
 .lang-menu [role="menuitemradio"] .lang-check{visibility:hidden;color:var(--brand);font-weight:800}
 .lang-menu [role="menuitemradio"].on .lang-check{visibility:visible}
+/* --- ERRORS-FIX item 23 (2026-11-30): 44px minimum touch targets, scoped to tappable controls only (NOT inline text links in paragraphs) --- */
+button,.btn,a.btn,nav a,.topbar a,.topbar button,#langMenu button,.lang-wrap button,a.card,.chip,.amui-xnav a,.amui-xnav button,.amui-xnav-brand,.amui-xfoot-links a{min-height:44px}
+a.btn{display:inline-block}
+.amui-xfoot-links a{display:inline-flex;align-items:center}
+#themeBtn{min-height:44px}
+@media(max-width:760px){.topbar{padding-inline:8px}}
+#themeBtn,#langBtn{display:inline-flex;align-items:center;gap:6px}
+#themeBtn svg,#langBtn svg,#themeIcon svg{width:16px;height:16px;flex:none}
 </style>
+<style>@media(pointer:coarse){button,.btn{min-height:44px!important;min-width:44px!important}a.btn{display:inline-flex;align-items:center;justify-content:center}}@media(max-width:1100px){.topbar{padding-inline:16px}}</style>
 </head>
 <body>
 <header>
@@ -282,8 +299,8 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
       <a href="#youtube" data-i18n="navYoutube">YouTube channel</a>
       <a href="#contact" data-i18n="navContact">Contact me</a>
     </nav>
-    <div class="lang-wrap"><button class="btn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
-    <button class="btn" id="themeBtn" type="button">🌙 Dark</button>
+    <div class="lang-wrap"><button class="btn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
+    <button class="btn" id="themeBtn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button>
   </div>
 </header>
 
@@ -598,8 +615,8 @@ var DICT = {
   "navProjects": "Projects",
   "navYoutube": "YouTube channel",
   "navContact": "Contact me",
-  "themeToDark": "🌙 Dark",
-  "themeToLight": "☀️ Light",
+  "themeToDark": "Dark mode",
+  "themeToLight": "Light mode",
   "xnavLabel": "Amr Mahdey's sites",
   "xnavBrand": "Amr Mahdey • Apps",
   "xnavPortal": "Apps",
@@ -721,8 +738,8 @@ var DICT = {
   "navProjects": "مشاريعي",
   "navYoutube": "قناة يوتيوب",
   "navContact": "تواصل معي",
-  "themeToDark": "🌙 ليلي",
-  "themeToLight": "☀️ نهاري",
+  "themeToDark": "وضع داكن",
+  "themeToLight": "وضع فاتح",
   "xnavLabel": "مواقع عمرو مهدي",
   "xnavBrand": "عمرو مهدي • تطبيقات",
   "xnavPortal": "تطبيقات",
@@ -843,8 +860,8 @@ var DICT = {
   "navProjects": "Projets",
   "navYoutube": "Chaîne YouTube",
   "navContact": "Me contacter",
-  "themeToDark": "🌙 Sombre",
-  "themeToLight": "☀️ Clair",
+  "themeToDark": "Sombre",
+  "themeToLight": "Clair",
   "xnavLabel": "Sites d'Amr Mahdey",
   "xnavBrand": "Amr Mahdey • Applications",
   "xnavPortal": "Applications",
@@ -927,8 +944,8 @@ var DICT = {
   "navProjects": "Progetti",
   "navYoutube": "Canale YouTube",
   "navContact": "Contattami",
-  "themeToDark": "🌙 Scuro",
-  "themeToLight": "☀️ Chiaro",
+  "themeToDark": "Scuro",
+  "themeToLight": "Chiaro",
   "xnavLabel": "Siti di Amr Mahdey",
   "xnavBrand": "Amr Mahdey • App",
   "xnavPortal": "App",
@@ -1011,8 +1028,8 @@ var DICT = {
   "navProjects": "Proyectos",
   "navYoutube": "Canal de YouTube",
   "navContact": "Contáctame",
-  "themeToDark": "🌙 Oscuro",
-  "themeToLight": "☀️ Claro",
+  "themeToDark": "Oscuro",
+  "themeToLight": "Claro",
   "xnavLabel": "Sitios de Amr Mahdey",
   "xnavBrand": "Amr Mahdey • Aplicaciones",
   "xnavPortal": "Aplicaciones",
@@ -1095,8 +1112,8 @@ var DICT = {
   "navProjects": "Projekte",
   "navYoutube": "YouTube-Kanal",
   "navContact": "Kontakt",
-  "themeToDark": "🌙 Dunkel",
-  "themeToLight": "☀️ Hell",
+  "themeToDark": "Dunkel",
+  "themeToLight": "Hell",
   "xnavLabel": "Amr Mahdeys Websites",
   "xnavBrand": "Amr Mahdey • Apps",
   "xnavPortal": "Apps",
@@ -1179,8 +1196,8 @@ var DICT = {
   "navProjects": "Projeler",
   "navYoutube": "YouTube kanalı",
   "navContact": "İletişim",
-  "themeToDark": "🌙 Koyu",
-  "themeToLight": "☀️ Açık",
+  "themeToDark": "Koyu",
+  "themeToLight": "Açık",
   "xnavLabel": "Amr Mahdey'in siteleri",
   "xnavBrand": "Amr Mahdey • Uygulamalar",
   "xnavPortal": "Uygulamalar",
@@ -1259,6 +1276,7 @@ var LANGS = ["ar","en","fr","it","es","de","tr"];
 var LANG_NAMES = {ar:"\u0627\u0644\u0639\u0631\u0628\u064a\u0629",en:"English",fr:"Fran\u00e7ais",it:"Italiano",es:"Espa\u00f1ol",de:"Deutsch",tr:"T\u00fcrk\u00e7e"};
 var currentLang = "en";
 function t(lang,key){var d=DICT[lang]||{};if(d[key]!=null)return d[key];if(DICT.en[key]!=null)return DICT.en[key];return DICT.ar[key]||"";}
+var AMUI_MOON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';var AMUI_SUN='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 function applyLang(lang){
   if(LANGS.indexOf(lang)<0)lang="en";
   currentLang=lang;
@@ -1272,7 +1290,7 @@ function applyLang(lang){
   document.title=t(lang,"pageTitle");
   var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",t(lang,"metaDesc"));
   var ll=document.getElementById("langLabel");if(ll)ll.textContent=LANG_NAMES[lang]||lang;
-  var tb=document.getElementById("themeBtn");if(tb){tb.textContent=t(lang,root.getAttribute("data-theme")==="dark"?"themeToLight":"themeToDark");}
+  var tb=document.getElementById("themeBtn");if(tb){tb.innerHTML=(root.getAttribute("data-theme")==="dark"?AMUI_SUN:AMUI_MOON)+"<span>"+t(lang,root.getAttribute("data-theme")==="dark"?"themeToLight":"themeToDark")+"</span>";}
   updateLangMenu();
   try{localStorage.setItem("amr-lang-v1",lang);}catch(e){}
   try{if(typeof window.__applyProfile==="function")window.__applyProfile(lang);}catch(e){}
@@ -1372,7 +1390,7 @@ var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function setTheme(mode){
   root.setAttribute('data-theme',mode);
-  themeBtn.textContent=t(currentLang,mode==='dark'?'themeToLight':'themeToDark');
+  themeBtn.innerHTML=(mode==='dark'?AMUI_SUN:AMUI_MOON)+'<span>'+t(currentLang,mode==='dark'?'themeToLight':'themeToDark')+'</span>';
   try{localStorage.setItem('portfolio-theme',mode);}catch(e){}
 }
 themeBtn.addEventListener('click',function(){
