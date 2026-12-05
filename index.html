@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1424">
 <script>try{var __l=localStorage.getItem("amr-lang-v1")||"en";if(["ar","en","fr","it","es","de","tr"].indexOf(__l)<0)__l="en";document.documentElement.lang=__l;document.documentElement.dir=__l==="ar"?"rtl":"ltr";}catch(e){}</script>
 <title>Amr Osama Mahdey | IT Support Specialist — Personal Portfolio</title>
 <meta name="description" content="Personal portfolio of Amr Osama Mahdey — IT Support Specialist. Experience in technical support and personnel affairs, and free tools in Arabic: NetTools, the HR app, Job Hunt Hub, the CV Builder, and the CCNA learning site.">
@@ -14,7 +15,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://amrmahdey3-dotcom.github.io/apps/og-image.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="https://amrmahdey3-dotcom.github.io/apps/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://amrmahdey3-dotcom.github.io/apps/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://amrmahdey3-dotcom.github.io/apps/apple-touch-icon-180.png">
 <style>
 :root{
   --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --brand:#1F4E8C; --brand-2:#2E6DB4;
@@ -29,24 +32,25 @@ html[data-theme="dark"]{
   --gold-text:#FFD666; --gold-soft:#2A2410; --good-bg:#0E3B2C; --bad-bg:#3B1414;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+html{background:var(--bg)}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:var(--fs-body);background:var(--bg);color:var(--ink);line-height:1.8}
 a{color:var(--brand);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
 header{background:linear-gradient(135deg,var(--navy-900),var(--navy-950));color:#fff;position:sticky;top:0;z-index:10}
 .topbar{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
-.brand{font-weight:800;font-size:1.25rem;color:#fff}
+.brand{display:inline-flex;align-items:center;gap:10px;min-width:0;font-weight:800;font-size:1.25rem;color:#fff}.brand-mark{width:36px;height:36px;border-radius:50%;flex:none}.brand-text{min-width:0;line-height:1.25}
 .brand span{color:var(--gold)}
 nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto}
-nav a{color:#CFE0F2;padding:6px 10px;border-radius:8px;font-size:.95rem}
+nav a{color:#CFE0F2;padding:6px 10px;border-radius:8px;font-size:1rem}
 nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
-.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:.9rem;font-family:inherit}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:1rem;font-family:inherit}
 .btn.primary{background:var(--gold-500);border-color:var(--gold-500);color:#1A1405;font-weight:700}
 .btn.gold{background:var(--gold);border-color:var(--gold);color:#1A1405;font-weight:700}
 .hero{background:linear-gradient(135deg,var(--navy-900),var(--navy-800));color:#fff;padding:48px 0 56px;text-align:center}
-.hero h1{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.4}
+.hero h1{font-size:var(--fs-h1);line-height:1.4}
 .hero h1 span{color:var(--gold)}
-.hero .title-en{font-size:1.1rem;color:var(--gold);font-weight:700;margin-top:8px;letter-spacing:.3px}
+.hero .title-en{font-size:1.125rem;color:var(--gold);font-weight:700;margin-top:8px;letter-spacing:.3px}
 .hero p{color:#CFE0F2;max-width:720px;margin:14px auto 0}
 .hero .cta{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .hero .cta a{color:#fff;background:transparent;border:1px solid #fff;border-radius:10px;padding:10px 18px;font-weight:700}
@@ -54,11 +58,12 @@ nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:14px}
 .stat b{display:block;font-size:1.25rem;color:var(--gold)}
-.stat span{font-size:.9rem;color:#CFE0F2}
+.stat span{font-size:1rem;color:#CFE0F2}
 section{padding:36px 0;scroll-margin-top:150px}
 .nowrap{white-space:nowrap}
-h2{font-size:1.5rem;margin-bottom:6px}
-.lead{color:var(--muted);margin-bottom:18px}
+h2{font-size:var(--fs-h2);margin-bottom:6px}
+h3{font-size:var(--fs-h3)}
+.lead{font-size:var(--fs-lead);color:var(--muted);margin-bottom:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .grid{display:grid;gap:14px}
 .grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
@@ -67,12 +72,12 @@ h2{font-size:1.5rem;margin-bottom:6px}
 .grid.cols-3x3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:860px){.grid.cols-3x3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.grid.cols-2x2{grid-template-columns:1fr}.grid.cols-3x3{grid-template-columns:1fr}}
-.subhead{margin:24px 0 12px;font-size:1.15rem}
+.subhead{margin:24px 0 12px;font-size:var(--fs-h3)}
 .subhead:first-of-type{margin-top:0}
-.tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:1rem;font-weight:700}
 .yt-badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:22px;background:#FF0000;border-radius:6px;vertical-align:-4px;margin-inline-end:4px;flex:none}
 .yt-badge svg{display:block}
-.note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
+.note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:1rem}
 ul{padding-inline-start:20px}
 .checklist{list-style:none;padding:0}
 .checklist li{padding:7px 0;border-bottom:1px solid var(--line)}
@@ -84,7 +89,7 @@ ul{padding-inline-start:20px}
 .tl-item{position:relative;padding-bottom:22px}
 .tl-item:last-child{padding-bottom:0}
 .tl-item::before{content:"";position:absolute;inset-inline-start:-24px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--gold);border:2px solid var(--navy-800)}
-.tl-item .date{font-weight:800;color:var(--brand-2);font-size:.92rem}
+.tl-item .date{font-weight:800;color:var(--brand-2);font-size:1rem}
 .tl-item h3{margin:2px 0 4px}
 .tl-item p{color:var(--muted)}
 /* skills */
@@ -92,7 +97,7 @@ ul{padding-inline-start:20px}
 .skill-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--gold-500))}
 /* projects */
 .project h3{margin-bottom:4px}
-.project p{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+.project p{color:var(--muted);font-size:1rem;margin-bottom:10px}
 .project a{font-weight:700}
 /* contact */
 .contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
@@ -108,23 +113,23 @@ footer .credit{color:#fff;font-weight:700}
    Links to all 8 sites + apps portal + LinkedIn + GitHub.
    ============================================================ */
 .amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
-.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;padding-inline-end:36px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}[dir="rtl"] .amui-xnav-row{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent)}
 .amui-xnav-row::-webkit-scrollbar{display:none}
-.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand{font-weight:800;font-size:1rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
 .amui-xnav-brand span{color:var(--gold,#FFD666)}
-.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
+.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:1rem;flex:none}
 .amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
-.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
+.amui-xnav-row a.amui-xlink[aria-current="page"]{background:#FFD666;color:#0B1424;font-weight:700}
 .amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
 .amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
 .amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
-.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
+.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:1rem}
 .amui-xfoot a:hover{color:#fff;text-decoration:underline}
-.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
+.amui-xfoot-credit{font-size:1rem;color:#CFE0F2}
 .amui-xfoot-credit b{color:#fff}
-.amui-xfoot-note{flex:1 1 100%;margin:0;font-size:.92rem;color:#CFE0F2}
-.amui-xfoot-label{color:#fff;font-weight:700;font-size:.92rem}
+.amui-xfoot-note{flex:1 1 100%;margin:0;font-size:1rem;color:#CFE0F2}
+.amui-xfoot-label{color:#fff;font-weight:700;font-size:1rem}
 /* Site override: the shared bar is sticky in nav-v1.html, but this site
    already has its own sticky header — two sticky bars at top:0 would
    overlap and the shared bar would cover the site header when scrolled.
@@ -150,7 +155,7 @@ footer .credit{color:#fff;font-weight:700}
    site's <style>. All RTL rules are scoped to [dir="rtl"], so LTR renders are
    unaffected. */
 /* ---- A. Extended tokens (v5, byte-identical in all 5 app files) ---- */
-:root{--sp-7:28px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--fs-xs:11px;--fs-h3:15px;--fs-lead:17px;--z-nav:20;--z-modal:100;--z-toast:120;--focus-ring:0 0 0 3px rgba(14,165,233,.35);--ease:.15s ease;--container:1080px;--container-wide:1200px;--container-xl:1280px}
+:root{--sp-7:28px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--fs-body:1rem;--fs-lead:1.125rem;--fs-h3:1.25rem;--fs-h2:1.5rem;--fs-h1:clamp(1.75rem,5vw,2.5rem);--fs-code:.875rem;--z-nav:20;--z-modal:100;--z-toast:120;--focus-ring:0 0 0 3px rgba(14,165,233,.35);--ease:.15s ease;--container:1080px;--container-wide:1200px;--container-xl:1280px}
 /* ---- C. (one rule) RTL switch knob — from section C, line 150 ---- */
 [dir="rtl"] .r28-switch input:checked+.track::after{transform:translateX(-20px)}
 /* ---- D. RTL hardening (v7, round 31) ----
@@ -178,7 +183,7 @@ footer .credit{color:#fff;font-weight:700}
 /* D.2 Nav / tab fade edges mirror in RTL. (NetTools, Hub and HR
    already carry this per-app; the shared rule covers the portal
    and CV Builder navs too.) */
-[dir="rtl"] nav,[dir="rtl"] .tabs,[dir="rtl"] .tab-nav,[dir="rtl"] .nav-scroll{-webkit-mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+[dir="rtl"] .tabs,[dir="rtl"] .tab-nav,[dir="rtl"] .nav-scroll{-webkit-mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 
 /* D.3 Tables: cell text follows the reading direction. This beats
    per-app `th,td{text-align:left}` on specificity, and the injected
@@ -235,43 +240,43 @@ header nav{-webkit-mask-image:none;mask-image:none}
 .amr-stats-title::after{content:"";display:block;width:56px;height:3px;background:var(--gold,#FFD666);border-radius:2px;margin-top:6px}
 .amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
 .amr-stats-card{background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:12px;padding:14px;text-align:center}
-.amr-stats-num{font-size:1.6rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
-.amr-stats-lbl{font-size:.88rem;color:var(--muted,#5B6B7C);margin-top:2px}
+.amr-stats-num{font-size:1.5rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
+.amr-stats-lbl{font-size:1rem;color:var(--muted,#5B6B7C);margin-top:2px}
 .amr-stats h4{font-size:1rem;margin:14px 0 6px;color:var(--ink,#17222E)}
 .amr-stats-regions{list-style:none}
-.amr-stats-regions li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-regions li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:1rem}
 .amr-stats-regions li:last-child{border-bottom:0}
 .amr-stats-regions b{color:var(--brand,#1F4E8C);white-space:nowrap}
-.amr-stats-note{font-size:.88rem;color:var(--muted,#5B6B7C);margin:10px 0}
-.amr-stats-age{font-size:.88rem;color:var(--muted,#5B6B7C);background:var(--gold-soft,#FEF3C7);border:1px solid var(--line,#DBE2EA);border-radius:10px;padding:10px 12px;margin-top:12px}
-.amr-stats-refresh{border:1px solid var(--gold-500,#E9B949);background:var(--gold,#FFD666);color:#1A1405;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:.9rem;font-family:inherit;font-weight:700;margin-top:6px}
+.amr-stats-note{font-size:1rem;color:var(--muted,#5B6B7C);margin:10px 0}
+.amr-stats-age{font-size:1rem;color:var(--muted,#5B6B7C);background:var(--gold-soft,#FEF3C7);border:1px solid var(--line,#DBE2EA);border-radius:10px;padding:10px 12px;margin-top:12px}
+.amr-stats-refresh{border:1px solid var(--gold-500,#E9B949);background:var(--gold,#FFD666);color:#1A1405;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:1rem;font-family:inherit;font-weight:700;margin-top:6px}
 .amr-stats-refresh:hover{filter:brightness(.97)}
-.amr-stats-empty{color:var(--muted,#5B6B7C);font-size:.92rem}
+.amr-stats-empty{color:var(--muted,#5B6B7C);font-size:1rem}
 .amr-stats-cloud{margin-top:6px}
 html[data-theme="dark"] .amr-stats{box-shadow:0 2px 12px rgba(0,0,0,.35)}
 html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 /* Amr Stats v2 — mockup layout: chart, region bars, age bars */
 .amr-stats-chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0;border-bottom:1px solid var(--line,#DBE2EA)}
 .amr-stats-chart-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
-.amr-stats-chart-val{font-size:.8rem;font-weight:700;color:var(--brand,#1F4E8C)}
+.amr-stats-chart-val{font-size:1rem;font-weight:700;color:var(--brand,#1F4E8C)}
 .amr-stats-chart-bar{display:block;width:100%;max-width:34px;background:linear-gradient(180deg,var(--gold,#FFD666),var(--gold-500,#E9B949));border-radius:6px 6px 0 0}
-.amr-stats-chart-lbl{font-size:.72rem;color:var(--muted,#5B6B7C)}
+.amr-stats-chart-lbl{font-size:1rem;color:var(--muted,#5B6B7C)}
 .amr-stats-bars,.amr-stats-agebars{list-style:none;margin:0;padding:0}
-.amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:1rem}
 .amr-stats-bars li:last-child,.amr-stats-agebars li:last-child{border-bottom:0}
 .amr-stats-bars b,.amr-stats-agebars b{color:var(--brand,#1F4E8C);white-space:nowrap}
-.amr-stats-bar-lbl{flex:0 0 110px;font-size:.9rem}
+.amr-stats-bar-lbl{flex:0 0 110px;font-size:1rem}
 .amr-stats-bar-track{flex:1;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
 .amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
-.amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
-.amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
+.amr-stats-daysline{font-size:1rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
+.amr-stats-sub{font-size:1rem;color:var(--muted,#5B6B7C);font-weight:400}
 
 /* ROUND22-LANG-MENU v1: language dropdown (portal pattern).
    Uses this file's own theme variables, so it follows light/dark mode. */
 .lang-wrap{position:relative;flex:none}
-#langBtn::after{content:"\25be";font-size:11px;line-height:1}
+#langBtn::after{content:"\25be";font-size:1rem;line-height:1}
 .lang-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:190px;max-width:calc(100vw - 24px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(10,27,51,.18);padding:6px;z-index:50}
-.lang-menu [role="menuitemradio"]{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:0 12px;background:none;border:0;border-radius:8px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;text-align:start;font-family:inherit}
+.lang-menu [role="menuitemradio"]{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:0 12px;background:none;border:0;border-radius:8px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;text-align:start;font-family:inherit}
 .lang-menu [role="menuitemradio"]:hover,.lang-menu [role="menuitemradio"]:focus-visible{background:var(--surface-2)}
 .lang-menu [role="menuitemradio"] .lang-check{visibility:hidden;color:var(--brand);font-weight:800}
 .lang-menu [role="menuitemradio"].on .lang-check{visibility:visible}
@@ -313,14 +318,26 @@ th,td{border-color:var(--line-grid)}
 main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,footer p a{padding-block:10px}
 @media(max-width:640px){
   .topbar{padding:8px 0;gap:8px;flex-wrap:wrap}
-  .topbar .brand{font-size:1.05rem;min-width:0;flex:1 1 130px;line-height:1.25}
+  .topbar .brand{font-size:1.125rem;min-width:0;flex:1 1 130px;line-height:1.25}
   .topbar .btn{padding:6px 8px}
-  .topbar nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline-start:0;padding-bottom:2px}
+  .topbar nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline-start:0;padding-bottom:2px;padding-inline-end:36px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+[dir="rtl"] .topbar nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent)}
   .topbar nav::-webkit-scrollbar{display:none}
   .topbar nav a{flex:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:8px 10px}
   .topbar .btn{min-height:44px}
 }
 
+
+/* Type scale — combined batch 2026-12-05 (C4): body/buttons/nav/captions/tables 1rem; lead 1.125rem; h3 1.25rem; h2 1.5rem; h1 clamp(1.75rem,5vw,2.5rem); code/mono .875rem min. */
+button,input,select,textarea{font-size:1rem;font-family:inherit}
+code,pre,kbd,samp,.mono{font-size:var(--fs-code)}
+h4{font-size:1.125rem}
+.amr-stats-chart{height:150px;gap:4px}
+.amr-stats-chart-lbl{line-height:1.25;text-align:center;overflow-wrap:anywhere}
+.amr-stats-chart-val{line-height:1.25}
+.amr-stats-bar-lbl{min-width:0;overflow-wrap:anywhere}
+th,td{overflow-wrap:break-word}
+.tag,.cefr-chip,.v2-cefr-here,.pill,.v2-chip{line-height:1.5}
 </style>
 
 
@@ -328,7 +345,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
 <body>
 <header>
   <div class="wrap topbar">
-    <a class="brand" href="#top">عمرو مهدي <span>Amr Mahdey</span></a>
+    <a class="brand" href="#top"><img class="brand-mark" src="data:image/png;base64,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" width="36" height="36" alt="" aria-hidden="true"><span class="brand-text">عمرو مهدي <span>Amr Mahdey</span></span></a>
     <nav>
       <a href="#about" data-i18n="navAbout">About me</a>
       <a href="#experience" data-i18n="navExperience">Experience</a>
@@ -339,7 +356,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
       <a href="#contact" data-i18n="navContact">Contact me</a>
     </nav>
     <div class="lang-wrap"><button class="btn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
-    <button class="btn" id="themeBtn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button>
+    <button class="btn" id="themeBtn" type="button" aria-pressed="false" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Light mode</span></button>
   </div>
 </header>
 
@@ -357,8 +374,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
     <a class="amui-xlink" data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/"><span data-i18n="xnavHr">HR &amp; Personnel</span></a>
     <a class="amui-xlink" data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/"><span data-i18n="xnavFreetools">Free Tools</span></a>
     <a class="amui-xlink" data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" aria-current="page"><span data-i18n="xnavPortfolio">Personal Portfolio</span></a>
-    <a class="amui-xlink" data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/"><span data-i18n="xnavAppsstore">Apps Store</span></a>
-    <a class="amui-xlink" data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/"><span data-i18n="xnavEnglish">Learn English</span></a>
+    <a class="amui-xlink" data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/apps/english-learn.html"><span data-i18n="xnavEnglish">Learn English</span></a>
   </div>
 </nav>
 
@@ -554,7 +570,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
         <div class="card project">
           <h3 data-i18n="siteEngTitle">English Learning Site — English Learn</h3>
           <p data-i18n="siteEngDesc">Learn English from zero: words, sentences, grammar, daily training and tests — all in English, with an «عربي» button that flips the whole page to Arabic.</p>
-          <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
+          <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/apps/english-learn.html" target="_blank" rel="noopener" data-i18n="openSite">Open the site →</a>
         </div>
         <div class="card project">
           <h3 data-i18n="siteStoreTitle">Apps Store</h3>
@@ -599,7 +615,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
         <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" target="_blank" rel="noopener">LinkedIn</a>
         <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom" target="_blank" rel="noopener">GitHub</a>
       </div>
-      <p style="margin-top:14px;color:var(--muted);font-size:.95rem"><span data-i18n="residenceLabel">Residence:</span> <span data-p="residence">Al-Shohada, Menoufia, Egypt</span> <span data-i18n="contactAvail">— available for work in Egypt and the Gulf.</span></p>
+      <p style="margin-top:14px;color:var(--muted);font-size:1rem"><span data-i18n="residenceLabel">Residence:</span> <span data-p="residence">Al-Shohada, Menoufia, Egypt</span> <span data-i18n="contactAvail">— available for work in Egypt and the Gulf.</span></p>
     </div>
   </div>
 </section>
@@ -626,8 +642,7 @@ main p a:not(.btn),main li a:not(.btn),main td a:not(.btn),.note a,.lead a,foote
       <a data-plink="links.sites.hr-personnel" href="https://amrmahdey3-dotcom.github.io/hr-personnel/"><span data-i18n="xnavHr">HR &amp; Personnel</span></a>
       <a data-plink="links.sites.free-tools" href="https://amrmahdey3-dotcom.github.io/free-tools/"><span data-i18n="xnavFreetools">Free Tools</span></a>
       <a data-plink="links.sites.personal-portfolio" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/"><span data-i18n="xnavPortfolio">Personal Portfolio</span></a>
-      <a data-plink="links.sites.apps-store" href="https://amrmahdey3-dotcom.github.io/apps-store/"><span data-i18n="xnavAppsstore">Apps Store</span></a>
-      <a data-plink="links.sites.english-learn" href="https://amrmahdey3-dotcom.github.io/English-Learn/"><span data-i18n="xnavEnglish">Learn English</span></a>
+      <a href="https://amrmahdey3-dotcom.github.io/apps/english-learn.html"><span data-i18n="xnavEnglish">Learn English</span></a>
       <a data-plink="links.linkedin" href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
       <a data-plink="links.github" href="https://github.com/amrmahdey3-dotcom">GitHub</a>
     </div>
@@ -655,7 +670,7 @@ var DICT = {
   "navYoutube": "YouTube channel",
   "navContact": "Contact me",
   "themeToDark": "Dark mode",
-  "themeToLight": "Light mode",
+  "themeToLight": "Light mode", "themeSwitchToDark": "Switch to dark mode", "themeSwitchToLight": "Switch to light mode",
   "xnavLabel": "Amr Mahdey's sites",
   "xnavBrand": "Amr Mahdey • Apps",
   "xnavPortal": "Apps",
@@ -665,7 +680,6 @@ var DICT = {
   "xnavHr": "HR &amp; Personnel",
   "xnavFreetools": "Free Tools",
   "xnavPortfolio": "Personal Portfolio",
-  "xnavAppsstore": "Apps Store",
   "xnavEnglish": "Learn English",
   "heroLead": "IT Support Specialist — I help people fix their devices and networks, and I build free tools in Arabic that explain networking and technical support and simplify HR work.",
   "heroCtaProjects": "See my projects →",
@@ -778,8 +792,8 @@ var DICT = {
   "navProjects": "مشاريعي",
   "navYoutube": "قناة يوتيوب",
   "navContact": "تواصل معي",
-  "themeToDark": "وضع داكن",
-  "themeToLight": "وضع فاتح",
+  "themeToDark": "الوضع الداكن",
+  "themeToLight": "الوضع الفاتح", "themeSwitchToDark": "التبديل إلى الوضع الداكن", "themeSwitchToLight": "التبديل إلى الوضع الفاتح",
   "xnavLabel": "مواقع عمرو مهدي",
   "xnavBrand": "عمرو مهدي • تطبيقات",
   "xnavPortal": "تطبيقات",
@@ -789,7 +803,6 @@ var DICT = {
   "xnavHr": "شؤون الموظفين",
   "xnavFreetools": "أدوات مجانية",
   "xnavPortfolio": "الملف الشخصي",
-  "xnavAppsstore": "متجر التطبيقات",
   "xnavEnglish": "تعلم الإنجليزية",
   "heroLead": "أخصائي دعم تقنية المعلومات — أساعد الناس على حل مشاكل أجهزتهم وشبكاتهم، وأبني أدوات مجانية بالعربي تشرح الشبكات والدعم الفني وتبسّط شغل الموارد البشرية.",
   "heroCtaProjects": "شوف مشاريعي ←",
@@ -902,7 +915,7 @@ var DICT = {
   "navYoutube": "Chaîne YouTube",
   "navContact": "Me contacter",
   "themeToDark": "Sombre",
-  "themeToLight": "Clair",
+  "themeToLight": "Clair", "themeSwitchToDark": "Passer au mode sombre", "themeSwitchToLight": "Passer au mode clair",
   "xnavLabel": "Sites d'Amr Mahdey",
   "xnavBrand": "Amr Mahdey • Applications",
   "xnavPortal": "Applications",
@@ -912,7 +925,6 @@ var DICT = {
   "xnavHr": "RH et personnel",
   "xnavFreetools": "Outils gratuits",
   "xnavPortfolio": "Portfolio personnel",
-  "xnavAppsstore": "Boutique d'applications",
   "xnavEnglish": "Apprendre l'anglais",
   "heroLead": "Spécialiste du support informatique — j'aide les gens à réparer leurs appareils et leurs réseaux, et je crée des outils gratuits en arabe qui expliquent les réseaux et le support technique et simplifient le travail RH.",
   "heroCtaProjects": "Voir mes projets →",
@@ -985,7 +997,7 @@ var DICT = {
   "navYoutube": "Canale YouTube",
   "navContact": "Contattami",
   "themeToDark": "Scuro",
-  "themeToLight": "Chiaro",
+  "themeToLight": "Chiaro", "themeSwitchToDark": "Passa alla modalità scura", "themeSwitchToLight": "Passa alla modalità chiara",
   "xnavLabel": "Siti di Amr Mahdey",
   "xnavBrand": "Amr Mahdey • App",
   "xnavPortal": "App",
@@ -995,7 +1007,6 @@ var DICT = {
   "xnavHr": "HR e personale",
   "xnavFreetools": "Strumenti gratuiti",
   "xnavPortfolio": "Portfolio personale",
-  "xnavAppsstore": "Negozio di app",
   "xnavEnglish": "Impara l'inglese",
   "heroLead": "Specialista di supporto IT — aiuto le persone a riparare i loro dispositivi e le loro reti, e creo strumenti gratuiti in arabo che spiegano le reti e il supporto tecnico e semplificano il lavoro HR.",
   "heroCtaProjects": "Vedi i miei progetti →",
@@ -1068,7 +1079,7 @@ var DICT = {
   "navYoutube": "Canal de YouTube",
   "navContact": "Contáctame",
   "themeToDark": "Oscuro",
-  "themeToLight": "Claro",
+  "themeToLight": "Claro", "themeSwitchToDark": "Cambiar al modo oscuro", "themeSwitchToLight": "Cambiar al modo claro",
   "xnavLabel": "Sitios de Amr Mahdey",
   "xnavBrand": "Amr Mahdey • Aplicaciones",
   "xnavPortal": "Aplicaciones",
@@ -1078,7 +1089,6 @@ var DICT = {
   "xnavHr": "RR. HH. y personal",
   "xnavFreetools": "Herramientas gratuitas",
   "xnavPortfolio": "Portafolio personal",
-  "xnavAppsstore": "Tienda de aplicaciones",
   "xnavEnglish": "Aprender inglés",
   "heroLead": "Especialista en soporte de TI — ayudo a la gente a reparar sus dispositivos y redes, y creo herramientas gratuitas en árabe que explican las redes y el soporte técnico y simplifican el trabajo de RR. HH.",
   "heroCtaProjects": "Ver mis proyectos →",
@@ -1151,7 +1161,7 @@ var DICT = {
   "navYoutube": "YouTube-Kanal",
   "navContact": "Kontakt",
   "themeToDark": "Dunkel",
-  "themeToLight": "Hell",
+  "themeToLight": "Hell", "themeSwitchToDark": "Zum Dunkelmodus wechseln", "themeSwitchToLight": "Zum Hellmodus wechseln",
   "xnavLabel": "Amr Mahdeys Websites",
   "xnavBrand": "Amr Mahdey • Apps",
   "xnavPortal": "Apps",
@@ -1161,7 +1171,6 @@ var DICT = {
   "xnavHr": "Personalwesen",
   "xnavFreetools": "Kostenlose Tools",
   "xnavPortfolio": "Persönliches Portfolio",
-  "xnavAppsstore": "App-Store",
   "xnavEnglish": "Englisch lernen",
   "heroLead": "IT-Support-Spezialist — ich helfe Menschen, ihre Geräte und Netzwerke zu reparieren, und baue kostenlose Tools auf Arabisch, die Netzwerke und technischen Support erklären und die Personalarbeit vereinfachen.",
   "heroCtaProjects": "Meine Projekte ansehen →",
@@ -1234,7 +1243,7 @@ var DICT = {
   "navYoutube": "YouTube kanalı",
   "navContact": "İletişim",
   "themeToDark": "Koyu",
-  "themeToLight": "Açık",
+  "themeToLight": "Açık", "themeSwitchToDark": "Koyu moda geç", "themeSwitchToLight": "Açık moda geç",
   "xnavLabel": "Amr Mahdey'in siteleri",
   "xnavBrand": "Amr Mahdey • Uygulamalar",
   "xnavPortal": "Uygulamalar",
@@ -1244,7 +1253,6 @@ var DICT = {
   "xnavHr": "İK ve Personel",
   "xnavFreetools": "Ücretsiz Araçlar",
   "xnavPortfolio": "Kişisel Portföy",
-  "xnavAppsstore": "Uygulama Mağazası",
   "xnavEnglish": "İngilizce Öğren",
   "heroLead": "BT Destek Uzmanı — insanların cihazlarını ve ağlarını düzeltmelerine yardımcı oluyorum ve ağları ve teknik desteği açıklayan, İK işlerini kolaylaştıran ücretsiz Arapça araçlar geliştiriyorum.",
   "heroCtaProjects": "Projelerime bak →",
@@ -1326,7 +1334,7 @@ function applyLang(lang){
   document.title=t(lang,"pageTitle");
   var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",t(lang,"metaDesc"));
   var ll=document.getElementById("langLabel");if(ll)ll.textContent=LANG_NAMES[lang]||lang;
-  var tb=document.getElementById("themeBtn");if(tb){tb.innerHTML=(root.getAttribute("data-theme")==="dark"?AMUI_SUN:AMUI_MOON)+"<span>"+t(lang,root.getAttribute("data-theme")==="dark"?"themeToLight":"themeToDark")+"</span>";}
+  var tb=document.getElementById("themeBtn");if(tb){var dk=root.getAttribute("data-theme")==="dark";tb.innerHTML=(dk?AMUI_MOON:AMUI_SUN)+"<span>"+t(lang,dk?"themeToDark":"themeToLight")+"</span>";tb.setAttribute("aria-pressed",dk?"true":"false");tb.setAttribute("aria-label",t(lang,dk?"themeSwitchToLight":"themeSwitchToDark"));}
   updateLangMenu();
   try{localStorage.setItem("amr-lang-v1",lang);}catch(e){}
   try{if(typeof window.__applyProfile==="function")window.__applyProfile(lang);}catch(e){}
@@ -1426,7 +1434,7 @@ var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function setTheme(mode){
   root.setAttribute('data-theme',mode);
-  themeBtn.innerHTML=(mode==='dark'?AMUI_SUN:AMUI_MOON)+'<span>'+t(currentLang,mode==='dark'?'themeToLight':'themeToDark')+'</span>';
+  themeBtn.innerHTML=(mode==='dark'?AMUI_MOON:AMUI_SUN)+'<span>'+t(currentLang,mode==='dark'?'themeToDark':'themeToLight')+'</span>';themeBtn.setAttribute('aria-pressed',mode==='dark'?'true':'false');themeBtn.setAttribute('aria-label',t(currentLang,mode==='dark'?'themeSwitchToLight':'themeSwitchToDark'));
   try{localStorage.setItem('portfolio-theme',mode);}catch(e){}
 }
 themeBtn.addEventListener('click',function(){
