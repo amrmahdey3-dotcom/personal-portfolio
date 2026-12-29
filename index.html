@@ -1470,6 +1470,7 @@ var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 
      applied yet, writes are denied silently and the visits line stays hidden.
    - Firebase Analytics: only if FB_CONFIG.measurementId is set (Amr enables
      Analytics in the console and gives the ID). No measurementId => no analytics fetch.
+     Init sends the one standard page_view; never logEvent('page_view') too (duplicate).
    ========================================================================== */
 (function () {
   var APP_ID = 'portfolio';
@@ -1589,11 +1590,11 @@ var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 
       if (!measurementId()) return;
       if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
       if (typeof firebase.analytics === 'function') {
-        try { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } catch (e) {}
+        try { firebase.analytics(); } catch (e) {}
         return;
       }
       loadScript(SDK + 'firebase-analytics-compat.js', function (ok) {
-        try { if (ok && typeof firebase.analytics === 'function') { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } } catch (e) {}
+        try { if (ok && typeof firebase.analytics === 'function') firebase.analytics(); } catch (e) {}
       });
     } catch (e) {}
   }
